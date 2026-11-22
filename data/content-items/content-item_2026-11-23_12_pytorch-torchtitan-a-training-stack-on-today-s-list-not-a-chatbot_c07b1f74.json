@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-23_12_pytorch-torchtitan-a-training-stack-on-today-s-list-not-a-chatbot_c07b1f74",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/pytorch/torchtitan",
+  "canonicalUrl": "https://github.com/pytorch/torchtitan",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-22T20:11:03Z",
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "title": "pytorch/torchtitan: a training stack on today's list, not a chatbot",
+  "friendlyTitle": "TorchTitan: a training toolkit on today's list, not a chatbot",
+  "summary": "TorchTitan is on today's Python trending list, with 9 stars today and about 5,900 in total. It is PyTorch's own platform for training generative models. The latest release on the repo is v0.4.0, from 28 October, and the main branch had a commit this morning.",
+  "friendlySummary": "TorchTitan is on today's Python trending list, with 9 new stars today and about 5,900 in total. It is PyTorch's own toolkit for training generative models. The latest release on the repo is v0.4.0, from 28 October, and the main branch had a new commit this morning.",
+  "whyItMatters": "Use it if you are training a model and want PyTorch's native code for splitting that work, not a chat window. Nine stars today means it is on the list, not that it is the breakout. A training repo does not answer a question for you.",
+  "friendlyWhyItMatters": "Use it if you are training a model and want PyTorch's own code for splitting that work across machines, not a chat window. Nine new stars today means it is on the list. It does not mean it is the most popular new project. A training toolkit does not answer a question for you.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-23"
+  }
+}

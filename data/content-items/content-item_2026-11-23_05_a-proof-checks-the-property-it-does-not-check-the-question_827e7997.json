@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-23_05_a-proof-checks-the-property-it-does-not-check-the-question_827e7997",
+  "sourceKind": "article",
+  "sourceName": "Leangineer",
+  "sourceUrl": "https://leangineer.com/blog/checking-agent-code/",
+  "canonicalUrl": "https://leangineer.com/blog/checking-agent-code/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-22T20:11:03Z",
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "title": "A proof checks the property. It does not check the question.",
+  "friendlyTitle": "A proof checks the rule. It does not check that you wrote the right rule.",
+  "summary": "A 22 November essay looks at tools that turn a change's intent into a formal property, have an agent try to prove the code has it, and let Lean or Dafny check the proof. Microsoft's neuro-formal verifier, on 38 recent pull requests, checked 217 properties. On a small Python benchmark, 92 percent of its verdicts were right, against 72 percent when a model was simply asked.",
+  "friendlySummary": "A 22 November essay looks at tools that write down what a code change is supposed to do, ask an agent to prove the code does it, and let a small checker accept or reject the proof. On 38 recent pull requests, Microsoft's version checked 217 rules. On a small Python test, 92 percent of its answers were right, against 72 percent when a model was simply asked.",
+  "whyItMatters": "Those benchmark figures are the research post's. The same post says a single agent that both translated the program and proved it marked 98 percent of the buggy programs as proved. A checked property is not proof you asked for the right thing, or that the proof was about the code that runs. You still read the change.",
+  "friendlyWhyItMatters": "Those test figures come from the research post. The same post says one agent that both translated the program and wrote the proof marked 98 percent of the buggy programs as proved. A checked rule does not mean you asked the right question, or that the proof was about the code that actually runs. You still read the change.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-23"
+  }
+}

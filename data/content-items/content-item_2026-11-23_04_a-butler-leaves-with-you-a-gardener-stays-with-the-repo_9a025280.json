@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-23_04_a-butler-leaves-with-you-a-gardener-stays-with-the-repo_9a025280",
+  "sourceKind": "article",
+  "sourceName": "Nicholas Charriere",
+  "sourceUrl": "https://nicholascharriere.com/blog/butlers-and-gardeners/",
+  "canonicalUrl": "https://nicholascharriere.com/blog/butlers-and-gardeners/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-22T20:11:03Z",
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "title": "A butler leaves with you. A gardener stays with the repo.",
+  "friendlyTitle": "A personal helper leaves with you. A shared helper stays with the files.",
+  "summary": "Nicholas Charriere, who works at Notion, splits agents into butlers and gardeners. A butler answers to one person and leaves when they do. A gardener tends a shared place, such as a repo or a company wiki, and stays. He points to personal coding agents as butlers, and a shared review bot as a gardener.",
+  "friendlySummary": "Nicholas Charriere, who works at Notion, splits agents into two kinds. A butler serves one person and leaves when that person leaves. A gardener looks after a shared place, such as a code repo or a company wiki, and stays. He treats a personal coding agent as a butler, and a shared review bot as a gardener.",
+  "whyItMatters": "The test is simple: if you quit, does the agent quit too? Charriere argues a personal agent should not be the thing that rewrites shared company knowledge, because it is trying to finish your task, not keep the record straight. A pull request is one way to make the gardener, not the butler, decide what lands.",
+  "friendlyWhyItMatters": "The test is simple. If you leave the job, does the agent leave too? Charriere argues a personal helper should not be the thing that rewrites shared company notes, because it is trying to finish your task, not keep the record clean. A pull request is one way to let the shared helper, not the personal one, decide what gets saved.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-23"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-11-23",
+  "slug": "2026-11-23",
+  "status": "published",
+  "publicationDateUtc": "2026-11-22T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "A lower loss is not a switch. A prompt can still leave.",
+  "friendlyHeader": "A lower score is not a new button. A prompt can still be kept.",
+  "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, OpenAI's chief scientist published the lab's pretraining loss and asked other labs to share one number. OpenRouter pulled 125 endpoints off its zero-retention list after researchers found some providers were not keeping prompts where the policy said. A separate project estimates that most of Anthropic's contracted U.S. power in 2028 still comes from gas.",
+  "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, OpenAI's chief scientist published a score the lab uses to track its base models, and asked other labs to publish one too. OpenRouter removed 125 model endpoints from its do-not-keep list, after researchers found some providers were not treating prompts the way their policies said. A separate project estimates that most of the U.S. power behind Anthropic's contracts in 2028 still comes from gas.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-11-23_01_a-lower-loss-is-not-a-feature-you-can-switch-on_b0ef78d2",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_02_zero-retention-was-a-label-openrouter-pulled-125-endpoints_7893687c",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_03_the-87-percent-is-an-estimate-it-is-not-a-power-bill_bf1d56f7",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_04_a-butler-leaves-with-you-a-gardener-stays-with-the-repo_9a025280",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_05_a-proof-checks-the-property-it-does-not-check-the-question_827e7997",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_06_the-schema-can-wait-the-tool-name-still-goes-in_57728669",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_07_bell-says-the-intruder-was-agentic-it-has-not-said-how_6c623452",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_08_the-face-form-is-not-the-contract-the-one-deal-was-direct_89298d3b",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_09_the-radio-became-text-in-under-30-seconds-a-person-still-sends-the-alert_b224850c",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_10_gemini-is-on-more-cheap-android-phones-the-gate-is-go-edition_03ca256a",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_11_rtk-ai-rtk-less-command-output-for-the-agent-not-90-percent-off-the-bill_7366ec38",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_12_pytorch-torchtitan-a-training-stack-on-today-s-list-not-a-chatbot_c07b1f74",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-23_13_0xplaygrounds-rig-a-rust-toolkit-for-llm-apps-not-a-chat-window_70ed01e3",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-11-23.json",
+    "itemCount": 13
+  }
+}

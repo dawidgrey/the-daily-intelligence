@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-23_03_the-87-percent-is-an-estimate-it-is-not-a-power-bill_bf1d56f7",
+  "sourceKind": "research",
+  "sourceName": "Better Data Center Project",
+  "sourceUrl": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+  "canonicalUrl": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-22T20:11:03Z",
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "title": "The 87 percent is an estimate. It is not a power bill.",
+  "friendlyTitle": "The 87 percent is an estimate. It is not your power bill.",
+  "summary": "A 16 November case study, widely discussed today, estimates that about 87 percent of Anthropic's contracted U.S. data-center power in 2028 comes from gas and 11 percent from coal. The project counts on-site gas plus the grid plants it expects to meet the added load, and says the company could emit 32 million metric tons of carbon dioxide that year from power use.",
+  "friendlySummary": "A 16 November case study, widely discussed today, estimates that about 87 percent of the U.S. power behind Anthropic's data-center contracts in 2028 comes from gas, and 11 percent from coal. The project counts gas plants at the sites, plus the grid plants it expects to cover the extra demand. It says power for that compute could emit 32 million metric tons of carbon dioxide in 2028.",
+  "whyItMatters": "That is the project's estimate, not a utility invoice, and not a forecast Anthropic has published. The project says it found no direct U.S. renewable commitment in public disclosures, while quoting Anthropic's statement that it is working to broaden the mix. A chat subscription does not show you this fuel split.",
+  "friendlyWhyItMatters": "That is the project's estimate. It is not a bill from a power company, and Anthropic has not published this forecast. The project says it found no direct U.S. renewable-power commitment in public papers, while quoting Anthropic's statement that it is working to add more kinds of energy. A chat subscription does not show you this fuel mix.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-23"
+  }
+}

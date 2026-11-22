@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-11-21T20:10:54Z",
+  "generatedAtUtc": "2026-11-22T20:11:04Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-11-23",
+      "slug": "2026-11-23",
+      "status": "published",
+      "publicationDateUtc": "2026-11-22T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "A lower loss is not a switch. A prompt can still leave.",
+      "friendlyHeader": "A lower score is not a new button. A prompt can still be kept.",
+      "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, OpenAI's chief scientist published the lab's pretraining loss and asked other labs to share one number. OpenRouter pulled 125 endpoints off its zero-retention list after researchers found some providers were not keeping prompts where the policy said. A separate project estimates that most of Anthropic's contracted U.S. power in 2028 still comes from gas.",
+      "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, OpenAI's chief scientist published a score the lab uses to track its base models, and asked other labs to publish one too. OpenRouter removed 125 model endpoints from its do-not-keep list, after researchers found some providers were not treating prompts the way their policies said. A separate project estimates that most of the U.S. power behind Anthropic's contracts in 2028 still comes from gas.",
+      "itemCount": 13,
+      "href": "issues/2026-11-23.html",
+      "dataUrl": "data/daily-publications/2026-11-23.json"
+    },
     {
       "id": "daily-publication_2026-11-22",
       "slug": "2026-11-22",

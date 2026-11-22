@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-23_01_a-lower-loss-is-not-a-feature-you-can-switch-on_b0ef78d2",
+  "sourceKind": "research",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/perplexity-and-intelligence/",
+  "canonicalUrl": "https://openai.com/index/perplexity-and-intelligence/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-22T20:11:03Z",
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "title": "A lower loss is not a feature you can switch on.",
+  "friendlyTitle": "A lower score is not a feature you can turn on.",
+  "summary": "On 22 November, OpenAI chief scientist Jakub Pachocki published the lab's log-perplexity on a held-out slice of its internal codebase, from GPT-3.5 at about 0.99 to an internal model below that. He says fluent chat, useful chain-of-thought, and later results in cybersecurity and mathematics showed up as that number fell, including groundbreaking math once a model reached about 0.76.",
+  "friendlySummary": "On 22 November, OpenAI's chief scientist, Jakub Pachocki, published a score the lab uses on its own code. Lower means the base model predicts the next piece of text better. He puts GPT-3.5 near 0.99, and says an internal model near 0.76 started producing serious math results. He also ties earlier drops to fluent chat, step-by-step reasoning, and later work in cybersecurity and mathematics.",
+  "whyItMatters": "Those thresholds are OpenAI's reading of its own metric, on its own code dataset, not a public test you can rerun. Pachocki wants labs to stop at a shared perplexity limit until monitoring catches up, and he says he does not know what appears in the 0.68 to 0.7 window. A lower loss is not a button in ChatGPT.",
+  "friendlyWhyItMatters": "Those cutoffs are OpenAI's reading of its own score, on its own code. You cannot rerun the test. Pachocki wants labs to pause at a shared score until they can watch models more carefully, and he says he does not know what shows up between 0.68 and 0.7. A lower score is not a new setting in ChatGPT.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-23"
+  }
+}

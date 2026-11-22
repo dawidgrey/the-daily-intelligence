@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-21T20:10:53Z",
+  "generatedAtUtc": "2026-11-22T20:11:03Z",
   "items": [
     {
-      "id": "content-item_2026-11-22_01_inkling-2-mini-loops-the-middle-the-scores-are-the-lab-s_b9db119f",
-      "sourceKind": "product",
-      "sourceName": "Thinking Machines",
-      "title": "Inkling 2 Mini loops the middle. The scores are the lab's.",
-      "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini/"
-    },
-    {
-      "id": "content-item_2026-11-22_02_gemini-4-neon-is-3-in-and-15-out-the-free-app-may-not-pick-it_0c3c8b23",
-      "sourceKind": "product",
-      "sourceName": "Google DeepMind",
-      "title": "Gemini 4 Neon is $3 in and $15 out. The free app may not pick it.",
-      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-    },
-    {
-      "id": "content-item_2026-11-22_03_a-watermark-is-a-mark-it-is-not-a-fact-check_1bd26c8e",
-      "sourceKind": "product",
+      "id": "content-item_2026-11-23_01_a-lower-loss-is-not-a-feature-you-can-switch-on_b0ef78d2",
+      "sourceKind": "research",
       "sourceName": "OpenAI",
-      "title": "A watermark is a mark. It is not a fact check.",
-      "sourceUrl": "https://openai.com/research/verify/"
+      "title": "A lower loss is not a feature you can switch on.",
+      "sourceUrl": "https://openai.com/index/perplexity-and-intelligence/"
     },
     {
-      "id": "content-item_2026-11-22_04_muse-read-a-signal-reminder-reuters-could-not-tell-a-mix-up-from-a-guess_0fbbf8b0",
+      "id": "content-item_2026-11-23_02_zero-retention-was-a-label-openrouter-pulled-125-endpoints_7893687c",
       "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Muse read a Signal reminder. Reuters could not tell a mix-up from a guess.",
-      "sourceUrl": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/"
+      "sourceName": "OpenRouter",
+      "title": "Zero retention was a label. OpenRouter pulled 125 endpoints.",
+      "sourceUrl": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
     },
     {
-      "id": "content-item_2026-11-22_05_a-text-message-agent-is-a-list-it-is-not-a-test_01945f6a",
+      "id": "content-item_2026-11-23_03_the-87-percent-is-an-estimate-it-is-not-a-power-bill_bf1d56f7",
+      "sourceKind": "research",
+      "sourceName": "Better Data Center Project",
+      "title": "The 87 percent is an estimate. It is not a power bill.",
+      "sourceUrl": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/"
+    },
+    {
+      "id": "content-item_2026-11-23_04_a-butler-leaves-with-you-a-gardener-stays-with-the-repo_9a025280",
+      "sourceKind": "article",
+      "sourceName": "Nicholas Charriere",
+      "title": "A butler leaves with you. A gardener stays with the repo.",
+      "sourceUrl": "https://nicholascharriere.com/blog/butlers-and-gardeners/"
+    },
+    {
+      "id": "content-item_2026-11-23_05_a-proof-checks-the-property-it-does-not-check-the-question_827e7997",
+      "sourceKind": "article",
+      "sourceName": "Leangineer",
+      "title": "A proof checks the property. It does not check the question.",
+      "sourceUrl": "https://leangineer.com/blog/checking-agent-code/"
+    },
+    {
+      "id": "content-item_2026-11-23_06_the-schema-can-wait-the-tool-name-still-goes-in_57728669",
+      "sourceKind": "product",
+      "sourceName": "Google",
+      "title": "The schema can wait. The tool name still goes in.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    {
+      "id": "content-item_2026-11-23_07_bell-says-the-intruder-was-agentic-it-has-not-said-how_6c623452",
+      "sourceKind": "article",
+      "sourceName": "BleepingComputer",
+      "title": "Bell says the intruder was agentic. It has not said how.",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/"
+    },
+    {
+      "id": "content-item_2026-11-23_08_the-face-form-is-not-the-contract-the-one-deal-was-direct_89298d3b",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "A text-message agent is a list. It is not a test.",
-      "sourceUrl": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
+      "title": "The face form is not the contract. The one deal was direct.",
+      "sourceUrl": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
     },
     {
-      "id": "content-item_2026-11-22_06_coding-tasks-are-getting-longer-judgment-is-still-the-gap_5fc49c0e",
-      "sourceKind": "research",
-      "sourceName": "METR",
-      "title": "Coding tasks are getting longer. Judgment is still the gap.",
-      "sourceUrl": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
-    },
-    {
-      "id": "content-item_2026-11-22_07_pulling-the-private-reasoning-got-harder-that-is-openai-s-test_3ea993db",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "Pulling the private reasoning got harder. That is OpenAI's test.",
-      "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation"
-    },
-    {
-      "id": "content-item_2026-11-22_08_gpt-6-2-is-briefer-by-default-old-be-concise-prompts-can-cut-too-much_d536e38a",
-      "sourceKind": "article",
-      "sourceName": "The Decoder",
-      "title": "GPT-6.2 is briefer by default. Old 'be concise' prompts can cut too much.",
-      "sourceUrl": "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/"
-    },
-    {
-      "id": "content-item_2026-11-22_09_two-pcs-can-share-a-model-the-insider-build-is-not-out-yet_235d7947",
+      "id": "content-item_2026-11-23_09_the-radio-became-text-in-under-30-seconds-a-person-still-sends-the-alert_b224850c",
       "sourceKind": "product",
-      "sourceName": "Microsoft",
-      "title": "Two PCs can share a model. The Insider build is not out yet.",
-      "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+      "sourceName": "Google",
+      "title": "The radio became text in under 30 seconds. A person still sends the alert.",
+      "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/"
     },
     {
-      "id": "content-item_2026-11-22_10_loom-flags-a-stale-note-it-does-not-rewrite-it_34654b01",
+      "id": "content-item_2026-11-23_10_gemini-is-on-more-cheap-android-phones-the-gate-is-go-edition_03ca256a",
       "sourceKind": "product",
-      "sourceName": "ClickHouse",
-      "title": "Loom flags a stale note. It does not rewrite it.",
-      "sourceUrl": "https://clickhouse.com/blog/introducing-loom-agent-memory-that-keeps-up-with-your-code"
+      "sourceName": "Google",
+      "title": "Gemini is on more cheap Android phones. The gate is Go edition.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
     },
     {
-      "id": "content-item_2026-11-22_11_mastra-ai-mastra-a-typescript-framework-with-a-pause-for-approval_355f618a",
+      "id": "content-item_2026-11-23_11_rtk-ai-rtk-less-command-output-for-the-agent-not-90-percent-off-the-bill_7366ec38",
       "sourceKind": "github",
-      "sourceName": "GitHub trending TypeScript",
-      "title": "mastra-ai/mastra: a TypeScript framework, with a pause for approval",
-      "sourceUrl": "https://github.com/mastra-ai/mastra"
+      "sourceName": "GitHub",
+      "title": "rtk-ai/rtk: less command output for the agent. Not 90 percent off the bill.",
+      "sourceUrl": "https://github.com/rtk-ai/rtk"
     },
     {
-      "id": "content-item_2026-11-22_12_awslabs-cli-agent-orchestrator-several-coding-clis-in-separate-terminals_0fa0232f",
+      "id": "content-item_2026-11-23_12_pytorch-torchtitan-a-training-stack-on-today-s-list-not-a-chatbot_c07b1f74",
       "sourceKind": "github",
-      "sourceName": "GitHub trending Python",
-      "title": "awslabs/cli-agent-orchestrator: several coding CLIs, in separate terminals",
-      "sourceUrl": "https://github.com/awslabs/cli-agent-orchestrator"
+      "sourceName": "GitHub",
+      "title": "pytorch/torchtitan: a training stack on today's list, not a chatbot",
+      "sourceUrl": "https://github.com/pytorch/torchtitan"
     },
     {
-      "id": "content-item_2026-11-22_13_tianma-if-edgeever-notes-you-host-with-an-mcp-door_a8749d9c",
+      "id": "content-item_2026-11-23_13_0xplaygrounds-rig-a-rust-toolkit-for-llm-apps-not-a-chat-window_70ed01e3",
       "sourceKind": "github",
-      "sourceName": "GitHub trending TypeScript",
-      "title": "tianma-if/edgeever: notes you host, with an MCP door",
-      "sourceUrl": "https://github.com/tianma-if/edgeever"
+      "sourceName": "GitHub",
+      "title": "0xPlaygrounds/rig: a Rust toolkit for LLM apps, not a chat window",
+      "sourceUrl": "https://github.com/0xPlaygrounds/rig"
     }
   ]
 }

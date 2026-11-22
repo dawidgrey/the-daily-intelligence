@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-23_09_the-radio-became-text-in-under-30-seconds-a-person-still-sends-the-alert_b224850c",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/",
+  "canonicalUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-22T20:11:03Z",
+  "createdAtUtc": "2026-11-22T20:11:03Z",
+  "updatedAtUtc": "2026-11-22T20:11:03Z",
+  "title": "The radio became text in under 30 seconds. A person still sends the alert.",
+  "friendlyTitle": "The radio became text in under 30 seconds. A person still sends the warning.",
+  "summary": "On 20 November, Google said a Gemini tool built with Watch Duty turns noisy fire-radio audio into text and flags a new dispatch in under 30 seconds. Google says word error on degraded radio fell from 38 percent to 22.34 percent, and that the tool transcribes more than 200 hours a day from about 400 feeds.",
+  "friendlySummary": "On 20 November, Google said a Gemini tool built with Watch Duty turns noisy fire-radio audio into text and marks a new dispatch in under 30 seconds. Google says mistakes in the words, on bad radio audio, fell from 38 percent to 22.34 percent. It says the tool writes down more than 200 hours of speech a day from about 400 feeds.",
+  "whyItMatters": "Those figures are Google's. Volunteer satisfaction with radio transcription, also Google's number, rose from 35.3 percent to 92.3 percent. Reporters still verify the incident before an alert goes out. A transcript is not an order to leave.",
+  "friendlyWhyItMatters": "Those figures are Google's. Google also says volunteer satisfaction with the radio transcript rose from 35.3 percent to 92.3 percent. Reporters still check the incident before a warning goes out. A transcript is not an order to leave.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-23"
+  }
+}
