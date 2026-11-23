@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_09_nine-integer-runs-one-hash-the-text-still-forked-once-in-float_25bc6a6f",
+  "sourceKind": "research",
+  "sourceName": "Nathan Barry",
+  "sourceUrl": "https://nathan.rs/posts/detllm/",
+  "canonicalUrl": "https://nathan.rs/posts/detllm/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "Nine integer runs, one hash. The text still forked once in float.",
+  "friendlyTitle": "Nine whole-number runs gave one fingerprint. The decimal runs did not.",
+  "summary": "Nathan Barry's 23 November post describes DetLLM, an integer-only forward pass of Qwen3-0.6B. The same prompt, greedy-decoded for 512 tokens, produced one int8 hash across nine setups: A100, H100, two server CPUs, and an M1 Pro, including batch size and split prefill. The nine fp16 runs produced nine hashes.",
+  "friendlySummary": "Nathan Barry's 23 November post describes DetLLM, a version of the small Qwen3-0.6B model that does every step with whole numbers, not decimal numbers. The same prompt, asked for 512 more words in the most likely path, gave one fingerprint across nine setups. Those setups included two Nvidia chips, two server processors, and a Mac. The nine decimal runs gave nine different fingerprints.",
+  "whyItMatters": "On that prompt, eight of the nine fp16 runs still emitted the same 512 tokens. The M1 Pro tied at step 457 and the text forked. Integer addition removes the batch-order leak. It does not remove the quality cost of 8-bit math, and the post says the int8 prefill path is not a fair speed comparison. A matching hash on a 0.6B model is not a guarantee for the model you serve.",
+  "friendlyWhyItMatters": "On that prompt, eight of the nine decimal runs still wrote the same 512 words. The Mac tied at step 457, and the text split. Whole-number addition removes one reason the same prompt can change when other people are using the server. It does not remove the quality cost of using only 8 bits. The post also says the speed comparison is not fair. A matching fingerprint on a tiny model is not a promise for the model you use.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

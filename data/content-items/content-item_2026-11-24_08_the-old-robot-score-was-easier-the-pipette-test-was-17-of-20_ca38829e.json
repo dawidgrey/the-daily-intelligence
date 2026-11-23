@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_08_the-old-robot-score-was-easier-the-pipette-test-was-17-of-20_ca38829e",
+  "sourceKind": "research",
+  "sourceName": "Allen Institute for AI",
+  "sourceUrl": "https://huggingface.co/blog/allenai/robotrack",
+  "canonicalUrl": "https://huggingface.co/blog/allenai/robotrack",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "The old robot score was easier. The pipette test was 17 of 20.",
+  "friendlyTitle": "The old robot test was easier. The pipette test was 17 out of 20.",
+  "summary": "On 23 November, the Allen Institute for AI released RoboTrack, a point-tracking benchmark and a synthetic training set for robots that grasp objects. RoboTrack-Bench has 307 human-checked videos and 2,522 tracks, from robots and human hands, including clutter and blocked views. Every tracker they tested scored lower there than on RoboTAP, by 3.0 to 6.6 points of Average Jaccard.",
+  "friendlySummary": "On 23 November, the Allen Institute for AI released RoboTrack, a test and a training set for following a point on an object while a robot grabs it. The test has 307 videos checked by people, and 2,522 tracks, including clutter and blocked views. Every tracker they tried scored lower on this test than on an older robot test, by 3.0 to 6.6 points.",
+  "whyItMatters": "CoWTracker, the strongest off-the-shelf model in the post, fell from 70.5 on RoboTAP to 63.9 on the new bench. On 20 pipette layouts, their RoboTracker finished the transfer in 17, against 8 for object masks and 5 for optical flow. The post says long blocks, reappearing points, and small objects still fail. A better tracker is not a lab robot you can buy, and a simulated cup is not a vial.",
+  "friendlyWhyItMatters": "The strongest ready-made tracker in the post fell from 70.5 on the old test to 63.9 on the new one. On 20 layouts of a pipette task, their tracker finished the move 17 times. A method that looks for the object's outline finished 8. A method that follows motion finished 5. The post says long blocks, points that vanish and return, and small objects still fail. A better tracker is not a lab robot you can buy.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

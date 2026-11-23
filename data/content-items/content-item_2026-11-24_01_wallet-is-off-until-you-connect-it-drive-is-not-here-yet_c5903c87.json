@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_01_wallet-is-off-until-you-connect-it-drive-is-not-here-yet_c5903c87",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "canonicalUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "Wallet is off until you connect it. Drive is not here yet.",
+  "friendlyTitle": "Your wallet stays off until you connect it. Drive is not on yet.",
+  "summary": "On 23 November, Google said Personal Intelligence in Search's AI Mode can now connect to Google Wallet, starting to roll out that day. Drive, and a link to the Gemini app, are described as following in the coming weeks. Gmail, Calendar, and Photos were already available. Connecting is optional, and Google says you can turn each app off.",
+  "friendlySummary": "On 23 November, Google said Search's AI Mode can now connect to Google Wallet, and that this is starting to roll out. Drive, and a link to the Gemini app, are coming in the next few weeks. Gmail, Calendar, and Photos were already available. You choose each app. Google says you can turn a connection off.",
+  "whyItMatters": "If you connect Wallet, Google says AI Mode can read account information and cannot move, manage, or invest the money. A coming Personalization icon is meant to show what context a reply used. Recent-search tailoring in AI Overviews and AI Mode is also starting. A connected receipt is not a financial adviser, and a setting you have not opened is not on.",
+  "friendlyWhyItMatters": "If you connect Wallet, Google says AI Mode can read what is in the account. It cannot move, manage, or invest the money. A new icon, coming soon, is meant to show what personal context a reply used. Search may also start using your recent searches to tailor later answers. A connected receipt is not a money adviser. A setting you have not opened is not on.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

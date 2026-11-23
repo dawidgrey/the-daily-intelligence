@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_10_mistral-matched-the-bug-count-the-run-took-148-minutes_d8039357",
+  "sourceKind": "article",
+  "sourceName": "Heal",
+  "sourceUrl": "https://www.heal.dev/blog/harness-and-benchmark-engineering-1",
+  "canonicalUrl": "https://www.heal.dev/blog/harness-and-benchmark-engineering-1",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "Mistral matched the bug count. The run took 148 minutes.",
+  "friendlyTitle": "The cheaper model found as many bugs. The run took 148 minutes.",
+  "summary": "On 23 November, Heal published a harness test on one product, Sisyf, and two features. After three tuning passes, Heal's agent with Mistral Large 4 found 34 bugs the company's judge accepted, against 33 with Claude Opus 5.5. Eighteen were the same bugs. The tuned Mistral run cost about $3 per accepted bug, against $5 with Claude, and took 148 minutes a run against 50.",
+  "friendlySummary": "On 23 November, Heal published a test of the software around a model, on one product and two features. After three rounds of tuning, its helper with Mistral Large 4 found 34 bugs the company's checker accepted. The same helper with Claude Opus 5.5 found 33. Eighteen bugs were the same. The tuned Mistral run cost about $3 per accepted bug, against $5 with Claude, and took 148 minutes a run against 50.",
+  "whyItMatters": "The judge was Claude Opus 5.5. Disputed findings were ruled by Sisyf's product owner, who wrote the post. Mistral's tuned runs still had 26 percent of tests rejected, against 8 percent for Claude. The 32 runs per model cost $269 at Anthropic and $129 at Mistral. A match on one product is not a model ranking, and a found bug is not a fix.",
+  "friendlyWhyItMatters": "The checker was Claude Opus 5.5. When the two readings disagreed, the product owner, who wrote the post, made the call. Even after tuning, 26 percent of Mistral's tests were rejected, against 8 percent for Claude. The full set of runs cost $269 at Anthropic and $129 at Mistral. A tie on one product is not a ranking of the models. A found bug is not a fix.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

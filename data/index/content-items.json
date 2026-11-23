@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-22T20:11:03Z",
+  "generatedAtUtc": "2026-11-23T20:11:49Z",
   "items": [
     {
-      "id": "content-item_2026-11-23_01_a-lower-loss-is-not-a-feature-you-can-switch-on_b0ef78d2",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "A lower loss is not a feature you can switch on.",
-      "sourceUrl": "https://openai.com/index/perplexity-and-intelligence/"
-    },
-    {
-      "id": "content-item_2026-11-23_02_zero-retention-was-a-label-openrouter-pulled-125-endpoints_7893687c",
-      "sourceKind": "article",
-      "sourceName": "OpenRouter",
-      "title": "Zero retention was a label. OpenRouter pulled 125 endpoints.",
-      "sourceUrl": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
-    },
-    {
-      "id": "content-item_2026-11-23_03_the-87-percent-is-an-estimate-it-is-not-a-power-bill_bf1d56f7",
-      "sourceKind": "research",
-      "sourceName": "Better Data Center Project",
-      "title": "The 87 percent is an estimate. It is not a power bill.",
-      "sourceUrl": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/"
-    },
-    {
-      "id": "content-item_2026-11-23_04_a-butler-leaves-with-you-a-gardener-stays-with-the-repo_9a025280",
-      "sourceKind": "article",
-      "sourceName": "Nicholas Charriere",
-      "title": "A butler leaves with you. A gardener stays with the repo.",
-      "sourceUrl": "https://nicholascharriere.com/blog/butlers-and-gardeners/"
-    },
-    {
-      "id": "content-item_2026-11-23_05_a-proof-checks-the-property-it-does-not-check-the-question_827e7997",
-      "sourceKind": "article",
-      "sourceName": "Leangineer",
-      "title": "A proof checks the property. It does not check the question.",
-      "sourceUrl": "https://leangineer.com/blog/checking-agent-code/"
-    },
-    {
-      "id": "content-item_2026-11-23_06_the-schema-can-wait-the-tool-name-still-goes-in_57728669",
+      "id": "content-item_2026-11-24_01_wallet-is-off-until-you-connect-it-drive-is-not-here-yet_c5903c87",
       "sourceKind": "product",
       "sourceName": "Google",
-      "title": "The schema can wait. The tool name still goes in.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+      "title": "Wallet is off until you connect it. Drive is not here yet.",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
     },
     {
-      "id": "content-item_2026-11-23_07_bell-says-the-intruder-was-agentic-it-has-not-said-how_6c623452",
+      "id": "content-item_2026-11-24_02_amazon-agreed-to-buy-the-stack-the-post-does-not-name-a-price_980303f8",
       "sourceKind": "article",
-      "sourceName": "BleepingComputer",
-      "title": "Bell says the intruder was agentic. It has not said how.",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/"
+      "sourceName": "Amazon",
+      "title": "Amazon agreed to buy the stack. The post does not name a price.",
+      "sourceUrl": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
     },
     {
-      "id": "content-item_2026-11-23_08_the-face-form-is-not-the-contract-the-one-deal-was-direct_89298d3b",
+      "id": "content-item_2026-11-24_03_the-loop-is-28-layers-twice-the-published-scores-are-from-a-30b-test_5094532b",
+      "sourceKind": "product",
+      "sourceName": "Z.ai",
+      "title": "The loop is 28 layers, twice. The published scores are from a 30B test.",
+      "sourceUrl": "https://z.ai/blog/glm-5.4"
+    },
+    {
+      "id": "content-item_2026-11-24_04_the-stipend-is-up-to-8-000-the-pilot-is-not-worldwide_9671c00c",
+      "sourceKind": "product",
+      "sourceName": "OpenAI",
+      "title": "The stipend is up to $8,000. The pilot is not worldwide.",
+      "sourceUrl": "https://openai.com/openworks/"
+    },
+    {
+      "id": "content-item_2026-11-24_05_the-agents-cut-a-circuit-s-cost-the-machine-to-run-it-is-not-here_9dddeb89",
+      "sourceKind": "research",
+      "sourceName": "Google DeepMind",
+      "title": "The agents cut a circuit's cost. The machine to run it is not here.",
+      "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    },
+    {
+      "id": "content-item_2026-11-24_06_36-milliseconds-is-one-research-gpu-it-is-not-an-app_cdf9ae31",
+      "sourceKind": "research",
+      "sourceName": "Apple",
+      "title": "36 milliseconds is one research GPU. It is not an app.",
+      "sourceUrl": "https://apple-aiml-research.github.io/ml-fastframes/"
+    },
+    {
+      "id": "content-item_2026-11-24_07_sierra-says-30-billion-that-is-the-round-not-your-support-queue_d6a5b08e",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "The face form is not the contract. The one deal was direct.",
-      "sourceUrl": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
+      "title": "Sierra says $30 billion. That is the round, not your support queue.",
+      "sourceUrl": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
     },
     {
-      "id": "content-item_2026-11-23_09_the-radio-became-text-in-under-30-seconds-a-person-still-sends-the-alert_b224850c",
-      "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "The radio became text in under 30 seconds. A person still sends the alert.",
-      "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/"
+      "id": "content-item_2026-11-24_08_the-old-robot-score-was-easier-the-pipette-test-was-17-of-20_ca38829e",
+      "sourceKind": "research",
+      "sourceName": "Allen Institute for AI",
+      "title": "The old robot score was easier. The pipette test was 17 of 20.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/robotrack"
     },
     {
-      "id": "content-item_2026-11-23_10_gemini-is-on-more-cheap-android-phones-the-gate-is-go-edition_03ca256a",
-      "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "Gemini is on more cheap Android phones. The gate is Go edition.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+      "id": "content-item_2026-11-24_09_nine-integer-runs-one-hash-the-text-still-forked-once-in-float_25bc6a6f",
+      "sourceKind": "research",
+      "sourceName": "Nathan Barry",
+      "title": "Nine integer runs, one hash. The text still forked once in float.",
+      "sourceUrl": "https://nathan.rs/posts/detllm/"
     },
     {
-      "id": "content-item_2026-11-23_11_rtk-ai-rtk-less-command-output-for-the-agent-not-90-percent-off-the-bill_7366ec38",
+      "id": "content-item_2026-11-24_10_mistral-matched-the-bug-count-the-run-took-148-minutes_d8039357",
+      "sourceKind": "article",
+      "sourceName": "Heal",
+      "title": "Mistral matched the bug count. The run took 148 minutes.",
+      "sourceUrl": "https://www.heal.dev/blog/harness-and-benchmark-engineering-1"
+    },
+    {
+      "id": "content-item_2026-11-24_11_t8y2-dbx-a-database-client-with-an-ai-helper-not-a-model_d41117b8",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "rtk-ai/rtk: less command output for the agent. Not 90 percent off the bill.",
-      "sourceUrl": "https://github.com/rtk-ai/rtk"
+      "title": "t8y2/dbx: a database client with an AI helper, not a model",
+      "sourceUrl": "https://github.com/t8y2/dbx"
     },
     {
-      "id": "content-item_2026-11-23_12_pytorch-torchtitan-a-training-stack-on-today-s-list-not-a-chatbot_c07b1f74",
+      "id": "content-item_2026-11-24_12_saladday-cc-switch-cli-a-switch-for-coding-clis-not-a-new-model_6a103728",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "pytorch/torchtitan: a training stack on today's list, not a chatbot",
-      "sourceUrl": "https://github.com/pytorch/torchtitan"
+      "title": "SaladDay/cc-switch-cli: a switch for coding CLIs, not a new model",
+      "sourceUrl": "https://github.com/SaladDay/cc-switch-cli"
     },
     {
-      "id": "content-item_2026-11-23_13_0xplaygrounds-rig-a-rust-toolkit-for-llm-apps-not-a-chat-window_70ed01e3",
+      "id": "content-item_2026-11-24_13_toeverything-affine-a-notebook-you-can-host-not-a-model_fd97a6d5",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "0xPlaygrounds/rig: a Rust toolkit for LLM apps, not a chat window",
-      "sourceUrl": "https://github.com/0xPlaygrounds/rig"
+      "title": "toeverything/AFFiNE: a notebook you can host, not a model",
+      "sourceUrl": "https://github.com/toeverything/AFFiNE"
     }
   ]
 }

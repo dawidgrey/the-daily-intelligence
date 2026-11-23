@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_03_the-loop-is-28-layers-twice-the-published-scores-are-from-a-30b-test_5094532b",
+  "sourceKind": "product",
+  "sourceName": "Z.ai",
+  "sourceUrl": "https://z.ai/blog/glm-5.4",
+  "canonicalUrl": "https://z.ai/blog/glm-5.4",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "The loop is 28 layers, twice. The published scores are from a 30B test.",
+  "friendlyTitle": "The new model runs 28 layers twice. The published scores are from a smaller test.",
+  "summary": "On 23 November, Z.ai introduced GLM-5.4, a 750-billion-parameter model that runs 28 layers of its GLM-5 base twice. Z.ai says that raises depth without adding parameters, and that the flagship reaches intelligence comparable to models of 2 to 3 trillion parameters. That comparison is Z.ai's. The post does not publish benchmark scores for the 750B model.",
+  "friendlySummary": "On 23 November, Z.ai introduced GLM-5.4, a model with 750 billion parameters. It runs one block of 28 layers twice, instead of adding more parameters. Z.ai says this makes it about as capable as models with 2 to 3 trillion parameters. That is Z.ai's claim. The post does not publish test scores for the 750-billion model.",
+  "whyItMatters": "The numbers in the post are from a 30B test with the same architecture, about 10 percent more training compute, and the largest gains on math, science, and long context. Z.ai says thinking text on most of those tests got 10 to 14 percent shorter. You can try it in Z.ai Chat, ZCode, and the coding plan. The API is coming later, and weights are planned after more safety work. A loop is not a score, and a long thinking pass is a limitation Z.ai names itself.",
+  "friendlyWhyItMatters": "The scores in the post come from a 30-billion-parameter test of the same design, with about 10 percent more training. The biggest gains were on math, science, and long documents. Z.ai says the written thinking on most of those tests got 10 to 14 percent shorter. You can try the model in Z.ai chat and its coding tools. The API is not out yet, and the weights are planned only after more safety work. A second pass is not a score. Z.ai also says the model can get stuck thinking for too long.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

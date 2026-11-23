@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_12_saladday-cc-switch-cli-a-switch-for-coding-clis-not-a-new-model_6a103728",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/SaladDay/cc-switch-cli",
+  "canonicalUrl": "https://github.com/SaladDay/cc-switch-cli",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "SaladDay/cc-switch-cli: a switch for coding CLIs, not a new model",
+  "friendlyTitle": "CC Switch: a switch for coding tools, not a new model",
+  "summary": "CC Switch CLI is on today's Rust trending list, with 8 stars today and about 5,600 in total. It is a local command-line tool for Claude Code, Codex, and Gemini CLI: providers, prompts, skills, and MCP settings in one place. The repo is MIT licensed. The latest release is v5.11.4, from 17 November. The latest commit on the default branch is from the same day, so today's stars are not a release.",
+  "friendlySummary": "CC Switch CLI is on today's Rust trending list, with 8 new stars today and about 5,600 in total. It is a local command-line tool for Claude Code, Codex, and Gemini CLI. It keeps providers, prompts, skills, and MCP settings in one place. The license is MIT. The latest release is version 5.11.4, from 17 November. The latest commit on the default branch is from the same day, so today's stars are not a new release.",
+  "whyItMatters": "Use it if you already pay for more than one coding CLI and want to change which provider a tool uses without editing each config by hand. Eight stars today means it is on the list, not that it is the breakout. A switch does not pick a better answer, and it does not check the code the agent writes.",
+  "friendlyWhyItMatters": "Use it if you already pay for more than one coding tool and want to change which provider a tool uses without editing each settings file by hand. Eight new stars today means it is on the list. It does not mean it is the most popular new project. A switch does not pick a better answer, and it does not check the code the helper writes.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

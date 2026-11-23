@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_11_t8y2-dbx-a-database-client-with-an-ai-helper-not-a-model_d41117b8",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/t8y2/dbx",
+  "canonicalUrl": "https://github.com/t8y2/dbx",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "t8y2/dbx: a database client with an AI helper, not a model",
+  "friendlyTitle": "DBX: a database app with an AI helper, not a model",
+  "summary": "DBX is on today's Rust trending list, with 95 stars today and about 31,200 in total. It is a roughly 25 MB desktop, CLI, and Docker client for more than 100 databases, including MySQL, PostgreSQL, SQLite, and Redis. The README also lists a built-in AI assistant and an MCP server. The repo is Apache-2.0. The latest tagged release is v0.6.72, from 19 November, and the main branch had a commit this morning.",
+  "friendlySummary": "DBX is on today's Rust trending list, with 95 new stars today and about 31,200 in total. It is a small desktop, command-line, and Docker app, about 25 MB, for more than 100 databases, including MySQL, PostgreSQL, SQLite, and Redis. The README also lists a built-in AI helper and an MCP server. The license is Apache-2.0. The latest tagged release is version 0.6.72, from 19 November, and the main branch had a new commit this morning.",
+  "whyItMatters": "Use it if you want a local client for the databases you already run, and a helper that can sit next to the query window. The assistant still needs a model you connect. A suggested query is not a query you have read, and 95 stars today means it is on the list, not that the database work is new.",
+  "friendlyWhyItMatters": "Use it if you want a database app on your own computer, and a helper next to the query window. The helper still needs a model you connect. A suggested query is not a query you have read. 95 new stars today means it is on the list. It does not mean the database work is new.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}

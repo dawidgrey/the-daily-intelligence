@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-11-24",
+  "slug": "2026-11-24",
+  "status": "published",
+  "publicationDateUtc": "2026-11-23T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The wallet stays off until you connect it. The 750B score is not in the post.",
+  "friendlyHeader": "Search can see your spending only if you turn that on. The big model did not publish its own score.",
+  "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, Google is letting Search's AI Mode read Wallet if you opt in, and says Drive follows in the coming weeks. Amazon agreed to buy Decart's chip-optimization stack; its post does not name a price. Z.ai released a 750-billion-parameter loop model and published the score comparison on a 30-billion-parameter test, not on the flagship.",
+  "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, Google is letting Search look at Google Wallet if you choose to connect it. Google says Drive comes in the next few weeks. Amazon agreed to buy a startup's software for making AI chips run more efficiently. Amazon's post does not say the price. Z.ai released a very large new model, and the test scores in the post are from a much smaller trial model, not from the big one.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-11-24_01_wallet-is-off-until-you-connect-it-drive-is-not-here-yet_c5903c87",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_02_amazon-agreed-to-buy-the-stack-the-post-does-not-name-a-price_980303f8",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_03_the-loop-is-28-layers-twice-the-published-scores-are-from-a-30b-test_5094532b",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_04_the-stipend-is-up-to-8-000-the-pilot-is-not-worldwide_9671c00c",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_05_the-agents-cut-a-circuit-s-cost-the-machine-to-run-it-is-not-here_9dddeb89",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_06_36-milliseconds-is-one-research-gpu-it-is-not-an-app_cdf9ae31",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_07_sierra-says-30-billion-that-is-the-round-not-your-support-queue_d6a5b08e",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_08_the-old-robot-score-was-easier-the-pipette-test-was-17-of-20_ca38829e",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_09_nine-integer-runs-one-hash-the-text-still-forked-once-in-float_25bc6a6f",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_10_mistral-matched-the-bug-count-the-run-took-148-minutes_d8039357",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_11_t8y2-dbx-a-database-client-with-an-ai-helper-not-a-model_d41117b8",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_12_saladday-cc-switch-cli-a-switch-for-coding-clis-not-a-new-model_6a103728",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-24_13_toeverything-affine-a-notebook-you-can-host-not-a-model_fd97a6d5",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-11-24.json",
+    "itemCount": 13
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-24_06_36-milliseconds-is-one-research-gpu-it-is-not-an-app_cdf9ae31",
+  "sourceKind": "research",
+  "sourceName": "Apple",
+  "sourceUrl": "https://apple-aiml-research.github.io/ml-fastframes/",
+  "canonicalUrl": "https://apple-aiml-research.github.io/ml-fastframes/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-23T20:11:49Z",
+  "createdAtUtc": "2026-11-23T20:11:49Z",
+  "updatedAtUtc": "2026-11-23T20:11:49Z",
+  "title": "36 milliseconds is one research GPU. It is not an app.",
+  "friendlyTitle": "36 milliseconds is one research chip. It is not an app on your phone.",
+  "summary": "Apple researchers, with Cornell, posted FastFrames, a family of video models aimed at interactive latency. The page says the 1.3 billion-parameter variant runs at 36 milliseconds per frame, 28 responses a second, on one Nvidia B200, while matching a model the authors say is nearly 8 times slower. The 14 billion-parameter variant runs at 45 milliseconds per frame on eight B200s.",
+  "friendlySummary": "Apple researchers, with Cornell, posted FastFrames, a set of video models meant to answer fast enough for live interaction. The page says the smaller model, with 1.3 billion parameters, makes a frame in 36 milliseconds on one Nvidia B200 chip. That is 28 frames a second. The authors say it matches a model that is nearly 8 times slower. The larger model makes a frame in 45 milliseconds on eight of those chips.",
+  "whyItMatters": "Those times are the paper's, at 480p, on research GPUs, against the authors' chosen baselines. The page says VAE decoding and cache updates were more than half the old delay, and were replaced with lighter steps. Code is linked. A research demo is not a feature in Photos, and a B200 is not the phone in your pocket.",
+  "friendlyWhyItMatters": "Those times are the paper's, at a modest picture size, on research chips, against the models the authors chose. The page says two old steps, decoding the picture and updating memory, were more than half the delay, and were replaced with lighter steps. The code is linked. A research demo is not a feature in the Photos app. A B200 chip is not the phone in your pocket.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-24"
+  }
+}
