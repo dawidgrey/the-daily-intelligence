@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_03_fully-generated-tracks-start-coming-down-on-9-december-assisted-tracks-s_26c3ceae",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+  "canonicalUrl": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+  "credit": "Tidal (@TIDAL); Robert Anderson (@rsa)",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "Fully generated tracks start coming down on 9 December. Assisted tracks stay.",
+  "friendlyTitle": "Songs made fully by AI start coming down on 9 December. Songs only helped by AI can stay.",
+  "summary": "On 24 November, TechCrunch reported that Tidal will ban and remove tracks it classifies as fully AI-generated. Tidal said more than 43 percent of tracks uploaded in the past 90 days were AI-generated. Removal starts on 9 December, and Tidal said that would delete more than 29 million songs by the end of the year.",
+  "friendlySummary": "On 24 November, TechCrunch reported that Tidal will ban and remove tracks it calls fully AI-generated. Tidal said more than 43 percent of tracks uploaded in the past 90 days were made by AI. Removal starts on 9 December. Tidal said that would delete more than 29 million songs by the end of the year.",
+  "whyItMatters": "Tidal said it will reject about 80,000 to 85,000 tracks a day, including distributor deliveries whose metadata says the track is fully AI-made. Songs made with AI assistance can still be submitted. Tidal also said 27 million tracks, 6.3 percent of the catalog, are fully AI-generated, and 96 percent of those have no streams. Those figures are Tidal's. A detection label is not a hearing, and a track that stays up is not certified human.",
+  "friendlyWhyItMatters": "Tidal said it will turn away about 80,000 to 85,000 tracks a day. That includes tracks sent by distributors when the file data says the song is fully AI-made. A song that only used AI as help can still be sent in. Tidal also said 27 million tracks, 6.3 percent of the catalog, are fully AI-generated, and 96 percent of those have never been played. Those numbers are Tidal's. A detection label is not a hearing. A song that stays up is not proof that a person made every note.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

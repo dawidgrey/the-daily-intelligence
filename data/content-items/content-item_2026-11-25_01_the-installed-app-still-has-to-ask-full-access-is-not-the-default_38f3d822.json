@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_01_the-installed-app-still-has-to-ask-full-access-is-not-the-default_38f3d822",
+  "sourceKind": "product",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://claude.com/resources/articles/install-as-app",
+  "canonicalUrl": "https://claude.com/resources/articles/install-as-app",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "The installed app still has to ask. Full access is not the default.",
+  "friendlyTitle": "The new app still has to ask. Full access is not the starting setting.",
+  "summary": "On 24 November, Anthropic said Claude artifacts can be installed as Mac and Windows apps, in beta. An installed app gets its own icon and window, can use Claude and your connectors, and updates when the artifact is edited. Requests count toward the plan's usage limits.",
+  "friendlySummary": "On 24 November, Anthropic said a Claude artifact can be installed as a Mac or Windows app. This is a beta. The app gets its own icon and its own window. It can use Claude and the connections you already set up. It updates when the artifact is edited. Each request counts against your plan's usage.",
+  "whyItMatters": "The default permission is only what the artifact could already do in a browser. App permissions and full computer access are separate asks, and full access is limited to apps you made, or, on Team and Enterprise, apps made inside the organization. Claude asks again after every update. A part loaded from another website can change without a new ask. Anthropic does not review apps before install. HIPAA-ready and hybrid deployments cannot use it. Enterprise is off until an owner turns it on. You have to be online and signed in, and Claude Docs, Slides, and Sheets cannot be installed.",
+  "friendlyWhyItMatters": "At the start, the app can only do what it could already do in a browser. Extra permissions, and full access to your computer, are separate asks. Full access is only for apps you made, or, on a work plan, apps made inside your organization. Claude asks again after every update. A piece loaded from another website can change without a new ask. Anthropic does not check apps before you install them. Some work accounts cannot use it. On the top business plan, it stays off until an owner turns it on. You have to be online and signed in. Claude's document, slide, and sheet artifacts cannot be installed.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

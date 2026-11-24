@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_13_openai-codex-the-terminal-agent-is-not-the-website_a53af4b5",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/openai/codex",
+  "canonicalUrl": "https://github.com/openai/codex",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "openai/codex: the terminal agent is not the website",
+  "friendlyTitle": "Codex: the terminal helper is not the website",
+  "summary": "OpenAI's Codex repository has 136,336 stars and an Apache-2.0 license. GitHub showed a push on 24 November. The README describes Codex CLI as a coding agent that runs on your computer, separate from the editor add-on and from the cloud agent at chatgpt.com/codex.",
+  "friendlySummary": "OpenAI's Codex project has 136,336 stars and an Apache-2.0 license. GitHub showed an update on 24 November. The README describes Codex CLI as a coding helper that runs on your computer. It is separate from the editor add-on, and separate from the cloud helper at chatgpt.com/codex.",
+  "whyItMatters": "If you want a coding agent in the terminal, the CLI is the program that runs on your machine. A program on your computer is not a model on your computer. The README separates this CLI from the cloud agent, and a terminal session still has to follow the repository's own permissions.",
+  "friendlyWhyItMatters": "If you want a coding helper in the terminal, the CLI is the program that runs on your machine. A program on your computer is not a model on your computer. The README separates this CLI from the cloud helper. A terminal session still has to follow the project's own permissions.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

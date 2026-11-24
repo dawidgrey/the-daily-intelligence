@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_11_deepseek-ai-deepseek-harness-a-local-agent-shell-still-in-preview_889ea1c1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness",
+  "canonicalUrl": "https://github.com/deepseek-ai/deepseek-harness",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "deepseek-ai/deepseek-harness: a local agent shell, still in preview",
+  "friendlyTitle": "DeepSeek Harness: a local helper shell, still a preview",
+  "summary": "DeepSeek Harness has 286,526 stars and an MIT license. GitHub showed a push on 22 November. The README calls it an open-source agent harness in developer preview, built so that pieces can be swapped as plugins, and says there will be compatibility-breaking changes.",
+  "friendlySummary": "DeepSeek Harness has 286,526 stars and an MIT license. GitHub showed an update on 22 November. The README calls it an open-source helper shell in a developer preview. Parts can be swapped like plugins. The README says future updates can break older setups.",
+  "whyItMatters": "If you want to try DeepSeek's own agent shell, the README's npm command starts a local web page on port 3080. It also tells you to read the safety notice before running it. A developer preview is not a stable product, and a local page is not a statement about where the model call goes.",
+  "friendlyWhyItMatters": "If you want to try DeepSeek's own helper shell, the README's install command opens a local web page on port 3080. It also tells you to read the safety note before you run it. A developer preview is not a finished product. A page on your computer does not say where the model call goes.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

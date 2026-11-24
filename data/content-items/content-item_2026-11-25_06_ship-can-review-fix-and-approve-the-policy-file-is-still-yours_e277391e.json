@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_06_ship-can-review-fix-and-approve-the-policy-file-is-still-yours_e277391e",
+  "sourceKind": "product",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://claude.com/resources/articles/introducing-claude-ship",
+  "canonicalUrl": "https://claude.com/resources/articles/introducing-claude-ship",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "Ship can review, fix, and approve. The policy file is still yours.",
+  "friendlyTitle": "Claude can review a code change, fix it, and approve it. Your rules file still decides.",
+  "summary": "On 23 November, Anthropic introduced Claude Ship, in beta, for GitHub repositories on Team and Enterprise plans. It bundles Code Review, which is generally available, with two beta agents: PR Steward, which tries to fix failing checks and review comments, and Claude Approvals, which applies a policy file the team writes.",
+  "friendlySummary": "On 23 November, Anthropic introduced Claude Ship, in beta, for GitHub projects on Team and Enterprise plans. It includes Code Review, which is now generally available, plus two beta helpers. One tries to fix failed checks and review comments. The other applies a rules file the team writes.",
+  "whyItMatters": "An admin turns Code Review and PR Steward on per repository. Approvals can start in observe-only mode, and Anthropic recommends that before branch protection depends on it. Usage is billed on tokens. Approvals has no base charge, but a policy that uses Claude's review triggers a billed review even in observe mode. Ship is not available with zero data retention, the HIPAA configuration, or customer-managed encryption keys. A green policy check is not a human reading the diff, and `/ship` still has to obey the repository's branch rules.",
+  "friendlyWhyItMatters": "An admin turns the review and the fixer on one project at a time. The approval helper can start in a watch-only mode, and Anthropic says to do that before the project requires its approval. Use is billed by tokens. The approval helper has no base fee, but a rule that uses Claude's review still triggers a billed review, even in watch-only mode. Ship is not available on accounts with zero data retention, a health-privacy setup, or keys the customer manages. A green check is not a person reading the change. The `/ship` command still has to follow the project's branch rules.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

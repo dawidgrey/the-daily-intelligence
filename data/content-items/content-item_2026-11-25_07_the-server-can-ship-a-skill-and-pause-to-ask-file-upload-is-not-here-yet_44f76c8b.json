@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_07_the-server-can-ship-a-skill-and-pause-to-ask-file-upload-is-not-here-yet_44f76c8b",
+  "sourceKind": "product",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+  "canonicalUrl": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "The server can ship a skill, and pause to ask. File upload is not here yet.",
+  "friendlyTitle": "A connected tool can bring its own instructions, and pause to ask. Sending files is not here yet.",
+  "summary": "On 24 November, Anthropic said MCP servers can now ship skills with their tools, in public beta. Tasks and Elicitation are generally available, so a server can run a long job while Claude keeps working, or pause to ask the user through a form or link. File uploads, for PDFs, spreadsheets, and images, are described as rolling out soon.",
+  "friendlySummary": "On 24 November, Anthropic said an MCP server can now ship skills along with its tools. That part is a public beta. Two other features are generally available. One lets a server run a long job while Claude keeps working. The other lets a server pause and ask you, through a form or a link. Sending files, such as PDFs, spreadsheets, and images, is described as coming soon.",
+  "whyItMatters": "Skills over MCP is on by default for Pro, Max, and Ultra, available to Team once an admin enables it, and coming to Enterprise. Tasks and Elicitation are out for Pro, Max, and Ultra, and rolling out to Team and Enterprise. Anthropic says MCP now has more than 700 million monthly SDK downloads and more than 10,000 connectors for Claude. Those counts are Anthropic's. A skill that loads only when needed is not a smaller bill, and a server that can ask is not a server that can spend or delete on its own.",
+  "friendlyWhyItMatters": "Skills are on by default for Pro, Max, and Ultra. Team plans get them after an admin turns them on. Enterprise is still coming. The long-job and ask-first features are out for Pro, Max, and Ultra, and are rolling out to Team and Enterprise. Anthropic says MCP now has more than 700 million monthly downloads of its developer tools, and more than 10,000 connectors for Claude. Those counts are Anthropic's. A skill that loads only when needed is not a smaller bill. A server that can ask is not a server that can spend money or delete data on its own.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

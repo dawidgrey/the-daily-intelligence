@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_05_photoshop-2027-can-tag-the-file-the-times-told-freelancers-not-to-update_dc69597a",
+  "sourceKind": "article",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+  "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "Photoshop 2027 can tag the file. The Times told freelancers not to update.",
+  "friendlyTitle": "The new Photoshop can mark the file. The Times told freelance photographers not to update.",
+  "summary": "On 24 November, The Verge reported that The New York Times told freelance photographers not to use Photoshop 2027, release 28.0.0 and later updates, on assignment. An email seen by The Verge says the update uses AI in ways that may not be apparent, and that this can mark a photograph's metadata as AI-generated. A Times spokesperson confirmed the rule.",
+  "friendlySummary": "On 24 November, The Verge reported that The New York Times told freelance photographers not to use Photoshop 2027, release 28.0.0 and later updates, when working for the paper. An email seen by The Verge says the update uses AI in ways that may not be obvious, and that this can mark a photo's file data as AI-generated. A Times spokesperson confirmed the rule.",
+  "whyItMatters": "The Verge says it is not clear which tools trigger the tag, and that Adobe had not immediately answered. The November desktop update adds an AI Assisted Editor, a step-by-step assistant, prompt edits, new upscaling, and a tool that recomposes a frame. A newsroom rule is not a ban on the app for everyone else. A metadata flag is not a finding that the picture was invented.",
+  "friendlyWhyItMatters": "The Verge says it is not clear which tools add the mark. Adobe had not answered right away. The November update adds one toolbar for Photoshop's AI tools, a helper that walks through edits, edits you describe in words, new ways to enlarge a photo, and a tool that rearranges a picture for a different frame. A newsroom rule is not a ban for every photographer. A mark in the file data is not proof that the picture was made up.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

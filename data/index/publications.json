@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-11-23T20:11:51Z",
+  "generatedAtUtc": "2026-11-24T20:12:48Z",
   "items": [
+    {
+      "id": "daily-publication_2026-11-25",
+      "slug": "2026-11-25",
+      "status": "published",
+      "publicationDateUtc": "2026-11-24T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The app still has to ask. The share went under $83. The generated track has a date.",
+      "friendlyHeader": "The new app still has to ask. The share price fell under the offer price. Fully generated songs have a removal date.",
+      "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, Claude can install an artifact as a Mac or Windows app, and the permission is still yours. Anthropic's shares traded as low as $76, under the $83 IPO price. Tidal says fully AI-generated tracks start coming down on 9 December.",
+      "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, Claude can turn a chat tool into a Mac or Windows app, and it still has to ask before it touches your computer. Anthropic's shares traded as low as $76, under the $83 price from its stock debut. Tidal says songs made fully by AI start coming off the service on 9 December.",
+      "itemCount": 13,
+      "href": "issues/2026-11-25.html",
+      "dataUrl": "data/daily-publications/2026-11-25.json"
+    },
     {
       "id": "daily-publication_2026-11-24",
       "slug": "2026-11-24",

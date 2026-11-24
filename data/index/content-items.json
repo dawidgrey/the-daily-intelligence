@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-23T20:11:49Z",
+  "generatedAtUtc": "2026-11-24T20:12:46Z",
   "items": [
     {
-      "id": "content-item_2026-11-24_01_wallet-is-off-until-you-connect-it-drive-is-not-here-yet_c5903c87",
+      "id": "content-item_2026-11-25_01_the-installed-app-still-has-to-ask-full-access-is-not-the-default_38f3d822",
       "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "Wallet is off until you connect it. Drive is not here yet.",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      "sourceName": "Anthropic",
+      "title": "The installed app still has to ask. Full access is not the default.",
+      "sourceUrl": "https://claude.com/resources/articles/install-as-app"
     },
     {
-      "id": "content-item_2026-11-24_02_amazon-agreed-to-buy-the-stack-the-post-does-not-name-a-price_980303f8",
-      "sourceKind": "article",
-      "sourceName": "Amazon",
-      "title": "Amazon agreed to buy the stack. The post does not name a price.",
-      "sourceUrl": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
-    },
-    {
-      "id": "content-item_2026-11-24_03_the-loop-is-28-layers-twice-the-published-scores-are-from-a-30b-test_5094532b",
+      "id": "content-item_2026-11-25_02_muse-can-sit-in-the-instagram-thread-it-does-not-send-unless-you-approve_eaadf242",
       "sourceKind": "product",
-      "sourceName": "Z.ai",
-      "title": "The loop is 28 layers, twice. The published scores are from a 30B test.",
-      "sourceUrl": "https://z.ai/blog/glm-5.4"
+      "sourceName": "TechCrunch",
+      "title": "Muse can sit in the Instagram thread. It does not send unless you approve.",
+      "sourceUrl": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
     },
     {
-      "id": "content-item_2026-11-24_04_the-stipend-is-up-to-8-000-the-pilot-is-not-worldwide_9671c00c",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "The stipend is up to $8,000. The pilot is not worldwide.",
-      "sourceUrl": "https://openai.com/openworks/"
-    },
-    {
-      "id": "content-item_2026-11-24_05_the-agents-cut-a-circuit-s-cost-the-machine-to-run-it-is-not-here_9dddeb89",
-      "sourceKind": "research",
-      "sourceName": "Google DeepMind",
-      "title": "The agents cut a circuit's cost. The machine to run it is not here.",
-      "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-    },
-    {
-      "id": "content-item_2026-11-24_06_36-milliseconds-is-one-research-gpu-it-is-not-an-app_cdf9ae31",
-      "sourceKind": "research",
-      "sourceName": "Apple",
-      "title": "36 milliseconds is one research GPU. It is not an app.",
-      "sourceUrl": "https://apple-aiml-research.github.io/ml-fastframes/"
-    },
-    {
-      "id": "content-item_2026-11-24_07_sierra-says-30-billion-that-is-the-round-not-your-support-queue_d6a5b08e",
+      "id": "content-item_2026-11-25_03_fully-generated-tracks-start-coming-down-on-9-december-assisted-tracks-s_26c3ceae",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "Sierra says $30 billion. That is the round, not your support queue.",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+      "title": "Fully generated tracks start coming down on 9 December. Assisted tracks stay.",
+      "sourceUrl": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
     },
     {
-      "id": "content-item_2026-11-24_08_the-old-robot-score-was-easier-the-pipette-test-was-17-of-20_ca38829e",
-      "sourceKind": "research",
-      "sourceName": "Allen Institute for AI",
-      "title": "The old robot score was easier. The pipette test was 17 of 20.",
-      "sourceUrl": "https://huggingface.co/blog/allenai/robotrack"
+      "id": "content-item_2026-11-25_04_a-parent-can-turn-the-ai-feed-down-that-is-not-a-ban_40acc43d",
+      "sourceKind": "product",
+      "sourceName": "Pinterest",
+      "title": "A parent can turn the AI feed down. That is not a ban.",
+      "sourceUrl": "https://newsroom.pinterest.com/news/helping-families-navigate-controls-for-teens-on-pinterest/"
     },
     {
-      "id": "content-item_2026-11-24_09_nine-integer-runs-one-hash-the-text-still-forked-once-in-float_25bc6a6f",
-      "sourceKind": "research",
-      "sourceName": "Nathan Barry",
-      "title": "Nine integer runs, one hash. The text still forked once in float.",
-      "sourceUrl": "https://nathan.rs/posts/detllm/"
-    },
-    {
-      "id": "content-item_2026-11-24_10_mistral-matched-the-bug-count-the-run-took-148-minutes_d8039357",
+      "id": "content-item_2026-11-25_05_photoshop-2027-can-tag-the-file-the-times-told-freelancers-not-to-update_dc69597a",
       "sourceKind": "article",
-      "sourceName": "Heal",
-      "title": "Mistral matched the bug count. The run took 148 minutes.",
-      "sourceUrl": "https://www.heal.dev/blog/harness-and-benchmark-engineering-1"
+      "sourceName": "The Verge",
+      "title": "Photoshop 2027 can tag the file. The Times told freelancers not to update.",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
     },
     {
-      "id": "content-item_2026-11-24_11_t8y2-dbx-a-database-client-with-an-ai-helper-not-a-model_d41117b8",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "t8y2/dbx: a database client with an AI helper, not a model",
-      "sourceUrl": "https://github.com/t8y2/dbx"
+      "id": "content-item_2026-11-25_06_ship-can-review-fix-and-approve-the-policy-file-is-still-yours_e277391e",
+      "sourceKind": "product",
+      "sourceName": "Anthropic",
+      "title": "Ship can review, fix, and approve. The policy file is still yours.",
+      "sourceUrl": "https://claude.com/resources/articles/introducing-claude-ship"
     },
     {
-      "id": "content-item_2026-11-24_12_saladday-cc-switch-cli-a-switch-for-coding-clis-not-a-new-model_6a103728",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "SaladDay/cc-switch-cli: a switch for coding CLIs, not a new model",
-      "sourceUrl": "https://github.com/SaladDay/cc-switch-cli"
+      "id": "content-item_2026-11-25_07_the-server-can-ship-a-skill-and-pause-to-ask-file-upload-is-not-here-yet_44f76c8b",
+      "sourceKind": "product",
+      "sourceName": "Anthropic",
+      "title": "The server can ship a skill, and pause to ask. File upload is not here yet.",
+      "sourceUrl": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
     },
     {
-      "id": "content-item_2026-11-24_13_toeverything-affine-a-notebook-you-can-host-not-a-model_fd97a6d5",
+      "id": "content-item_2026-11-25_08_the-shield-stays-off-until-an-operator-loads-it-a-test-is-not-a-patch_1d0c151f",
+      "sourceKind": "product",
+      "sourceName": "OpenAI",
+      "title": "The shield stays off until an operator loads it. A test is not a patch.",
+      "sourceUrl": "https://openai.com/index/introducing-shirudo"
+    },
+    {
+      "id": "content-item_2026-11-25_09_the-low-was-76-that-was-midday-not-the-close_754f8673",
+      "sourceKind": "article",
+      "sourceName": "TechCrunch",
+      "title": "The low was $76. That was midday, not the close.",
+      "sourceUrl": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
+    },
+    {
+      "id": "content-item_2026-11-25_10_the-lean-file-is-a-separation-claim-it-is-not-p-versus-np_d2963dce",
+      "sourceKind": "research",
+      "sourceName": "OpenAI",
+      "title": "The Lean file is a separation claim. It is not P versus NP.",
+      "sourceUrl": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026"
+    },
+    {
+      "id": "content-item_2026-11-25_11_deepseek-ai-deepseek-harness-a-local-agent-shell-still-in-preview_889ea1c1",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "toeverything/AFFiNE: a notebook you can host, not a model",
-      "sourceUrl": "https://github.com/toeverything/AFFiNE"
+      "title": "deepseek-ai/deepseek-harness: a local agent shell, still in preview",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "id": "content-item_2026-11-25_12_ollama-ollama-the-model-runs-where-you-install-it-the-privacy-line-is-th_6af93ea4",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "ollama/ollama: the model runs where you install it. The privacy line is theirs.",
+      "sourceUrl": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "content-item_2026-11-25_13_openai-codex-the-terminal-agent-is-not-the-website_a53af4b5",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "openai/codex: the terminal agent is not the website",
+      "sourceUrl": "https://github.com/openai/codex"
     }
   ]
 }

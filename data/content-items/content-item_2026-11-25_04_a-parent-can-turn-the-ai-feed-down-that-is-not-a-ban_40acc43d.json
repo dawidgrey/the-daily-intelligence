@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_04_a-parent-can-turn-the-ai-feed-down-that-is-not-a-ban_40acc43d",
+  "sourceKind": "product",
+  "sourceName": "Pinterest",
+  "sourceUrl": "https://newsroom.pinterest.com/news/helping-families-navigate-controls-for-teens-on-pinterest/",
+  "canonicalUrl": "https://newsroom.pinterest.com/news/helping-families-navigate-controls-for-teens-on-pinterest/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "A parent can turn the AI feed down. That is not a ban.",
+  "friendlyTitle": "A parent can turn down the AI in a teen's feed. That is not a full ban.",
+  "summary": "On 23 November, Pinterest said its new Parental Controls page includes a setting for how much AI-generated content appears in a teen's recommendations. The same page adds controls for notification volume and video autoplay, next to existing controls for social features and ad personalization.",
+  "friendlySummary": "On 23 November, Pinterest said a new parent-controls page can change how much AI-generated content shows up in a teen's recommendations. The same page can change how many notifications a teen gets, and whether videos play on their own. Older controls for comments, mentions, and ads are on that page too.",
+  "whyItMatters": "Every setting on the page is locked by the Parental Passcode. When that passcode is on, a teen needs permission to make a setting less restrictive. Pinterest also links to device Screen Time and Location settings on iOS and Android. A slider is not a guarantee that an AI image never appears, and a control you have not opened is not on.",
+  "friendlyWhyItMatters": "Each setting on the page is locked with a parent passcode. If that passcode is on, a teen needs permission to make a setting looser. Pinterest also links to the phone's screen-time and location settings on iPhone and Android. A slider does not promise that an AI image will never appear. A control you have not opened is not on.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

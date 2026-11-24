@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_02_muse-can-sit-in-the-instagram-thread-it-does-not-send-unless-you-approve_eaadf242",
+  "sourceKind": "product",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+  "canonicalUrl": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "Muse can sit in the Instagram thread. It does not send unless you approve.",
+  "friendlyTitle": "Muse can sit in an Instagram chat. It does not send a message unless you say yes.",
+  "summary": "On 24 November, TechCrunch reported that Instagram can open a DM thread with Meta's Muse assistant. Meta says you can ask about a post, place, or product, catch up on other DMs, or hand Muse a saved post. The chat also shows up as a side conversation in the Muse app.",
+  "friendlySummary": "On 24 November, TechCrunch reported that Instagram can open a chat with Meta's Muse helper. Meta says you can ask about a post, a place, or a product, catch up on other chats, or hand Muse a post you saved. The same chat also shows up in the Muse app.",
+  "whyItMatters": "The DM rollout starts on iOS and Android in the United States, Canada, Mexico, Japan, and Singapore. Saved-post help, such as a collection, a grocery list from a recipe, or a trip plan, starts in the United States and Canada. Meta says nothing is shared, published, or sent without approval, and you can ask Muse to forget or undo. A prompt is not a sent message, and a country that is not on the list is not in the rollout.",
+  "friendlyWhyItMatters": "The chat starts on iPhone and Android in the United States, Canada, Mexico, Japan, and Singapore. Help with saved posts, such as a folder, a shopping list from a recipe, or a trip plan, starts in the United States and Canada. Meta says nothing is shared, posted, or sent unless you approve it. You can ask Muse to forget something or undo an action. A suggestion is not a sent message. A country that is not on the list is not in this rollout.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}

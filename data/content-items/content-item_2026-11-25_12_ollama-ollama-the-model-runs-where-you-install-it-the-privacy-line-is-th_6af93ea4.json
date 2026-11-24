@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-25_12_ollama-ollama-the-model-runs-where-you-install-it-the-privacy-line-is-th_6af93ea4",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/ollama/ollama",
+  "canonicalUrl": "https://github.com/ollama/ollama",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-24T20:12:46Z",
+  "createdAtUtc": "2026-11-24T20:12:46Z",
+  "updatedAtUtc": "2026-11-24T20:12:46Z",
+  "title": "ollama/ollama: the model runs where you install it. The privacy line is theirs.",
+  "friendlyTitle": "Ollama: the model runs where you install it. The privacy line is the project's.",
+  "summary": "Ollama has 187,995 stars and an MIT license. GitHub showed a push on 24 November. The README says it is for running open models locally or in the cloud. The repository description names Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, and Gemma among the models.",
+  "friendlySummary": "Ollama has 187,995 stars and an MIT license. GitHub showed an update on 24 November. The README says it is for running open models on your own computer or in the cloud. The project description names Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, and Gemma among the models.",
+  "whyItMatters": "If a task can use an open model, you can install Ollama on macOS, Windows, or Linux and pull a model instead of pasting the text into a website. The README's \"complete privacy\" line is the project's wording, not an audit. A cloud option is not a local run, and a model that fits is not a model that is right.",
+  "friendlyWhyItMatters": "If a task can use an open model, you can install Ollama on a Mac, Windows, or Linux computer and download a model, instead of pasting the text into a website. The README's line about complete privacy is the project's wording, not an outside check. A cloud option is not a run on your computer. A model that fits is not a model that is right.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-25"
+  }
+}
