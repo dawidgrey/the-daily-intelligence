@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-11-24T20:12:48Z",
+  "generatedAtUtc": "2026-11-25T20:11:04Z",
   "items": [
+    {
+      "id": "daily-publication_2026-11-26",
+      "slug": "2026-11-26",
+      "status": "published",
+      "publicationDateUtc": "2026-11-25T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The factoring paper is not polynomial. Checkout is still blocked. The toy ban is not in force.",
+      "friendlyHeader": "The new math paper does not break everyday locks. The Amazon block is still there. The toy ban has not started.",
+      "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, Google posted Cogentic papers that claim a subexponential factoring bound, not a polynomial-time break, and the Lean files are not in the folder. Amazon and Meta are reportedly talking about Muse checkout. New York signed a five-year ban on AI chatbot toys that does not start for 90 days.",
+      "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, Google posted research papers about factoring numbers. They do not say factoring is now easy, and the proof files are not in this release. Amazon and Meta are said to be talking about letting a shopping helper check out. New York signed a five-year ban on AI chatbot toys, but it does not start for 90 days.",
+      "itemCount": 13,
+      "href": "issues/2026-11-26.html",
+      "dataUrl": "data/daily-publications/2026-11-26.json"
+    },
     {
       "id": "daily-publication_2026-11-25",
       "slug": "2026-11-25",

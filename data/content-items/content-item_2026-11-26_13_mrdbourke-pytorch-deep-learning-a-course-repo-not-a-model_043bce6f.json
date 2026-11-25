@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_13_mrdbourke-pytorch-deep-learning-a-course-repo-not-a-model_043bce6f",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/mrdbourke/pytorch-deep-learning",
+  "canonicalUrl": "https://github.com/mrdbourke/pytorch-deep-learning",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "mrdbourke/pytorch-deep-learning: a course repo, not a model",
+  "friendlyTitle": "A PyTorch course in a repository. It is not a model you can chat with.",
+  "summary": "On today's Jupyter Notebook trending list, pytorch-deep-learning has 19,473 stars and 9 stars today. The repository says it holds the materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
+  "friendlySummary": "On today's Jupyter Notebook trending list, this project has 19,473 stars, and 9 of those came today. The repository says it holds the materials for a course called Learn PyTorch for Deep Learning: Zero to Mastery.",
+  "whyItMatters": "If you want to learn how a neural net is trained, the notebooks are a path through PyTorch rather than a chat window. A course repository is not a certificate, and a notebook that runs is not a model that is right for your data.",
+  "friendlyWhyItMatters": "If you want to learn how a neural net is trained, the notebooks walk through PyTorch. They are not a chat window. A course folder is not a certificate. A notebook that runs is not a model that is right for your data.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

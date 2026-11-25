@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_02_the-readme-says-the-exponent-is-9-4-the-lean-file-is-narrower-than-the-s_5577a245",
+  "sourceKind": "research",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026",
+  "canonicalUrl": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "The README says the exponent is 9/4. The Lean file is narrower than the sentence.",
+  "friendlyTitle": "The note says the multiply cost is 9/4. The checked file covers a narrower case.",
+  "summary": "On 24 November, OpenAI posted a preprint whose README says the exponent of square matrix multiplication is 9/4 over every field, with a matching lower bound for formal arithmetic circuits. The same README points to a Lean file. It says that file proves the square exponent 9/4 for division-free circuits that compute formal polynomial identities.",
+  "friendlySummary": "On 24 November, OpenAI posted a paper whose note says the cost of multiplying two square grids of numbers grows like the side length to the power 9/4. That is 2.25, not 2 and not 3. The note also points to a machine-checked file. It says that file covers circuits that do not use division, and that compute formal polynomial identities.",
+  "whyItMatters": "A lower bound on formal circuits is not a faster matrix library on a laptop. The README's Lean scope is division-free formal identities, not every practical multiply. A posted proof is a claim you can read. It is not, by itself, a change to the code that multiplies the numbers in a spreadsheet.",
+  "friendlyWhyItMatters": "A result about formal circuits is not a faster multiply button in a spreadsheet. The checked file, as the note describes it, is narrower than the headline sentence. A paper you can read is not the same as a library update on your computer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_01_the-posted-factoring-bound-is-not-polynomial-the-lean-file-is-not-in-the_abef7dcf",
+  "sourceKind": "research",
+  "sourceName": "Google Research",
+  "sourceUrl": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+  "canonicalUrl": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "The posted factoring bound is not polynomial. The Lean file is not in the folder.",
+  "friendlyTitle": "The new factoring paper is not a fast break. The proof file is not in this folder.",
+  "summary": "On 25 November, Google Research added six Cogentic papers, including one whose README claims an unconditional randomized algorithm for the exact prime factorization of every integer, in expected time L_N[1/3, 105]. The same drop includes a discrete-log paper for finite fields of fixed characteristic. The README says the papers came from the Cogentic harness using Gemini 4, after an initial prompt, and that a Lean 4 formalization will be released later.",
+  "friendlySummary": "On 25 November, Google Research posted six papers from a system called Cogentic. One note says it can factor whole numbers, using randomness, and gives a time bound written L_N[1/3, 105]. Another paper is about a related lock used in some cryptography, for a limited kind of number field. The note says Cogentic produced the papers with Gemini 4 after a starting prompt, and that a machine-checked proof will come later.",
+  "whyItMatters": "L_N[1/3] is a subexponential bound, not polynomial time, so this folder does not say RSA or an ordinary login is broken. The page says this is not an official Google product. A README that says a Lean file has been completed is not a file you can check today, and a rumor of factoring in polynomial time is not what these papers claim.",
+  "friendlyWhyItMatters": "That time bound is not polynomial time. This folder does not say that bank logins, or the locks used on the web, are broken. The page says this is not an official Google product. A promise of a proof file is not a proof you can check today. A rumor that a lab made factoring easy is not what these papers say.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

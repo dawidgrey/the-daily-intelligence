@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_04_zero-retention-is-for-eligible-api-workflows-private-inference-is-still_82c32e85",
+  "sourceKind": "product",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/business/private-intelligence/",
+  "canonicalUrl": "https://openai.com/business/private-intelligence/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "Zero retention is for eligible API workflows. Private Inference is still alpha.",
+  "friendlyTitle": "Zero retention is only for some API jobs. The private mode is still a test.",
+  "summary": "OpenAI's Private Intelligence page says a business can set what an agent may access, which actions it may take, and when it must ask. Zero Data Retention, for eligible API workflows, means OpenAI does not keep the prompt or the model response after processing. Private Inference, marked alpha, combines confidential computing with controls meant to protect the prompt and the response while the model runs.",
+  "friendlySummary": "OpenAI's Private Intelligence page says a business can choose what an agent may see, what it may do, and when it must ask first. For some eligible API jobs, Zero Data Retention means OpenAI does not keep the prompt or the reply after it finishes. Private Inference, marked as an alpha test, is meant to protect the prompt and the reply while the model is working.",
+  "whyItMatters": "The page also says you own your business inputs and outputs, and lists SOC 2, ISO, HIPAA support for eligible services, and FedRAMP for designated government offerings. Eligible is not every product. An alpha inference mode is not a promise that no person at OpenAI can ever see a support case. A privacy page is not the workflow you are actually on.",
+  "friendlyWhyItMatters": "The page also says you own your business inputs and outputs. It lists common security audits, health-data support for eligible services, and a government authorization for named offerings. Eligible does not mean every product. A test mode is not a promise that no person at OpenAI can ever see a support case. A privacy page is not the setup you are actually using.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

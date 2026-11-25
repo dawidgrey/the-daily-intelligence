@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_12_facebookresearch-sam2-a-mask-you-can-track-a-notebook-is-not-the-edit_d217790e",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/facebookresearch/sam2",
+  "canonicalUrl": "https://github.com/facebookresearch/sam2",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "facebookresearch/sam2: a mask you can track. A notebook is not the edit.",
+  "friendlyTitle": "SAM 2: outline an object, then follow it. A notebook is not the finished cut.",
+  "summary": "On today's Jupyter Notebook trending list, SAM 2 has 20,232 stars and 15 stars today. Meta's repository says it runs Segment Anything Model 2, with checkpoints and notebooks for inference.",
+  "friendlySummary": "On today's Jupyter Notebook trending list, SAM 2 has 20,232 stars, and 15 of those came today. Meta's project says it runs Segment Anything Model 2. It includes the model files and notebooks that show how to run it.",
+  "whyItMatters": "It is for marking an object in an image or video and asking the model to follow that region, which helps with cutting, labeling, or reviewing footage. A mask is not an edit you have checked. A notebook example is not a finished tool in your editor.",
+  "friendlyWhyItMatters": "You can mark an object in a picture or a video and ask the model to follow that region. That helps when you want to cut something out, label frames, or review footage. An outline is not an edit you have checked. A sample notebook is not a finished tool in your editor.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

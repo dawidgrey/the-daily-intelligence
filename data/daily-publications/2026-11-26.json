@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-11-26",
+  "slug": "2026-11-26",
+  "status": "published",
+  "publicationDateUtc": "2026-11-25T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The factoring paper is not polynomial. Checkout is still blocked. The toy ban is not in force.",
+  "friendlyHeader": "The new math paper does not break everyday locks. The Amazon block is still there. The toy ban has not started.",
+  "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, Google posted Cogentic papers that claim a subexponential factoring bound, not a polynomial-time break, and the Lean files are not in the folder. Amazon and Meta are reportedly talking about Muse checkout. New York signed a five-year ban on AI chatbot toys that does not start for 90 days.",
+  "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, Google posted research papers about factoring numbers. They do not say factoring is now easy, and the proof files are not in this release. Amazon and Meta are said to be talking about letting a shopping helper check out. New York signed a five-year ban on AI chatbot toys, but it does not start for 90 days.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-11-26_01_the-posted-factoring-bound-is-not-polynomial-the-lean-file-is-not-in-the_abef7dcf",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_02_the-readme-says-the-exponent-is-9-4-the-lean-file-is-narrower-than-the-s_5577a245",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_03_the-27b-file-is-still-5-9-gb-the-scores-are-the-company-s_ca7efd0c",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_04_zero-retention-is-for-eligible-api-workflows-private-inference-is-still_82c32e85",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_05_the-chat-sale-is-scheduled-for-1-december-it-is-not-done_16ddaf76",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_06_the-toy-ban-is-five-years-it-starts-90-days-after-signing_4f0b7bfb",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_07_the-talks-are-reported-checkout-is-not-open_61cb6e1f",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_08_the-59-percent-is-ai-help-it-is-not-an-agent-that-buys_de478ea7",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_09_seventeen-scientists-not-a-survey-the-person-still-signs-the-work_37b5c9ba",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_10_about-70-percent-less-cpu-the-hard-part-was-checking-the-rewrite_9e640d54",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_11_facebookresearch-audiocraft-a-music-library-not-a-cleared-track_6a81610c",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_12_facebookresearch-sam2-a-mask-you-can-track-a-notebook-is-not-the-edit_d217790e",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-26_13_mrdbourke-pytorch-deep-learning-a-course-repo-not-a-model_043bce6f",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-11-26.json",
+    "itemCount": 13
+  }
+}

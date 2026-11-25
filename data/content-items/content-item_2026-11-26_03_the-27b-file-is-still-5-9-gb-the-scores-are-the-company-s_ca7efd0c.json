@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_03_the-27b-file-is-still-5-9-gb-the-scores-are-the-company-s_ca7efd0c",
+  "sourceKind": "product",
+  "sourceName": "PrismML",
+  "sourceUrl": "https://prismml.com/news/bonsai-2-5-27b",
+  "canonicalUrl": "https://prismml.com/news/bonsai-2-5-27b",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "The 27B file is still 5.9 GB. The scores are the company's.",
+  "friendlyTitle": "The 27-billion model still fits in 5.9 GB. The test scores are the company's.",
+  "summary": "On 24 November, PrismML introduced Ternary Bonsai 2.5 27B, based on Qwen3.8 27B, and said it keeps the earlier 5.9 GB footprint while improving agentic coding and multi-turn tool use. Weights are under the Apache 2.0 license. PrismML says it runs through llama.cpp on NVIDIA and Intel GPUs, and through MLX on Apple devices.",
+  "friendlySummary": "On 24 November, PrismML released Ternary Bonsai 2.5 27B, a squeezed version of Qwen3.8 27B. It says the file is still 5.9 GB, and that it is better at coding with tools and at tasks that take many steps. The weights use the Apache 2.0 license. PrismML says it runs on NVIDIA and Intel graphics cards through llama.cpp, and on Apple devices through MLX.",
+  "whyItMatters": "PrismML's table puts SWE-bench Verified at 75.6, against 80.6 for the full-precision base model and 60.8 for Bonsai 2. On its numbers, an RTX 4090 generates 204 tokens per second with multi-token prediction. Those figures are PrismML's. A smaller file is not the full model, and a benchmark pass is not a fix in your repository.",
+  "friendlyWhyItMatters": "In PrismML's own table, a coding test called SWE-bench Verified scores 75.6, against 80.6 for the full-size base model and 60.8 for the previous Bonsai. PrismML also says an RTX 4090 writes 204 tokens a second with a speed trick called multi-token prediction. Those numbers are the company's. A smaller file is not the full model. A test score is not a fix in your own project.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

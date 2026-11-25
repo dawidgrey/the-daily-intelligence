@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_05_the-chat-sale-is-scheduled-for-1-december-it-is-not-done_16ddaf76",
+  "sourceKind": "regulation",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+  "canonicalUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "The chat sale is scheduled for 1 December. It is not done.",
+  "friendlyTitle": "The chat sale is set for 1 December. It has not happened.",
+  "summary": "On 25 November, TechCrunch reported that 42 state attorneys general are opposing a bankruptcy plan to sell Character.ai user data. The attorneys general say the set includes chat histories from more than 21 million U.S. accounts, more than 2.1 million of them registered to minors, plus other data such as IP addresses. California Attorney General Rob Bonta said the auction is set for 1 December, with one disclosed bidder, Smirks and Pangs Acquisition LLC, formed in Delaware on 13 November and picked as the base bid the next day.",
+  "friendlySummary": "On 25 November, TechCrunch reported that attorneys general from 42 states are trying to stop a bankruptcy sale of Character.ai user data. They say the set includes chat histories from more than 21 million U.S. accounts, including more than 2.1 million accounts registered to minors, plus other details such as IP addresses. California's attorney general said the auction is set for 1 December. One named bidder is a Delaware company formed on 13 November and chosen as the opening bid the next day.",
+  "whyItMatters": "The attorneys general say a buyer would not have to follow Character.ai's privacy policy and could resell the data. Character.ai has said user information would still be protected under that policy. An objection is not a court order. A scheduled auction is not a completed sale, and a chat already sent is not pulled back by an objection filed today.",
+  "friendlyWhyItMatters": "The attorneys general say a buyer would not have to follow Character.ai's privacy rules, and could sell the data again. Character.ai has said user information would still be protected under its privacy policy. An objection is not a judge's order. A date on a calendar is not a finished sale. A chat you already sent is not taken back because someone objected today.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}

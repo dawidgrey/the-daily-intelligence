@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-24T20:12:46Z",
+  "generatedAtUtc": "2026-11-25T20:11:02Z",
   "items": [
     {
-      "id": "content-item_2026-11-25_01_the-installed-app-still-has-to-ask-full-access-is-not-the-default_38f3d822",
-      "sourceKind": "product",
-      "sourceName": "Anthropic",
-      "title": "The installed app still has to ask. Full access is not the default.",
-      "sourceUrl": "https://claude.com/resources/articles/install-as-app"
+      "id": "content-item_2026-11-26_01_the-posted-factoring-bound-is-not-polynomial-the-lean-file-is-not-in-the_abef7dcf",
+      "sourceKind": "research",
+      "sourceName": "Google Research",
+      "title": "The posted factoring bound is not polynomial. The Lean file is not in the folder.",
+      "sourceUrl": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
     },
     {
-      "id": "content-item_2026-11-25_02_muse-can-sit-in-the-instagram-thread-it-does-not-send-unless-you-approve_eaadf242",
-      "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "Muse can sit in the Instagram thread. It does not send unless you approve.",
-      "sourceUrl": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
-    },
-    {
-      "id": "content-item_2026-11-25_03_fully-generated-tracks-start-coming-down-on-9-december-assisted-tracks-s_26c3ceae",
-      "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "Fully generated tracks start coming down on 9 December. Assisted tracks stay.",
-      "sourceUrl": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
-    },
-    {
-      "id": "content-item_2026-11-25_04_a-parent-can-turn-the-ai-feed-down-that-is-not-a-ban_40acc43d",
-      "sourceKind": "product",
-      "sourceName": "Pinterest",
-      "title": "A parent can turn the AI feed down. That is not a ban.",
-      "sourceUrl": "https://newsroom.pinterest.com/news/helping-families-navigate-controls-for-teens-on-pinterest/"
-    },
-    {
-      "id": "content-item_2026-11-25_05_photoshop-2027-can-tag-the-file-the-times-told-freelancers-not-to-update_dc69597a",
-      "sourceKind": "article",
-      "sourceName": "The Verge",
-      "title": "Photoshop 2027 can tag the file. The Times told freelancers not to update.",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-    },
-    {
-      "id": "content-item_2026-11-25_06_ship-can-review-fix-and-approve-the-policy-file-is-still-yours_e277391e",
-      "sourceKind": "product",
-      "sourceName": "Anthropic",
-      "title": "Ship can review, fix, and approve. The policy file is still yours.",
-      "sourceUrl": "https://claude.com/resources/articles/introducing-claude-ship"
-    },
-    {
-      "id": "content-item_2026-11-25_07_the-server-can-ship-a-skill-and-pause-to-ask-file-upload-is-not-here-yet_44f76c8b",
-      "sourceKind": "product",
-      "sourceName": "Anthropic",
-      "title": "The server can ship a skill, and pause to ask. File upload is not here yet.",
-      "sourceUrl": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-    },
-    {
-      "id": "content-item_2026-11-25_08_the-shield-stays-off-until-an-operator-loads-it-a-test-is-not-a-patch_1d0c151f",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "The shield stays off until an operator loads it. A test is not a patch.",
-      "sourceUrl": "https://openai.com/index/introducing-shirudo"
-    },
-    {
-      "id": "content-item_2026-11-25_09_the-low-was-76-that-was-midday-not-the-close_754f8673",
-      "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "The low was $76. That was midday, not the close.",
-      "sourceUrl": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
-    },
-    {
-      "id": "content-item_2026-11-25_10_the-lean-file-is-a-separation-claim-it-is-not-p-versus-np_d2963dce",
+      "id": "content-item_2026-11-26_02_the-readme-says-the-exponent-is-9-4-the-lean-file-is-narrower-than-the-s_5577a245",
       "sourceKind": "research",
       "sourceName": "OpenAI",
-      "title": "The Lean file is a separation claim. It is not P versus NP.",
-      "sourceUrl": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026"
+      "title": "The README says the exponent is 9/4. The Lean file is narrower than the sentence.",
+      "sourceUrl": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026"
     },
     {
-      "id": "content-item_2026-11-25_11_deepseek-ai-deepseek-harness-a-local-agent-shell-still-in-preview_889ea1c1",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "deepseek-ai/deepseek-harness: a local agent shell, still in preview",
-      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness"
+      "id": "content-item_2026-11-26_03_the-27b-file-is-still-5-9-gb-the-scores-are-the-company-s_ca7efd0c",
+      "sourceKind": "product",
+      "sourceName": "PrismML",
+      "title": "The 27B file is still 5.9 GB. The scores are the company's.",
+      "sourceUrl": "https://prismml.com/news/bonsai-2-5-27b"
     },
     {
-      "id": "content-item_2026-11-25_12_ollama-ollama-the-model-runs-where-you-install-it-the-privacy-line-is-th_6af93ea4",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "ollama/ollama: the model runs where you install it. The privacy line is theirs.",
-      "sourceUrl": "https://github.com/ollama/ollama"
+      "id": "content-item_2026-11-26_04_zero-retention-is-for-eligible-api-workflows-private-inference-is-still_82c32e85",
+      "sourceKind": "product",
+      "sourceName": "OpenAI",
+      "title": "Zero retention is for eligible API workflows. Private Inference is still alpha.",
+      "sourceUrl": "https://openai.com/business/private-intelligence/"
     },
     {
-      "id": "content-item_2026-11-25_13_openai-codex-the-terminal-agent-is-not-the-website_a53af4b5",
+      "id": "content-item_2026-11-26_05_the-chat-sale-is-scheduled-for-1-december-it-is-not-done_16ddaf76",
+      "sourceKind": "regulation",
+      "sourceName": "TechCrunch",
+      "title": "The chat sale is scheduled for 1 December. It is not done.",
+      "sourceUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+    },
+    {
+      "id": "content-item_2026-11-26_06_the-toy-ban-is-five-years-it-starts-90-days-after-signing_4f0b7bfb",
+      "sourceKind": "regulation",
+      "sourceName": "TechCrunch",
+      "title": "The toy ban is five years. It starts 90 days after signing.",
+      "sourceUrl": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
+    },
+    {
+      "id": "content-item_2026-11-26_07_the-talks-are-reported-checkout-is-not-open_61cb6e1f",
+      "sourceKind": "article",
+      "sourceName": "TechCrunch",
+      "title": "The talks are reported. Checkout is not open.",
+      "sourceUrl": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
+    },
+    {
+      "id": "content-item_2026-11-26_08_the-59-percent-is-ai-help-it-is-not-an-agent-that-buys_de478ea7",
+      "sourceKind": "article",
+      "sourceName": "NPR",
+      "title": "The 59 percent is AI help. It is not an agent that buys.",
+      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping"
+    },
+    {
+      "id": "content-item_2026-11-26_09_seventeen-scientists-not-a-survey-the-person-still-signs-the-work_37b5c9ba",
+      "sourceKind": "research",
+      "sourceName": "Allen Institute for AI",
+      "title": "Seventeen scientists, not a survey. The person still signs the work.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+    },
+    {
+      "id": "content-item_2026-11-26_10_about-70-percent-less-cpu-the-hard-part-was-checking-the-rewrite_9e640d54",
+      "sourceKind": "research",
+      "sourceName": "Anthropic",
+      "title": "About 70 percent less CPU. The hard part was checking the rewrite.",
+      "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "id": "content-item_2026-11-26_11_facebookresearch-audiocraft-a-music-library-not-a-cleared-track_6a81610c",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "openai/codex: the terminal agent is not the website",
-      "sourceUrl": "https://github.com/openai/codex"
+      "title": "facebookresearch/audiocraft: a music library, not a cleared track",
+      "sourceUrl": "https://github.com/facebookresearch/audiocraft"
+    },
+    {
+      "id": "content-item_2026-11-26_12_facebookresearch-sam2-a-mask-you-can-track-a-notebook-is-not-the-edit_d217790e",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "facebookresearch/sam2: a mask you can track. A notebook is not the edit.",
+      "sourceUrl": "https://github.com/facebookresearch/sam2"
+    },
+    {
+      "id": "content-item_2026-11-26_13_mrdbourke-pytorch-deep-learning-a-course-repo-not-a-model_043bce6f",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "mrdbourke/pytorch-deep-learning: a course repo, not a model",
+      "sourceUrl": "https://github.com/mrdbourke/pytorch-deep-learning"
     }
   ]
 }

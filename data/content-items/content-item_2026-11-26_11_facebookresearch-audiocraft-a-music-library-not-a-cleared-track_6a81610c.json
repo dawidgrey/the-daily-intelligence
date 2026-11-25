@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-26_11_facebookresearch-audiocraft-a-music-library-not-a-cleared-track_6a81610c",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/facebookresearch/audiocraft",
+  "canonicalUrl": "https://github.com/facebookresearch/audiocraft",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-25T20:11:02Z",
+  "createdAtUtc": "2026-11-25T20:11:02Z",
+  "updatedAtUtc": "2026-11-25T20:11:02Z",
+  "title": "facebookresearch/audiocraft: a music library, not a cleared track",
+  "friendlyTitle": "Audiocraft: a library that can sketch music. It is not a track you have the rights to.",
+  "summary": "On today's Jupyter Notebook trending list, Audiocraft has 23,969 stars and 16 stars today. Meta's repository describes it as a library for audio generation, with EnCodec and MusicGen, a music model you can condition on text and on a melody.",
+  "friendlySummary": "On today's Jupyter Notebook trending list, Audiocraft has 23,969 stars, and 16 of those came today. Meta's project describes it as a library for making audio. It includes MusicGen, a model you can steer with words or with a melody, and EnCodec, a tool for compressing sound.",
+  "whyItMatters": "It is a starting point for making a sketch from a text prompt or a melody, if the weights and the license fit the use. A generated clip is not a sample you have cleared. The repository's description of the model is not a statement of what you may publish.",
+  "friendlyWhyItMatters": "You can use it to sketch a clip from a written prompt or a tune, if the model files and the license fit what you want to do. A clip the model made is not a sample you have cleared. A project description is not permission to publish the result.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-26"
+  }
+}
