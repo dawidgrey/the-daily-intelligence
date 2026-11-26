@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_11_samuelgursky-davinci-resolve-mcp-a-bridge-to-resolve-studio-not-the-edit_73bb01d5",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "canonicalUrl": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "samuelgursky/davinci-resolve-mcp: a bridge to Resolve Studio, not the edit",
+  "friendlyTitle": "A bridge from an assistant to DaVinci Resolve Studio. It is not the finished edit.",
+  "summary": "On today's Python trending list, davinci-resolve-mcp has 4,416 stars and 27 stars today. The repository describes an MCP server that lets an assistant drive DaVinci Resolve Studio through the official scripting API. Version 5.5.3 was released on 26 November. The license is MIT.",
+  "friendlySummary": "On today's Python trending list, this project has 4,416 stars, and 27 of those came today. It is a connector that lets an AI assistant drive DaVinci Resolve Studio through the app's own scripting tools. Version 5.5.3 came out on 26 November. The license is MIT.",
+  "whyItMatters": "It is a way to ask an assistant to organize a media pool, set a render, or place review markers, if you have Resolve Studio and set External scripting to Local. The free edition is a different path. A tool call that queues a render is not a cut you have watched.",
+  "friendlyWhyItMatters": "You can ask an assistant to sort clips, set up a render, or drop review markers, if you have the Studio edition and turn on local scripting. The free edition is a different path. A command that queues a render is not a cut you have watched.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

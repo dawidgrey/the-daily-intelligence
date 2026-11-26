@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_13_openai-clip-match-an-image-to-a-label-the-notebook-is-not-a-caption-you_02f37b52",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/openai/CLIP",
+  "canonicalUrl": "https://github.com/openai/CLIP",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "openai/CLIP: match an image to a label. The notebook is not a caption you checked.",
+  "friendlyTitle": "CLIP can match a picture to a label you wrote. A notebook is not a caption you checked.",
+  "summary": "On today's Jupyter Notebook trending list, OpenAI's CLIP repository has 34,669 stars and 8 stars today. The README describes a network trained on image-and-text pairs that can pick the most relevant text snippet for an image. The license is MIT. The model code was last changed in 2024. A March 2026 commit only pinned a GitHub Action.",
+  "friendlySummary": "On today's Jupyter Notebook trending list, OpenAI's CLIP project has 34,669 stars, and 8 of those came today. The page describes a model trained on pictures paired with text. You can ask it which text label best fits a picture. The license is MIT. The model code was last changed in 2024. A commit in March 2026 only pinned a build setting.",
+  "whyItMatters": "It is a starting point for sorting images against a list of labels you write, without training on that exact task. The README's ImageNet comparison is the original paper's claim, not a 2026 test. A notebook that runs is not a caption you have checked, and an old repository on a trending list is not a new model.",
+  "friendlyWhyItMatters": "You can use it to sort pictures against labels you write, without training a new model for that list. The old claim about an image test is from the original paper, not a new 2026 test. A notebook that runs is not a caption you have checked. An old project on a trending list is not a new model.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_10_three-inflection-points-are-his-year-fable-5-2-is-still-a-maybe_8caf9280",
+  "sourceKind": "article",
+  "sourceName": "Simon Willison",
+  "sourceUrl": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+  "canonicalUrl": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "Three inflection points are his year. Fable 5.2 is still a maybe.",
+  "friendlyTitle": "Three turning points are his year. He has not decided about the newest model.",
+  "summary": "On 24 November, Simon Willison wrote up a talk on three shifts he dates to the past year: Claude Opus 4.5 in November 2025, which made coding agents reliable enough for his daily work; Fable-class models from June 2026, which he defines as models that can brute-force a goal if you give them tools; and a jump in 3D and game work from September. He is still deciding whether Fable 5.2 is a fourth shift.",
+  "friendlySummary": "On 24 November, Simon Willison wrote up a talk about three changes he saw in the past year. In November 2025, a coding model became reliable enough for his daily work. In June 2026, a class of models could keep working on a goal if he gave them tools. From September, the same kind of model got much better at 3D and at making a game fun. He is still deciding whether the newest model, Fable 5.2, is a fourth change.",
+  "whyItMatters": "The post is one developer's log, not a benchmark table. His line that a clearly described piece of software can now be built is his experience over the past few weeks, and he says so. A game that kept him playing is not a game you have tested. A talk about inflection points is not a release note for the model on your plan.",
+  "friendlyWhyItMatters": "This is one developer's notes, not a score table. When he says a clearly described program can now be built, that is what happened in his own work over the past few weeks. A game that kept him playing is not a game you have tested. A talk about turning points is not a release note for the model on your plan.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

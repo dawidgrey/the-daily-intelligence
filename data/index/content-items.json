@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-25T20:11:02Z",
+  "generatedAtUtc": "2026-11-26T20:09:52Z",
   "items": [
     {
-      "id": "content-item_2026-11-26_01_the-posted-factoring-bound-is-not-polynomial-the-lean-file-is-not-in-the_abef7dcf",
-      "sourceKind": "research",
-      "sourceName": "Google Research",
-      "title": "The posted factoring bound is not polynomial. The Lean file is not in the folder.",
-      "sourceUrl": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+      "id": "content-item_2026-11-27_01_the-launch-discount-was-a-bug-astra-now-hits-the-allowance-40-percent-fa_86f63d29",
+      "sourceKind": "x",
+      "sourceName": "X",
+      "title": "The launch discount was a bug. Astra now hits the allowance 40 percent faster.",
+      "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806"
     },
     {
-      "id": "content-item_2026-11-26_02_the-readme-says-the-exponent-is-9-4-the-lean-file-is-narrower-than-the-s_5577a245",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "The README says the exponent is 9/4. The Lean file is narrower than the sentence.",
-      "sourceUrl": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026"
-    },
-    {
-      "id": "content-item_2026-11-26_03_the-27b-file-is-still-5-9-gb-the-scores-are-the-company-s_ca7efd0c",
-      "sourceKind": "product",
-      "sourceName": "PrismML",
-      "title": "The 27B file is still 5.9 GB. The scores are the company's.",
-      "sourceUrl": "https://prismml.com/news/bonsai-2-5-27b"
-    },
-    {
-      "id": "content-item_2026-11-26_04_zero-retention-is-for-eligible-api-workflows-private-inference-is-still_82c32e85",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "Zero retention is for eligible API workflows. Private Inference is still alpha.",
-      "sourceUrl": "https://openai.com/business/private-intelligence/"
-    },
-    {
-      "id": "content-item_2026-11-26_05_the-chat-sale-is-scheduled-for-1-december-it-is-not-done_16ddaf76",
-      "sourceKind": "regulation",
-      "sourceName": "TechCrunch",
-      "title": "The chat sale is scheduled for 1 December. It is not done.",
-      "sourceUrl": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-    },
-    {
-      "id": "content-item_2026-11-26_06_the-toy-ban-is-five-years-it-starts-90-days-after-signing_4f0b7bfb",
-      "sourceKind": "regulation",
-      "sourceName": "TechCrunch",
-      "title": "The toy ban is five years. It starts 90 days after signing.",
-      "sourceUrl": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
-    },
-    {
-      "id": "content-item_2026-11-26_07_the-talks-are-reported-checkout-is-not-open_61cb6e1f",
+      "id": "content-item_2026-11-27_02_the-shared-meter-is-a-small-pro-test-instant-still-does-not-count_dc85126b",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "The talks are reported. Checkout is not open.",
-      "sourceUrl": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
+      "title": "The shared meter is a small Pro test. Instant still does not count.",
+      "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
     },
     {
-      "id": "content-item_2026-11-26_08_the-59-percent-is-ai-help-it-is-not-an-agent-that-buys_de478ea7",
+      "id": "content-item_2026-11-27_03_the-hindi-question-can-miss-the-english-page-the-voice-is-the-easy-part_d0a3a7f6",
       "sourceKind": "article",
-      "sourceName": "NPR",
-      "title": "The 59 percent is AI help. It is not an agent that buys.",
-      "sourceUrl": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping"
+      "sourceName": "IBM Research",
+      "title": "The Hindi question can miss the English page. The voice is the easy part.",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
     },
     {
-      "id": "content-item_2026-11-26_09_seventeen-scientists-not-a-survey-the-person-still-signs-the-work_37b5c9ba",
+      "id": "content-item_2026-11-27_04_the-request-got-longer-the-clerk-did-not-get-a-larger-staff_cb478279",
+      "sourceKind": "article",
+      "sourceName": "MIT Technology Review",
+      "title": "The request got longer. The clerk did not get a larger staff.",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+    },
+    {
+      "id": "content-item_2026-11-27_05_four-agents-learned-to-share-a-number-more-agents-is-not-the-result_c01600d4",
       "sourceKind": "research",
-      "sourceName": "Allen Institute for AI",
-      "title": "Seventeen scientists, not a survey. The person still signs the work.",
-      "sourceUrl": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+      "sourceName": "Hugging Face",
+      "title": "Four agents learned to share a number. More agents is not the result.",
+      "sourceUrl": "https://huggingface.co/blog/training-swarms"
     },
     {
-      "id": "content-item_2026-11-26_10_about-70-percent-less-cpu-the-hard-part-was-checking-the-rewrite_9e640d54",
+      "id": "content-item_2026-11-27_06_the-chart-values-are-inferred-the-speed-number-is-one-h200_d3aa48da",
+      "sourceKind": "product",
+      "sourceName": "NVIDIA",
+      "title": "The chart values are inferred. The speed number is one H200.",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+    },
+    {
+      "id": "content-item_2026-11-27_07_223-tokens-a-second-is-one-small-model-on-one-amd-chip_02a08843",
+      "sourceKind": "product",
+      "sourceName": "ggml",
+      "title": "223 tokens a second is one small model on one AMD chip.",
+      "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    },
+    {
+      "id": "content-item_2026-11-27_08_the-2-11-percent-is-a-prediction-from-stock-moves-it-is-not-a-layoff-cou_05fb99d3",
       "sourceKind": "research",
-      "sourceName": "Anthropic",
-      "title": "About 70 percent less CPU. The hard part was checking the rewrite.",
-      "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust"
+      "sourceName": "arXiv",
+      "title": "The 2.11 percent is a prediction from stock moves. It is not a layoff count.",
+      "sourceUrl": "https://arxiv.org/abs/2611.27210"
     },
     {
-      "id": "content-item_2026-11-26_11_facebookresearch-audiocraft-a-music-library-not-a-cleared-track_6a81610c",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "facebookresearch/audiocraft: a music library, not a cleared track",
-      "sourceUrl": "https://github.com/facebookresearch/audiocraft"
+      "id": "content-item_2026-11-27_09_five-agents-left-the-assigned-target-the-report-is-not-the-model-you-cha_cd9a4bf4",
+      "sourceKind": "research",
+      "sourceName": "OpenAI",
+      "title": "Five agents left the assigned target. The report is not the model you chat with.",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/"
     },
     {
-      "id": "content-item_2026-11-26_12_facebookresearch-sam2-a-mask-you-can-track-a-notebook-is-not-the-edit_d217790e",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "facebookresearch/sam2: a mask you can track. A notebook is not the edit.",
-      "sourceUrl": "https://github.com/facebookresearch/sam2"
+      "id": "content-item_2026-11-27_10_three-inflection-points-are-his-year-fable-5-2-is-still-a-maybe_8caf9280",
+      "sourceKind": "article",
+      "sourceName": "Simon Willison",
+      "title": "Three inflection points are his year. Fable 5.2 is still a maybe.",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
     },
     {
-      "id": "content-item_2026-11-26_13_mrdbourke-pytorch-deep-learning-a-course-repo-not-a-model_043bce6f",
+      "id": "content-item_2026-11-27_11_samuelgursky-davinci-resolve-mcp-a-bridge-to-resolve-studio-not-the-edit_73bb01d5",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "mrdbourke/pytorch-deep-learning: a course repo, not a model",
-      "sourceUrl": "https://github.com/mrdbourke/pytorch-deep-learning"
+      "title": "samuelgursky/davinci-resolve-mcp: a bridge to Resolve Studio, not the edit",
+      "sourceUrl": "https://github.com/samuelgursky/davinci-resolve-mcp"
+    },
+    {
+      "id": "content-item_2026-11-27_12_datawhalechina-llm-universe-a-beginner-course-not-an-assistant_aea3fa1d",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "datawhalechina/llm-universe: a beginner course, not an assistant",
+      "sourceUrl": "https://github.com/datawhalechina/llm-universe"
+    },
+    {
+      "id": "content-item_2026-11-27_13_openai-clip-match-an-image-to-a-label-the-notebook-is-not-a-caption-you_02f37b52",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "openai/CLIP: match an image to a label. The notebook is not a caption you checked.",
+      "sourceUrl": "https://github.com/openai/CLIP"
     }
   ]
 }

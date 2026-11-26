@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_07_223-tokens-a-second-is-one-small-model-on-one-amd-chip_02a08843",
+  "sourceKind": "product",
+  "sourceName": "ggml",
+  "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "canonicalUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "223 tokens a second is one small model on one AMD chip.",
+  "friendlyTitle": "223 tokens a second is one small model on one AMD chip.",
+  "summary": "On 26 November, the ggml team published a public llama.cpp benchmark dashboard for two AMD chips: Radeon 8060S and Radeon AI Pro R9700S. On the 8060S, build b12765, Qwen3.5-0.8B in Q4_0 generated 223.5 tokens a second on the TG128 test with flash attention on, and processed a 512-token prompt at 12,116.6 tokens a second. The workflows run weekly, with 10 repetitions.",
+  "friendlySummary": "On 26 November, the team behind llama.cpp published a public speed chart for two AMD graphics chips. On the Radeon 8060S, a small model called Qwen3.5-0.8B, in a compressed Q4_0 file, wrote 223.5 tokens a second on a short generation test. It read a 512-token prompt at 12,116.6 tokens a second. The tests run weekly, ten times each.",
+  "whyItMatters": "The dashboard is a way to compare quantizations and builds on those two chips, and the result files are public. A 0.8 billion parameter model on one integrated GPU is not the model you run for work. A mean on a clean test is not the speed of a long chat on a laptop that is also doing other jobs.",
+  "friendlyWhyItMatters": "The chart is for comparing file sizes and software builds on those two chips. The raw results are public. A very small model on one chip is not the model you use for work. A clean test average is not the speed of a long chat on a laptop that is also doing other jobs.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

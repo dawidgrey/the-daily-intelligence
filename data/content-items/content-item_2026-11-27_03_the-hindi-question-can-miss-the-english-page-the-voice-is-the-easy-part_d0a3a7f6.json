@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_03_the-hindi-question-can-miss-the-english-page-the-voice-is-the-easy-part_d0a3a7f6",
+  "sourceKind": "article",
+  "sourceName": "IBM Research",
+  "sourceUrl": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+  "canonicalUrl": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "The Hindi question can miss the English page. The voice is the easy part.",
+  "friendlyTitle": "A Hindi question can miss an English page. The voice part is the easy part.",
+  "summary": "On 25 November, IBM Research described a small farm assistant that listens in a regional Indian language, searches a 154-page English handbook, and answers in two to four spoken sentences from those pages. With CUGA's default English-only embedding model, a Hindi or Tamil question still returned five passages, but the wrong ones. The model then said the handbook did not cover the question.",
+  "friendlySummary": "On 25 November, IBM Research wrote up a small farm helper. You ask aloud in a language such as Hindi or Tamil. It searches a 154-page handbook written in English, then speaks a short answer from those pages. With the default search, which only understands English, a Hindi or Tamil question still got five passages. They were the wrong ones. The model then said the handbook did not cover the question. There was no error message.",
+  "whyItMatters": "IBM says switching the search to a multilingual embedding model, intfloat/multilingual-e5-large, put the same meaning in the same place across languages. The demo is on Hugging Face Spaces. A spoken answer is not a check you skipped, and a handbook search is not advice for a crop the pages do not cover.",
+  "friendlyWhyItMatters": "IBM says a search model that understands many languages fixed that miss. The demo is on Hugging Face. A spoken answer is not a check you skipped. A handbook search is not advice for a crop the pages do not cover.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-11-25T20:11:04Z",
+  "generatedAtUtc": "2026-11-26T20:09:54Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-11-27",
+      "slug": "2026-11-27",
+      "status": "published",
+      "publicationDateUtc": "2026-11-26T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The launch discount was a bug. The shared meter is still a small test. A Hindi question can miss an English page.",
+      "friendlyHeader": "The cheap start was a mistake. The shared limit is not for everyone yet. A Hindi question can miss an English page.",
+      "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, an OpenAI product lead said a GPT-6.2 billing mistake has been fixed, so Astra and Sol now use more of a plan's allowance. A shared Chat and Work meter is still a small Pro test. IBM Research showed a voice agent that can miss the right page when the search only knows English.",
+      "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, an OpenAI product lead said a billing mistake on GPT-6.2 has been fixed. The same work now uses more of a paid plan. A shared limit for chat and work tools is still a small test. A voice helper can miss the right page if its search only understands English.",
+      "itemCount": 13,
+      "href": "issues/2026-11-27.html",
+      "dataUrl": "data/daily-publications/2026-11-27.json"
+    },
     {
       "id": "daily-publication_2026-11-26",
       "slug": "2026-11-26",

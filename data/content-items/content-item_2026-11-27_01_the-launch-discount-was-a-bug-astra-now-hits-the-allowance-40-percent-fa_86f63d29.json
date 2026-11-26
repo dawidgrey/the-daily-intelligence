@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_01_the-launch-discount-was-a-bug-astra-now-hits-the-allowance-40-percent-fa_86f63d29",
+  "sourceKind": "x",
+  "sourceName": "X",
+  "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806",
+  "canonicalUrl": "https://x.com/thsottiaux/status/2125784147889393806",
+  "credit": "@thsottiaux",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "The launch discount was a bug. Astra now hits the allowance 40 percent faster.",
+  "friendlyTitle": "The cheap start was a mistake. Astra now uses the plan 40 percent faster.",
+  "summary": "On 26 November, OpenAI product lead Thibault Sottiaux said a billing mistake at the GPT-6.2 launch had incorrectly discounted Astra and Sol usage for most users. He said the fix means the same work now uses more of a plan's allowance: compared with last week, limits arrive 40 percent faster on Astra and 25 percent faster on Sol. Other models were not affected, past use will not be charged, and Go, Plus, Pro, and Business plans get one banked reset.",
+  "friendlySummary": "On 26 November, an OpenAI product lead said the company had given most people the wrong discount on two GPT-6.2 models, Astra and Sol. That mistake is fixed. The same work now uses more of a paid plan. Compared with last week, Astra hits the limit 40 percent sooner, and Sol hits it 25 percent sooner. Other models were not changed. OpenAI will not bill you for the old difference. Go, Plus, Pro, and Business plans get one saved reset.",
+  "whyItMatters": "Sottiaux also said the corrected Astra and Sol usage should still go further than GPT-6 Astra and GPT-6.1 Sol. A post is not a new price on the subscription page. A banked reset is one extra refill, not a larger plan, and a faster meter is not a model that got worse at the work.",
+  "friendlyWhyItMatters": "He also said the corrected Astra and Sol should still last longer than the older Astra and Sol models. A post is not a new price on your bill. One saved reset is one extra refill. It is not a bigger plan. A faster meter is not a model that suddenly got worse at the work.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

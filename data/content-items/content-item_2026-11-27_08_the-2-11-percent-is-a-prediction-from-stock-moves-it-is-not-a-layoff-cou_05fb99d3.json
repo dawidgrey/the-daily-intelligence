@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_08_the-2-11-percent-is-a-prediction-from-stock-moves-it-is-not-a-layoff-cou_05fb99d3",
+  "sourceKind": "research",
+  "sourceName": "arXiv",
+  "sourceUrl": "https://arxiv.org/abs/2611.27210",
+  "canonicalUrl": "https://arxiv.org/abs/2611.27210",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "The 2.11 percent is a prediction from stock moves. It is not a layoff count.",
+  "friendlyTitle": "The 2.11 percent comes from stock moves. It is not a count of jobs cut.",
+  "summary": "A paper revised on 23 November, by Nicola Borri, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski, links OpenRouter token use to U.S. public-company job ads. The token set is about two quadrillion tokens, which the authors say is 2 percent of global AI token use, including 1.1 quadrillion agentic tokens. A one-standard-deviation higher exposure to agentic use predicts 2.11 percent lower job-posting growth over six months, and 3.20 percent over nine months.",
+  "friendlySummary": "A paper revised on 23 November links real AI use to job ads at U.S. public companies. The use data is about two quadrillion tokens, which the authors say is 2 percent of AI tokens worldwide. A firm more exposed to agent-style use is predicted to grow its job ads 2.11 percent more slowly over six months, and 3.20 percent more slowly over nine months.",
+  "whyItMatters": "The drop is concentrated in non-senior ads. The senior result is not statistically significant. Once agentic exposure is included, broad AI use does not have a significant link to later posting growth. Exposure here is how a firm's stock moved with weekly agentic token use. That is not a count of jobs cut at your company, and a prediction is not a cause the paper has proved.",
+  "friendlyWhyItMatters": "The slower growth is in non-senior ads. The result for senior ads is not strong enough to count. Once agent-style use is included, general AI use does not show a clear link. Exposure here means how the firm's share price moved when agent use rose or fell. That is not a count of jobs cut at your company. A prediction is not a cause the paper has proved.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}

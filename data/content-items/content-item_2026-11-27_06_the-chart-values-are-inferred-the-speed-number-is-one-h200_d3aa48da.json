@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-27_06_the-chart-values-are-inferred-the-speed-number-is-one-h200_d3aa48da",
+  "sourceKind": "product",
+  "sourceName": "NVIDIA",
+  "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+  "canonicalUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-26T20:09:52Z",
+  "createdAtUtc": "2026-11-26T20:09:52Z",
+  "updatedAtUtc": "2026-11-26T20:09:52Z",
+  "title": "The chart values are inferred. The speed number is one H200.",
+  "friendlyTitle": "The chart numbers are guessed from the shape. The speed test is one graphics card.",
+  "summary": "On 26 November, NVIDIA followed its Nemotron 3.5 Parse release with three training sets: 9.98 million synthetic charts, 1 million synthetic tables, and 7.9 million multilingual OCR pages. NVIDIA says a reinforcement-learning stage, measured on development checkpoints rather than the released model, cut loop-flagged pages from 126 to 29 and raised an overall score from 66.24 to 71.38.",
+  "friendlySummary": "On 26 November, NVIDIA added training files for its document reader, Nemotron 3.5 Parse. The sets are 9.98 million made-up charts, 1 million made-up tables, and 7.9 million sample pages for reading text in many languages. NVIDIA says a later training stage, measured on development copies and not the released model, cut pages that repeated themselves from 126 to 29. A score rose from 66.24 to 71.38.",
+  "whyItMatters": "On one H200 in BF16, NVIDIA says a DFlash2 draft model raised single-pass throughput 7.62 times at one request at a time, versus Parse 3.5 with speculation off. At 512 concurrent requests, the same comparison was 20.44 pages a second against 13.48, and 2.98 for Parse 2.0. Those are NVIDIA's pages, not your invoices. A recovered bar height is not a number printed on the chart.",
+  "friendlyWhyItMatters": "On one H200 graphics card, NVIDIA says a speed trick called DFlash2 made single-page reading 7.62 times faster when only one job ran at a time. With 512 jobs at once, the rate was 20.44 pages a second, against 13.48 without the trick and 2.98 for the older parser. Those are NVIDIA's pages, not your invoices. A bar height the model reads is not a number printed on the chart.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-27"
+  }
+}
