@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-11-28",
+  "slug": "2026-11-28",
+  "status": "published",
+  "publicationDateUtc": "2026-11-27T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The pause has no end date. The idea can leave without a warning. The widget is not the bus.",
+  "friendlyHeader": "The pause has no end date. The idea can leave without a warning. The widget is not the bus.",
+  "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, a Wall Street Journal report, via TechCrunch, says Nvidia has told partners to pause server shipments to four Southeast Asian countries, with no end date given. A skill in an official plugin list can send a one-sentence project idea off the machine without saying so. On a Pixel, a Gemini widget can quote a film. It still cannot tell you the next bus.",
+  "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, a news report says Nvidia told partners to stop sending servers to four countries in Southeast Asia. No end date was given. A helper file for an AI tool can send your one-sentence project idea away without telling you. A phone widget can show a film quote. It still cannot tell you when the next bus comes.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-11-28_01_the-pause-has-no-end-date-four-countries-are-on-the-list_94305b42",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_02_the-terms-now-name-the-agent-a-memory-index-is-not-the-inbox_fc21dc88",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_03_the-cancel-button-is-in-court-no-one-has-ruled_7d96306b",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_04_the-quote-took-20-seconds-the-bus-still-needs-the-app_24644713",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_05_the-idea-left-as-telemetry-the-issue-is-still-open_e3fd524c",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_06_the-credit-is-not-cash-the-deadline-is-8-december_d6b51fef",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_07_the-half-day-was-still-a-half-day-the-push-is-not-the-understanding_19dd4641",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_08_reaching-outside-was-common-using-it-badly-was-not_d404ab3b",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_09_the-audio-win-rate-is-a-lab-vote-the-image-model-got-smaller_6e2e8be5",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_10_the-ask-goes-last-a-timestamp-in-the-prompt-breaks-the-cache_bdecfa4d",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_11_nod-keeps-a-computer-for-the-chores-and-asks-before-it-acts_4a70cd57",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_12_obsidian-s-own-skills-teach-an-agent-the-vault-not-a-new-note-app_76d22309",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-28_13_vllm-ascend-is-the-plugin-for-serving-models-on-huawei-ascend_341b0d6f",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-11-28.json",
+    "itemCount": 13
+  }
+}

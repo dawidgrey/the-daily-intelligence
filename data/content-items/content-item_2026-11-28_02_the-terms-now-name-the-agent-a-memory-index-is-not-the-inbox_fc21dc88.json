@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_02_the-terms-now-name-the-agent-a-memory-index-is-not-the-inbox_fc21dc88",
+  "sourceKind": "regulation",
+  "sourceName": "Google Workspace",
+  "sourceUrl": "https://workspace.google.com/terms/ai-tools",
+  "canonicalUrl": "https://workspace.google.com/terms/ai-tools",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The terms now name the agent. A memory index is not the inbox.",
+  "friendlyTitle": "The rules now name the agent. A memory index is not the inbox.",
+  "summary": "Google's Workspace AI Tools Addendum, last modified 24 November, says a tool that is or is driven by an AI agent, an AI harness, or an AI model must use a Google MCP server where Google makes one available. The same text forbids hiding a tool to dodge that rule. It does not, in the addendum itself, set a later start date.",
+  "friendlySummary": "Google changed its Workspace terms on 24 November. If a tool is an AI agent, or is driven by one, it must use Google's own connection method, called MCP, where Google offers one. The text also says you may not hide a tool to dodge that rule. The terms page itself does not give a later start date.",
+  "whyItMatters": "The addendum also says user data may be processed only for an active task the user authorized, and must not be kept after the tool is disconnected. A separate category, Google Technical Information, includes embeddings, memory indexes, user profiles, and organizational graphs, and may not be stored for more than 30 days. That category is not the emails themselves. A terms page is not proof that every connector has already switched.",
+  "friendlyWhyItMatters": "The same page says user data may be used only for a task the user asked for, and must not be kept after the tool is disconnected. A memory index, a profile, or a map of an organization built from that access is a different category. That category may not be stored for more than 30 days. It is not the emails themselves. A terms page is not proof that every app has already switched.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

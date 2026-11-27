@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_03_the-cancel-button-is-in-court-no-one-has-ruled_7d96306b",
+  "sourceKind": "regulation",
+  "sourceName": "MACCUS",
+  "sourceUrl": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/",
+  "canonicalUrl": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The cancel button is in court. No one has ruled.",
+  "friendlyTitle": "The cancel button is in court. No one has ruled.",
+  "summary": "On 25 November, the consumer center for Brandenburg said it had sued OpenAI Ireland over paid ChatGPT subscriptions. MACCUS reports that the suit was filed on 23 November at the Brandenburg Higher Regional Court, file 7 UKl 7/26. It is an injunction case. It asks for no damages and no refunds.",
+  "friendlySummary": "On 25 November, a German consumer office said it had sued OpenAI's Irish company over paid ChatGPT plans. The case was filed on 23 November. It asks a court to order OpenAI to stop a practice. It does not ask for money back.",
+  "whyItMatters": "The center says chatgpt.com lacked a cancel button reachable from every page, that the button used was labeled \"Abbrechen,\" and that an ad appeared after it was pressed. It also challenges a German price clause that opens \"We can change our prices as needed.\" No hearing date has been announced, and MACCUS found no OpenAI statement. A filed suit is not a ruling. A help-page cancel form is not the screen the center photographed.",
+  "friendlyWhyItMatters": "The office says the site had no cancel button you could reach from every page, that the button it did use was labeled with a word that means \"abort,\" and that an ad appeared after someone pressed it. It also challenges a line in the German terms that says prices can change as needed. No hearing date is public. A filed case is not a ruling. A help page is not the screen the office photographed.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

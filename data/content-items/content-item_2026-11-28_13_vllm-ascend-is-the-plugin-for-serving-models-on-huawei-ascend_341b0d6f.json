@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_13_vllm-ascend-is-the-plugin-for-serving-models-on-huawei-ascend_341b0d6f",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/vllm-project/vllm-ascend",
+  "canonicalUrl": "https://github.com/vllm-project/vllm-ascend",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "vLLM Ascend is the plugin for serving models on Huawei Ascend",
+  "friendlyTitle": "vLLM Ascend runs the server on Huawei Ascend chips",
+  "summary": "vllm-ascend is the community hardware plugin for running vLLM on Huawei Ascend chips. It is on today's Python trending list, with 5 stars today, and the repo has about 3,200 stars. The latest release is v0.30.0, from 29 October. A commit five hours ago added split-query MLA support. That is a serving change, not a new model.",
+  "friendlySummary": "vllm-ascend is the community add-on for running vLLM, a popular model server, on Huawei Ascend chips. It is on today's Python trending list, with 5 stars today. The project has about 3,200 stars. The latest release is v0.30.0, from 29 October. A change five hours ago improved how one kind of attention is served. That is a server change, not a new model.",
+  "whyItMatters": "Use it when you already have Ascend hardware and want vLLM's serving path on that chip, instead of a CUDA wheel that will not run there. Five stars today is a place on the list, not a crowd. A plugin for one vendor's chip is not a faster model, and a pending install test in a recent dependency bump is not a benchmark on your box.",
+  "friendlyWhyItMatters": "Use it when you already have Ascend hardware and want vLLM on that chip, instead of a Nvidia package that will not run there. Five stars today means it is on the list. It does not mean a crowd arrived. A plugin for one company's chip is not a faster model. A recent install note that is still waiting on tests is not a speed test on your machine.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

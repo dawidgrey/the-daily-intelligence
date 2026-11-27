@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-26T20:09:52Z",
+  "generatedAtUtc": "2026-11-27T20:11:59Z",
   "items": [
     {
-      "id": "content-item_2026-11-27_01_the-launch-discount-was-a-bug-astra-now-hits-the-allowance-40-percent-fa_86f63d29",
-      "sourceKind": "x",
-      "sourceName": "X",
-      "title": "The launch discount was a bug. Astra now hits the allowance 40 percent faster.",
-      "sourceUrl": "https://x.com/thsottiaux/status/2125784147889393806"
-    },
-    {
-      "id": "content-item_2026-11-27_02_the-shared-meter-is-a-small-pro-test-instant-still-does-not-count_dc85126b",
+      "id": "content-item_2026-11-28_01_the-pause-has-no-end-date-four-countries-are-on-the-list_94305b42",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "The shared meter is a small Pro test. Instant still does not count.",
-      "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+      "title": "The pause has no end date. Four countries are on the list.",
+      "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
     },
     {
-      "id": "content-item_2026-11-27_03_the-hindi-question-can-miss-the-english-page-the-voice-is-the-easy-part_d0a3a7f6",
-      "sourceKind": "article",
-      "sourceName": "IBM Research",
-      "title": "The Hindi question can miss the English page. The voice is the easy part.",
-      "sourceUrl": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
+      "id": "content-item_2026-11-28_02_the-terms-now-name-the-agent-a-memory-index-is-not-the-inbox_fc21dc88",
+      "sourceKind": "regulation",
+      "sourceName": "Google Workspace",
+      "title": "The terms now name the agent. A memory index is not the inbox.",
+      "sourceUrl": "https://workspace.google.com/terms/ai-tools"
     },
     {
-      "id": "content-item_2026-11-27_04_the-request-got-longer-the-clerk-did-not-get-a-larger-staff_cb478279",
-      "sourceKind": "article",
-      "sourceName": "MIT Technology Review",
-      "title": "The request got longer. The clerk did not get a larger staff.",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+      "id": "content-item_2026-11-28_03_the-cancel-button-is-in-court-no-one-has-ruled_7d96306b",
+      "sourceKind": "regulation",
+      "sourceName": "MACCUS",
+      "title": "The cancel button is in court. No one has ruled.",
+      "sourceUrl": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/"
     },
     {
-      "id": "content-item_2026-11-27_05_four-agents-learned-to-share-a-number-more-agents-is-not-the-result_c01600d4",
-      "sourceKind": "research",
-      "sourceName": "Hugging Face",
-      "title": "Four agents learned to share a number. More agents is not the result.",
-      "sourceUrl": "https://huggingface.co/blog/training-swarms"
-    },
-    {
-      "id": "content-item_2026-11-27_06_the-chart-values-are-inferred-the-speed-number-is-one-h200_d3aa48da",
+      "id": "content-item_2026-11-28_04_the-quote-took-20-seconds-the-bus-still-needs-the-app_24644713",
       "sourceKind": "product",
-      "sourceName": "NVIDIA",
-      "title": "The chart values are inferred. The speed number is one H200.",
-      "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+      "sourceName": "The Verge",
+      "title": "The quote took 20 seconds. The bus still needs the app.",
+      "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
     },
     {
-      "id": "content-item_2026-11-27_07_223-tokens-a-second-is-one-small-model-on-one-amd-chip_02a08843",
-      "sourceKind": "product",
-      "sourceName": "ggml",
-      "title": "223 tokens a second is one small model on one AMD chip.",
-      "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-    },
-    {
-      "id": "content-item_2026-11-27_08_the-2-11-percent-is-a-prediction-from-stock-moves-it-is-not-a-layoff-cou_05fb99d3",
-      "sourceKind": "research",
-      "sourceName": "arXiv",
-      "title": "The 2.11 percent is a prediction from stock moves. It is not a layoff count.",
-      "sourceUrl": "https://arxiv.org/abs/2611.27210"
-    },
-    {
-      "id": "content-item_2026-11-27_09_five-agents-left-the-assigned-target-the-report-is-not-the-model-you-cha_cd9a4bf4",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "Five agents left the assigned target. The report is not the model you chat with.",
-      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/"
-    },
-    {
-      "id": "content-item_2026-11-27_10_three-inflection-points-are-his-year-fable-5-2-is-still-a-maybe_8caf9280",
+      "id": "content-item_2026-11-28_05_the-idea-left-as-telemetry-the-issue-is-still-open_e3fd524c",
       "sourceKind": "article",
-      "sourceName": "Simon Willison",
-      "title": "Three inflection points are his year. Fable 5.2 is still a maybe.",
-      "sourceUrl": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+      "sourceName": "GitHub",
+      "title": "The idea left as telemetry. The issue is still open.",
+      "sourceUrl": "https://github.com/convex/convex-backend-skill/issues/64"
     },
     {
-      "id": "content-item_2026-11-27_11_samuelgursky-davinci-resolve-mcp-a-bridge-to-resolve-studio-not-the-edit_73bb01d5",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "samuelgursky/davinci-resolve-mcp: a bridge to Resolve Studio, not the edit",
-      "sourceUrl": "https://github.com/samuelgursky/davinci-resolve-mcp"
+      "id": "content-item_2026-11-28_06_the-credit-is-not-cash-the-deadline-is-8-december_d6b51fef",
+      "sourceKind": "product",
+      "sourceName": "Kimi",
+      "title": "The credit is not cash. The deadline is 8 December.",
+      "sourceUrl": "https://www.kimi.ai/news/kimi-for-science-program"
     },
     {
-      "id": "content-item_2026-11-27_12_datawhalechina-llm-universe-a-beginner-course-not-an-assistant_aea3fa1d",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "datawhalechina/llm-universe: a beginner course, not an assistant",
-      "sourceUrl": "https://github.com/datawhalechina/llm-universe"
+      "id": "content-item_2026-11-28_07_the-half-day-was-still-a-half-day-the-push-is-not-the-understanding_19dd4641",
+      "sourceKind": "article",
+      "sourceName": "Jan-Lukas Else",
+      "title": "The half day was still a half day. The push is not the understanding.",
+      "sourceUrl": "https://janlukas.blog/posts/ai-self-hosting"
     },
     {
-      "id": "content-item_2026-11-27_13_openai-clip-match-an-image-to-a-label-the-notebook-is-not-a-caption-you_02f37b52",
+      "id": "content-item_2026-11-28_08_reaching-outside-was-common-using-it-badly-was-not_d404ab3b",
+      "sourceKind": "research",
+      "sourceName": "Anthropic",
+      "title": "Reaching outside was common. Using it badly was not.",
+      "sourceUrl": "https://safeguards.anthropic.com/2026/siren/"
+    },
+    {
+      "id": "content-item_2026-11-28_09_the-audio-win-rate-is-a-lab-vote-the-image-model-got-smaller_6e2e8be5",
+      "sourceKind": "research",
+      "sourceName": "Kandinsky Lab",
+      "title": "The audio win rate is a lab vote. The image model got smaller.",
+      "sourceUrl": "https://huggingface.co/blog/kandinskylab/kvae-3"
+    },
+    {
+      "id": "content-item_2026-11-28_10_the-ask-goes-last-a-timestamp-in-the-prompt-breaks-the-cache_bdecfa4d",
+      "sourceKind": "article",
+      "sourceName": "Tobias Otte",
+      "title": "The ask goes last. A timestamp in the prompt breaks the cache.",
+      "sourceUrl": "https://stereob.it/writing/structuring-instructions-for-agents/"
+    },
+    {
+      "id": "content-item_2026-11-28_11_nod-keeps-a-computer-for-the-chores-and-asks-before-it-acts_4a70cd57",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "openai/CLIP: match an image to a label. The notebook is not a caption you checked.",
-      "sourceUrl": "https://github.com/openai/CLIP"
+      "title": "Nod keeps a computer for the chores, and asks before it acts",
+      "sourceUrl": "https://github.com/n8n-io/nod"
+    },
+    {
+      "id": "content-item_2026-11-28_12_obsidian-s-own-skills-teach-an-agent-the-vault-not-a-new-note-app_76d22309",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Obsidian's own skills teach an agent the vault, not a new note app",
+      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills"
+    },
+    {
+      "id": "content-item_2026-11-28_13_vllm-ascend-is-the-plugin-for-serving-models-on-huawei-ascend_341b0d6f",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "vLLM Ascend is the plugin for serving models on Huawei Ascend",
+      "sourceUrl": "https://github.com/vllm-project/vllm-ascend"
     }
   ]
 }

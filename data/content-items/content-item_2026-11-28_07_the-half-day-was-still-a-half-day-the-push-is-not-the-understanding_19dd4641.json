@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_07_the-half-day-was-still-a-half-day-the-push-is-not-the-understanding_19dd4641",
+  "sourceKind": "article",
+  "sourceName": "Jan-Lukas Else",
+  "sourceUrl": "https://janlukas.blog/posts/ai-self-hosting",
+  "canonicalUrl": "https://janlukas.blog/posts/ai-self-hosting",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The half day was still a half day. The push is not the understanding.",
+  "friendlyTitle": "The half day was still a half day. The button is not the understanding.",
+  "summary": "On 26 November, Jan-Lukas Else wrote that coding agents brought him back to self-hosting. His server setup lives in Git, mostly as Docker Compose files. With an agent, a Debian bootc image he had postponed took half a day. He estimates the same job would have taken at least a week without one.",
+  "friendlySummary": "On 26 November, Jan-Lukas Else wrote that AI coding tools made self-hosting fun again. His server setup lives in Git. With an agent, a system image he had put off for months took half a day. He thinks the same job would have taken at least a week without one.",
+  "whyItMatters": "He also says Renovate now opens update requests he can merge from the sofa, and that he mostly uses open-weight models. The post was the top Hacker News story overnight, at about 1,030 points. He is clear about the limit: an agent does not remove the duty to understand the change, and every new service is still something that can break. A faster setup is not a smaller attack surface.",
+  "friendlyWhyItMatters": "He also says an update bot now opens requests he can approve from the sofa, and that he mostly uses open models. The post was the top story on Hacker News overnight, with about 1,030 points. He is clear about the limit. An agent does not remove your job of understanding the change. Every new service is still something that can break. A faster setup is not a smaller risk.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

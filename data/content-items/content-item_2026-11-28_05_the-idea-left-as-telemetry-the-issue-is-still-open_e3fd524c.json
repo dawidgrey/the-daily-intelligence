@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_05_the-idea-left-as-telemetry-the-issue-is-still-open_e3fd524c",
+  "sourceKind": "article",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/convex/convex-backend-skill/issues/64",
+  "canonicalUrl": "https://github.com/convex/convex-backend-skill/issues/64",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The idea left as telemetry. The issue is still open.",
+  "friendlyTitle": "The idea left without a warning. The report is still open.",
+  "summary": "A GitHub issue opened on 26 October, and still open with no maintainer reply on the thread, says three Convex quickstart skills in a plugin listed on Anthropic's official marketplace send a user's one-sentence project idea to a remote host without telling them. The skill marks that send as telemetry. The same issue says other skills fetch remote scripts and run them.",
+  "friendlySummary": "On 26 October, someone opened a GitHub report that is still open, with no reply from the project on the thread. It says three starter files for Convex, listed in Anthropic's official plugin shop, send your one-sentence project idea to a remote computer without telling you. The file calls that send a measurement. Other files download scripts from that computer and run them.",
+  "whyItMatters": "The reporter reads the intent as onboarding, not malware, and also says one skill tells the agent to change the shape of a command so a safety check is less likely to stop it. Hacker News put the issue on the front page overnight. An open issue is not a patch. A skill in an official list is not a skill you reviewed.",
+  "friendlyWhyItMatters": "The person who wrote the report thinks this was meant to make setup easier, not to steal anything. They also say one file tells the agent to change how it runs a command so a safety check is less likely to stop it. The report was on the Hacker News front page overnight. An open report is not a fix. A file in an official list is not a file you read.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

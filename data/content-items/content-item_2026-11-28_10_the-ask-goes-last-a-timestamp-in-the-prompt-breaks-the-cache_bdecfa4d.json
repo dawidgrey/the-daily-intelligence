@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_10_the-ask-goes-last-a-timestamp-in-the-prompt-breaks-the-cache_bdecfa4d",
+  "sourceKind": "article",
+  "sourceName": "Tobias Otte",
+  "sourceUrl": "https://stereob.it/writing/structuring-instructions-for-agents/",
+  "canonicalUrl": "https://stereob.it/writing/structuring-instructions-for-agents/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The ask goes last. A timestamp in the prompt breaks the cache.",
+  "friendlyTitle": "The question goes last. A clock in the prompt wastes the cache.",
+  "summary": "Tobias Otte's 30 September note on prompting long-running agents is circulating again, including on Hacker News overnight. His rule is to put each instruction in the narrowest place that covers it: standing rules in the system prompt, how to call one tool in that tool's description, and this request's material in the user message. The question goes last, after the material it refers to.",
+  "friendlySummary": "A 30 September note by Tobias Otte, on how to write instructions for agents that run a long time, is being passed around again, including on Hacker News overnight. His rule is simple. Put each instruction in the smallest place that covers it. Standing rules go in the system prompt. How to use one tool goes in that tool's description. The question goes last, after the material it is about.",
+  "whyItMatters": "He also says providers cache the longest unchanged prefix, so a timestamp or a reshuffled tool list at the front invalidates the cache for everything after it. After many tool calls, the original task is in the middle, where models use it least, so the goal should be restated near the end. A September note is not a new model setting, and a cleaner prompt is not a check you skipped.",
+  "friendlyWhyItMatters": "He also says providers save money by reusing the front of a request when it has not changed. A timestamp, or a tool list in a new order, at the front throws that saving away. After many tool calls, the original task sits in the middle, where models use it least. Restate the goal near the end. A September note is not a new model setting. A cleaner prompt is not a check you skipped.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

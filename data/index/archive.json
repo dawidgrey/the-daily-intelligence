@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-11-26T20:09:54Z",
+  "generatedAtUtc": "2026-11-27T20:12:01Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-11-28",
+      "slug": "2026-11-28",
+      "status": "published",
+      "publicationDateUtc": "2026-11-27T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The pause has no end date. The idea can leave without a warning. The widget is not the bus.",
+      "friendlyHeader": "The pause has no end date. The idea can leave without a warning. The widget is not the bus.",
+      "summary": "The Daily Intelligence is a short daily brief on AI that changes work, tools, and ordinary decisions. Today, a Wall Street Journal report, via TechCrunch, says Nvidia has told partners to pause server shipments to four Southeast Asian countries, with no end date given. A skill in an official plugin list can send a one-sentence project idea off the machine without saying so. On a Pixel, a Gemini widget can quote a film. It still cannot tell you the next bus.",
+      "friendlySummary": "This is a short daily note on AI that can change work and daily life. Today, a news report says Nvidia told partners to stop sending servers to four countries in Southeast Asia. No end date was given. A helper file for an AI tool can send your one-sentence project idea away without telling you. A phone widget can show a film quote. It still cannot tell you when the next bus comes.",
+      "itemCount": 13,
+      "href": "issues/2026-11-28.html",
+      "dataUrl": "data/daily-publications/2026-11-28.json"
+    },
     {
       "id": "daily-publication_2026-11-27",
       "slug": "2026-11-27",

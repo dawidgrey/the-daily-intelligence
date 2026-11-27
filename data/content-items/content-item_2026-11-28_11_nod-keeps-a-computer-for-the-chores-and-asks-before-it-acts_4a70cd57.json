@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_11_nod-keeps-a-computer-for-the-chores-and-asks-before-it-acts_4a70cd57",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/n8n-io/nod",
+  "canonicalUrl": "https://github.com/n8n-io/nod",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "Nod keeps a computer for the chores, and asks before it acts",
+  "friendlyTitle": "Nod keeps a computer for the chores, and asks before it acts",
+  "summary": "Nod, from n8n, is an open-source personal agent that runs on your machine with the model you choose. The project describes it as chasing invoices, preparing calls, and cancelling trials on real websites, and asking before it acts. GitHub's weekly trending list showed 1,165 stars this week. Desktop v0.10.3 shipped on 27 November. The repo has about 4,200 stars.",
+  "friendlySummary": "Nod, from n8n, is a free personal agent that runs on your computer with the model you pick. The project says it can chase invoices, prepare calls, and cancel trials on real websites, and that it asks before it acts. It gained 1,165 stars on GitHub this week. A desktop update, v0.10.3, shipped on 27 November. The project has about 4,200 stars.",
+  "whyItMatters": "Use it when a repeated web chore is worth a local agent, and you want the ask-before-acting default rather than a silent clicker. A commit on 27 November also hardened the browser sandbox. An agent that asks is not an agent that cannot be wrong, and a cancelled trial is not a refund you confirmed.",
+  "friendlyWhyItMatters": "Use it when a repeated website chore is worth a local helper, and you want it to ask before it clicks. A change on 27 November also tightened the browser box it runs in. A helper that asks can still be wrong. A cancelled trial is not a refund you checked.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

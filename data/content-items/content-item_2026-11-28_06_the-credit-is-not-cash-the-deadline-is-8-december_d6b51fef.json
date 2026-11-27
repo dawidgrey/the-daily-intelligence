@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_06_the-credit-is-not-cash-the-deadline-is-8-december_d6b51fef",
+  "sourceKind": "product",
+  "sourceName": "Kimi",
+  "sourceUrl": "https://www.kimi.ai/news/kimi-for-science-program",
+  "canonicalUrl": "https://www.kimi.ai/news/kimi-for-science-program",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The credit is not cash. The deadline is 8 December.",
+  "friendlyTitle": "The credit is not cash. The deadline is 8 December.",
+  "summary": "Moonshot's Kimi for Science program is open for a first cohort, with applications due 8 December. Selected researchers in the natural sciences, engineering, and related fields can receive up to $20,000 in Kimi API credits, about 7 billion tokens, plus technical support and early access to new models. The page says the amount depends on the project and the review.",
+  "friendlySummary": "Kimi, from Moonshot, is taking applications for a science program. The first round closes on 8 December. Chosen researchers in science, engineering, and nearby fields can get up to $20,000 in Kimi usage credits, about 7 billion tokens. They can also get technical help and early access to new models. The amount depends on the project and the review.",
+  "whyItMatters": "The credits are for model use, not a cash grant, and only the latest application is reviewed if you submit more than once. The page asks for the task, the data, the current workflow, and how you will judge the result. A credit line is not a lab, and an early model is not a result you can cite until you have checked it.",
+  "friendlyWhyItMatters": "The credits pay for model use. They are not a cash grant. If you apply more than once, only the latest form is reviewed. The form asks what you are working on, what data you have, how you work now, and how you will check the result. A credit line is not a lab. An early model is not a result you can cite until you have checked it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}

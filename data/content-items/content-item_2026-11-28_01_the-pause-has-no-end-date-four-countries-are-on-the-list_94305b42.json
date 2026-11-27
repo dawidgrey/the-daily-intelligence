@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-28_01_the-pause-has-no-end-date-four-countries-are-on-the-list_94305b42",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+  "canonicalUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-27T20:11:59Z",
+  "createdAtUtc": "2026-11-27T20:11:59Z",
+  "updatedAtUtc": "2026-11-27T20:11:59Z",
+  "title": "The pause has no end date. Four countries are on the list.",
+  "friendlyTitle": "The pause has no end date. Four countries are on the list.",
+  "summary": "On 26 November, TechCrunch reported a Wall Street Journal account that Nvidia has told manufacturing partners, including Dell and Super Micro, to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia. The pause is for an unspecified period, while Nvidia checks whether regional partners meet U.S. export rules. TechCrunch does not quote Nvidia confirming the instruction.",
+  "friendlySummary": "On 26 November, TechCrunch reported that the Wall Street Journal says Nvidia told partners, including Dell and Super Micro, to stop sending servers to Malaysia, Singapore, Thailand, and Indonesia. No end date was given. Nvidia is checking whether those partners follow U.S. export rules. TechCrunch does not quote Nvidia saying this itself.",
+  "whyItMatters": "The Journal, as reported by TechCrunch, ties the pause to a loophole the U.S. Commerce Department closed earlier this month: Chinese companies using Nvidia chips from data centers in those countries. The Institute for Progress estimates those remote centers supply about 24 percent of China's AI computing power. A pause with no end date is not a cancelled order, and a think-tank share is not a customs count.",
+  "friendlyWhyItMatters": "The report says the pause follows a rule change. Chinese companies had been using Nvidia chips sitting in data centers in those countries. A research group estimates those remote centers provide about 24 percent of China's AI computing power. A pause is not a cancelled order. A research estimate is not a customs count.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-28"
+  }
+}
