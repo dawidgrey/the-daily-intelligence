@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-29_13_llm-zoomcamp-is-a-free-course-not-an-assistant_03355118",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/DataTalksClub/llm-zoomcamp",
+  "canonicalUrl": "https://github.com/DataTalksClub/llm-zoomcamp",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-28T20:11:00Z",
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "title": "LLM Zoomcamp is a free course, not an assistant",
+  "friendlyTitle": "LLM Zoomcamp is a free course. It is not a chatbot.",
+  "summary": "DataTalksClub/llm-zoomcamp is on today's Jupyter trending list, with about 7,800 stars. It is a free 10-week course on building a question-answering system over your own material, covering retrieval, agents, evaluation, and monitoring. Lectures are pre-recorded. A certificate requires the live cohort's project and peer review. The README says exercises are meant for a laptop and about $1 to $5 in API credits.",
+  "friendlySummary": "LLM Zoomcamp is on today's Jupyter trending list and has about 7,800 stars. It is a free 10-week course on building a system that answers questions from your own material. It covers search, agents, checking answers, and monitoring. The videos are recorded. A certificate needs the live cohort's project and peer review. The course says a normal laptop is enough, plus about $1 to $5 in API credits.",
+  "whyItMatters": "Use it if you want a structured path from a Python function to a small retrieval app, not a model to chat with. Self-paced study is free. The certificate is not.",
+  "friendlyWhyItMatters": "Use it if you want to learn by building a small retrieval app, not if you want something to chat with. You can study on your own for free. The certificate is only for the live cohort.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-29"
+  }
+}

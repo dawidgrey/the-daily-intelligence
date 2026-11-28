@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-29_04_the-overview-is-off-on-school-laptops-the-search-product-is-not_946e7cf0",
+  "sourceKind": "article",
+  "sourceName": "AP",
+  "sourceUrl": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+  "canonicalUrl": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-28T20:11:00Z",
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "title": "The overview is off on school laptops. The search product is not.",
+  "friendlyTitle": "Los Angeles school laptops no longer show Google's AI search summary.",
+  "summary": "AP reports that Los Angeles Unified has disabled Google's AI Overview on school-issued devices, without a formal announcement. The district, about half a million students, said the suspension is temporary and meant to keep searches age-appropriate. Google has said it will not separate its search product from AI tools for education.",
+  "friendlySummary": "Los Angeles Unified turned off Google's AI Overview on school devices and did not make a formal announcement first. The district has about half a million students. It said the pause is temporary and meant to keep searches suitable for students. Google has said it will not split its search product away from AI tools for schools.",
+  "whyItMatters": "If a school search suddenly looks different, the change may be a filter, not a new product. Parents and students were not the first to hear. A September pause on student generative AI in New York and Los Angeles is a separate decision from this switch.",
+  "friendlyWhyItMatters": "A different search page can be a school filter, not a new Google product. Families heard about it late. This switch is not the same as the earlier one-year pause on students using generative AI.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-29"
+  }
+}

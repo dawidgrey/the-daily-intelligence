@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-29_11_google-research-is-a-code-shelf-not-an-app_6120c489",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/google-research/google-research",
+  "canonicalUrl": "https://github.com/google-research/google-research",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-28T20:11:00Z",
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "title": "Google Research is a code shelf, not an app",
+  "friendlyTitle": "Google's research repository is a shelf of code, not one app",
+  "summary": "google-research/google-research is on today's Jupyter trending list, with about 39,600 stars and 48 added today. It is the public code shelf for Google Research papers, not a single product. A notebook in the tree is the artifact. It is not a hosted service.",
+  "friendlySummary": "Google's public research repository is on today's Jupyter trending list. It has about 39,600 stars, with 48 new ones today. It holds code from many papers. It is not one product you install.",
+  "whyItMatters": "Use it when a Google paper names this repository and you want the code next to the claim. Do not treat the repository root as something to install. One folder is one experiment, and an old notebook can be stale.",
+  "friendlyWhyItMatters": "Use it when a Google paper points here and you want the code beside the claim. Do not install the whole repository and expect an app. One folder is one experiment, and an old notebook can be out of date.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-29"
+  }
+}

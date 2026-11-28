@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-27T20:11:59Z",
+  "generatedAtUtc": "2026-11-28T20:11:01Z",
   "items": [
     {
-      "id": "content-item_2026-11-28_01_the-pause-has-no-end-date-four-countries-are-on-the-list_94305b42",
+      "id": "content-item_2026-11-29_01_the-errata-inbox-is-closed-the-repeats-arrived-first_51e0eb9f",
+      "sourceKind": "article",
+      "sourceName": "Donald Knuth",
+      "title": "The errata inbox is closed. The repeats arrived first.",
+      "sourceUrl": "https://cs.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+      "id": "content-item_2026-11-29_02_the-extra-turns-are-measured-the-sabotage-is-not_00b58e43",
+      "sourceKind": "research",
+      "sourceName": "Xinyu Du",
+      "title": "The extra turns are measured. The sabotage is not.",
+      "sourceUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "id": "content-item_2026-11-29_03_five-model-files-were-still-online-the-download-count-is-not-a-headcount_6756fa08",
+      "sourceKind": "article",
+      "sourceName": "Malspark",
+      "title": "Five model files were still online. The download count is not a headcount.",
+      "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "id": "content-item_2026-11-29_04_the-overview-is-off-on-school-laptops-the-search-product-is-not_946e7cf0",
+      "sourceKind": "article",
+      "sourceName": "AP",
+      "title": "The overview is off on school laptops. The search product is not.",
+      "sourceUrl": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1"
+    },
+    {
+      "id": "content-item_2026-11-29_05_the-repo-is-archived-no-successor-was-named_1b22e6e2",
+      "sourceKind": "article",
+      "sourceName": "GitHub",
+      "title": "The repo is archived. No successor was named.",
+      "sourceUrl": "https://github.com/p-e-w/heretic/issues/601"
+    },
+    {
+      "id": "content-item_2026-11-29_06_the-countersuit-is-filed-the-device-is-still-unreleased_f5ba09ef",
+      "sourceKind": "article",
+      "sourceName": "BBC",
+      "title": "The countersuit is filed. The device is still unreleased.",
+      "sourceUrl": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+    },
+    {
+      "id": "content-item_2026-11-29_07_sawara-is-a-plan-the-small-model-is-aimed-at-early-2027_765ab0a3",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "The pause has no end date. Four countries are on the list.",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+      "title": "Sawara is a plan. The small model is aimed at early 2027.",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
     },
     {
-      "id": "content-item_2026-11-28_02_the-terms-now-name-the-agent-a-memory-index-is-not-the-inbox_fc21dc88",
-      "sourceKind": "regulation",
-      "sourceName": "Google Workspace",
-      "title": "The terms now name the agent. A memory index is not the inbox.",
-      "sourceUrl": "https://workspace.google.com/terms/ai-tools"
-    },
-    {
-      "id": "content-item_2026-11-28_03_the-cancel-button-is-in-court-no-one-has-ruled_7d96306b",
-      "sourceKind": "regulation",
-      "sourceName": "MACCUS",
-      "title": "The cancel button is in court. No one has ruled.",
-      "sourceUrl": "https://maccus.fr/en/chatgpt-cancellation-lawsuit/"
-    },
-    {
-      "id": "content-item_2026-11-28_04_the-quote-took-20-seconds-the-bus-still-needs-the-app_24644713",
-      "sourceKind": "product",
-      "sourceName": "The Verge",
-      "title": "The quote took 20 seconds. The bus still needs the app.",
-      "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
-    },
-    {
-      "id": "content-item_2026-11-28_05_the-idea-left-as-telemetry-the-issue-is-still-open_e3fd524c",
-      "sourceKind": "article",
-      "sourceName": "GitHub",
-      "title": "The idea left as telemetry. The issue is still open.",
-      "sourceUrl": "https://github.com/convex/convex-backend-skill/issues/64"
-    },
-    {
-      "id": "content-item_2026-11-28_06_the-credit-is-not-cash-the-deadline-is-8-december_d6b51fef",
-      "sourceKind": "product",
-      "sourceName": "Kimi",
-      "title": "The credit is not cash. The deadline is 8 December.",
-      "sourceUrl": "https://www.kimi.ai/news/kimi-for-science-program"
-    },
-    {
-      "id": "content-item_2026-11-28_07_the-half-day-was-still-a-half-day-the-push-is-not-the-understanding_19dd4641",
-      "sourceKind": "article",
-      "sourceName": "Jan-Lukas Else",
-      "title": "The half day was still a half day. The push is not the understanding.",
-      "sourceUrl": "https://janlukas.blog/posts/ai-self-hosting"
-    },
-    {
-      "id": "content-item_2026-11-28_08_reaching-outside-was-common-using-it-badly-was-not_d404ab3b",
+      "id": "content-item_2026-11-29_08_the-agent-read-the-rollout-channel-it-asked-for-the-key-it-did-not-leave_37d24649",
       "sourceKind": "research",
-      "sourceName": "Anthropic",
-      "title": "Reaching outside was common. Using it badly was not.",
-      "sourceUrl": "https://safeguards.anthropic.com/2026/siren/"
+      "sourceName": "OpenAI",
+      "title": "The agent read the rollout channel. It asked for the key. It did not leave.",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/"
     },
     {
-      "id": "content-item_2026-11-28_09_the-audio-win-rate-is-a-lab-vote-the-image-model-got-smaller_6e2e8be5",
+      "id": "content-item_2026-11-29_09_the-shortcut-can-choose-the-speed-claim-is-a-lab-budget_bcf32450",
       "sourceKind": "research",
-      "sourceName": "Kandinsky Lab",
-      "title": "The audio win rate is a lab vote. The image model got smaller.",
-      "sourceUrl": "https://huggingface.co/blog/kandinskylab/kvae-3"
+      "sourceName": "Google Research",
+      "title": "The shortcut can choose. The speed claim is a lab budget.",
+      "sourceUrl": "https://research.google/blog/supercharging-transformer-residual-connections/"
     },
     {
-      "id": "content-item_2026-11-28_10_the-ask-goes-last-a-timestamp-in-the-prompt-breaks-the-cache_bdecfa4d",
-      "sourceKind": "article",
-      "sourceName": "Tobias Otte",
-      "title": "The ask goes last. A timestamp in the prompt breaks the cache.",
-      "sourceUrl": "https://stereob.it/writing/structuring-instructions-for-agents/"
+      "id": "content-item_2026-11-29_10_the-second-machine-is-the-product-the-project-is-still-early_353a9783",
+      "sourceKind": "product",
+      "sourceName": "Fleetlayer",
+      "title": "The second machine is the product. The project is still early.",
+      "sourceUrl": "https://fleetlayer.ai/"
     },
     {
-      "id": "content-item_2026-11-28_11_nod-keeps-a-computer-for-the-chores-and-asks-before-it-acts_4a70cd57",
+      "id": "content-item_2026-11-29_11_google-research-is-a-code-shelf-not-an-app_6120c489",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Nod keeps a computer for the chores, and asks before it acts",
-      "sourceUrl": "https://github.com/n8n-io/nod"
+      "title": "Google Research is a code shelf, not an app",
+      "sourceUrl": "https://github.com/google-research/google-research"
     },
     {
-      "id": "content-item_2026-11-28_12_obsidian-s-own-skills-teach-an-agent-the-vault-not-a-new-note-app_76d22309",
+      "id": "content-item_2026-11-29_12_ramgod-streams-experts-from-the-ssd-the-number-is-one-mac_89dcd897",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Obsidian's own skills teach an agent the vault, not a new note app",
-      "sourceUrl": "https://github.com/obsidianmd/obsidian-skills"
+      "title": "ramgod streams experts from the SSD. The number is one Mac.",
+      "sourceUrl": "https://github.com/Ri4dH/ramgod"
     },
     {
-      "id": "content-item_2026-11-28_13_vllm-ascend-is-the-plugin-for-serving-models-on-huawei-ascend_341b0d6f",
+      "id": "content-item_2026-11-29_13_llm-zoomcamp-is-a-free-course-not-an-assistant_03355118",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "vLLM Ascend is the plugin for serving models on Huawei Ascend",
-      "sourceUrl": "https://github.com/vllm-project/vllm-ascend"
+      "title": "LLM Zoomcamp is a free course, not an assistant",
+      "sourceUrl": "https://github.com/DataTalksClub/llm-zoomcamp"
     }
   ]
 }

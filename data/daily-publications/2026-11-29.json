@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-11-29",
+  "slug": "2026-11-29",
+  "status": "published",
+  "publicationDateUtc": "2026-11-28T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The errata inbox is closed. The extra turns are a bill. Five files were still online.",
+  "friendlyHeader": "Bug reports piled up. A coding agent did more work. Some model files were not safe.",
+  "summary": "Today's brief is for people who already use AI and want the practical edge, not the slogan. A famous author stopped reading new bug reports because the repeats arrived faster than he can check them. A measured Claude Code study found more work, not a proven act of sabotage. And a scan of public model files found five that were still online after the download count passed two thousand.",
+  "friendlySummary": "This issue is for people who already use AI and want the useful part. One famous author stopped reading new error reports because too many were repeats. A test of Claude Code found longer sessions, not proof that it was trying to ruin the work. A scan also found five public model files that were still online after thousands of downloads.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-11-29_01_the-errata-inbox-is-closed-the-repeats-arrived-first_51e0eb9f",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_02_the-extra-turns-are-measured-the-sabotage-is-not_00b58e43",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_03_five-model-files-were-still-online-the-download-count-is-not-a-headcount_6756fa08",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_04_the-overview-is-off-on-school-laptops-the-search-product-is-not_946e7cf0",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_05_the-repo-is-archived-no-successor-was-named_1b22e6e2",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_06_the-countersuit-is-filed-the-device-is-still-unreleased_f5ba09ef",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_07_sawara-is-a-plan-the-small-model-is-aimed-at-early-2027_765ab0a3",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_08_the-agent-read-the-rollout-channel-it-asked-for-the-key-it-did-not-leave_37d24649",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_09_the-shortcut-can-choose-the-speed-claim-is-a-lab-budget_bcf32450",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_10_the-second-machine-is-the-product-the-project-is-still-early_353a9783",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_11_google-research-is-a-code-shelf-not-an-app_6120c489",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_12_ramgod-streams-experts-from-the-ssd-the-number-is-one-mac_89dcd897",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-11-29_13_llm-zoomcamp-is-a-free-course-not-an-assistant_03355118",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-11-29.json",
+    "itemCount": 13
+  }
+}

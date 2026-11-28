@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-11-27T20:12:01Z",
+  "generatedAtUtc": "2026-11-28T20:11:02Z",
   "items": [
+    {
+      "id": "daily-publication_2026-11-29",
+      "slug": "2026-11-29",
+      "status": "published",
+      "publicationDateUtc": "2026-11-28T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The errata inbox is closed. The extra turns are a bill. Five files were still online.",
+      "friendlyHeader": "Bug reports piled up. A coding agent did more work. Some model files were not safe.",
+      "summary": "Today's brief is for people who already use AI and want the practical edge, not the slogan. A famous author stopped reading new bug reports because the repeats arrived faster than he can check them. A measured Claude Code study found more work, not a proven act of sabotage. And a scan of public model files found five that were still online after the download count passed two thousand.",
+      "friendlySummary": "This issue is for people who already use AI and want the useful part. One famous author stopped reading new error reports because too many were repeats. A test of Claude Code found longer sessions, not proof that it was trying to ruin the work. A scan also found five public model files that were still online after thousands of downloads.",
+      "itemCount": 13,
+      "href": "issues/2026-11-29.html",
+      "dataUrl": "data/daily-publications/2026-11-29.json"
+    },
     {
       "id": "daily-publication_2026-11-28",
       "slug": "2026-11-28",

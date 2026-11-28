@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-29_06_the-countersuit-is-filed-the-device-is-still-unreleased_f5ba09ef",
+  "sourceKind": "article",
+  "sourceName": "BBC",
+  "sourceUrl": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+  "canonicalUrl": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-28T20:11:00Z",
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "title": "The countersuit is filed. The device is still unreleased.",
+  "friendlyTitle": "OpenAI has sued Apple back. The device is still not out.",
+  "summary": "OpenAI has countersued Apple in California, alleging that Apple obtained confidential device plans through a former employee and discouraged suppliers from working on future OpenAI hardware. Apple called the counterclaims a distraction from its own trade-secret case. Neither filing is a finding.",
+  "friendlySummary": "OpenAI filed a countersuit against Apple in California. It says Apple learned confidential device plans from a former employee and discouraged suppliers from working on future OpenAI hardware. Apple says the countersuit is a distraction from Apple's own case. A lawsuit is not a court finding.",
+  "whyItMatters": "If you are waiting on an OpenAI device, this dispute is about unreleased plans and suppliers, not a ship date. Treat both sets of accusations as claims.",
+  "friendlyWhyItMatters": "This does not give you a release date for an OpenAI device. It is a fight about unreleased plans. Both companies' claims are still claims.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-29"
+  }
+}

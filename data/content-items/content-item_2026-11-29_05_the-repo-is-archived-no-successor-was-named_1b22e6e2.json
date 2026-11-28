@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-29_05_the-repo-is-archived-no-successor-was-named_1b22e6e2",
+  "sourceKind": "article",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/p-e-w/heretic/issues/601",
+  "canonicalUrl": "https://github.com/p-e-w/heretic/issues/601",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-28T20:11:00Z",
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "title": "The repo is archived. No successor was named.",
+  "friendlyTitle": "The Heretic project is archived. The author did not name a replacement.",
+  "summary": "Philipp Emanuel Weidmann archived Heretic on 28 November 2026 and said he is not naming a successor. The repository is now read-only. Heretic was a tool for changing open language models without retraining, including refusal behavior.",
+  "friendlySummary": "On 28 November 2026, Philipp Emanuel Weidmann archived Heretic and said he would not name someone to take it over. The repository is now read-only. It was a tool for changing open language models without training them again.",
+  "whyItMatters": "If a local workflow depended on that upstream, it no longer has a maintainer. Archiving preserves the last version. It does not make a fork safe, tested, or yours to trust.",
+  "friendlyWhyItMatters": "If your local setup depended on that project, there is no official maintainer now. A frozen copy is not the same as a tested fork.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-29"
+  }
+}

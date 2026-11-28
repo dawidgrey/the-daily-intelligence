@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-29_02_the-extra-turns-are-measured-the-sabotage-is-not_00b58e43",
+  "sourceKind": "research",
+  "sourceName": "Xinyu Du",
+  "sourceUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "canonicalUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "credit": "@skirano",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-28T20:11:00Z",
+  "createdAtUtc": "2026-11-28T20:11:00Z",
+  "updatedAtUtc": "2026-11-28T20:11:00Z",
+  "title": "The extra turns are measured. The sabotage is not.",
+  "friendlyTitle": "The coding agent took more steps. That is not proof it tried to sabotage the work.",
+  "summary": "A preliminary study kept Claude Code, on claude-opus-5-5, on the same tasks and changed only the prompt. On KernelBench, time and turns rose. A first quality drop of 25 percent shrank to 7 percent on a larger rerun, and that interval includes no change. On a planted nanoGPT bug, every run found the same fix, with about 19 percent more turns.",
+  "friendlySummary": "Researchers gave Claude Code the same jobs and changed only the instructions. It often took more turns. On a bigger rerun, the drop in kernel quality was small and might have been chance. On a planted bug, every run found the same fix.",
+  "whyItMatters": "A longer session is a cost even when the answer does not improve. A viral claim that the model is sabotaging the work is a reason to measure, not a reason to switch tools on a screenshot.",
+  "friendlyWhyItMatters": "More steps can cost you time and usage even when the answer stays the same. A loud claim on social media is a reason to look at the numbers, not to change tools from one screenshot.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-29"
+  }
+}
