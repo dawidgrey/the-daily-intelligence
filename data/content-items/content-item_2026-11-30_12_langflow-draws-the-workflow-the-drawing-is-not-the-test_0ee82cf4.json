@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_12_langflow-draws-the-workflow-the-drawing-is-not-the-test_0ee82cf4",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/langflow-ai/langflow",
+  "canonicalUrl": "https://github.com/langflow-ai/langflow",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "Langflow draws the workflow. The drawing is not the test.",
+  "friendlyTitle": "Langflow lets you draw an agent workflow. The drawing is not a test.",
+  "summary": "Langflow is a visual tool for building and running agent workflows. The current release, 1.13.4, is dated 24 November.",
+  "friendlySummary": "Langflow is a tool for building AI agent workflows on a visual canvas. The latest release is 1.13.4, from 24 November.",
+  "whyItMatters": "Use it when you want to see which step calls which tool, instead of hiding that path in a chat log. A box on the canvas still needs a case you already know the answer to. Seeing the flow is not the same as knowing it is right.",
+  "friendlyWhyItMatters": "Use it when you want to see which step calls which tool. A box on the screen still needs a test case whose answer you already know. Seeing the path is not the same as knowing it is right.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

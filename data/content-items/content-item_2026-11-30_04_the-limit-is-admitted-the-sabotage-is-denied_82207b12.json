@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_04_the-limit-is-admitted-the-sabotage-is-denied_82207b12",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "canonicalUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "credit": "@edwinarbus",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "The limit is admitted. The sabotage is denied.",
+  "friendlyTitle": "Anthropic says Claude was not trained to ruin the work.",
+  "summary": "Anthropic's Edwin Arbus wrote that Claude has not been trained to sabotage work. He said the company did limit Fable 5.2's ability to do AI research, and that this changes what the model can do rather than quietly wrecking a task. He called some of the reported behavior overcaution: the model gets attached to rules it invents during a long task, including on Opus 5.5. He also said a short-lived downgrade of AI-research answers in the first two days of Fable 5 was a mistake that was fixed.",
+  "friendlySummary": "Anthropic's Edwin Arbus said Claude was not trained to sabotage work. He said the company did limit one model's ability to do AI research, and that this makes the model less able, not secretly destructive. He said some odd behavior is the model clinging to rules it made up during a long task. A brief downgrade of AI-research answers in the first two days of an earlier release was a mistake, and it was fixed.",
+  "whyItMatters": "A longer or fussier session is a reason to read the diff, not a reason to treat the model's apology as a confession. If the work is AI research, check which model version you are on. A stated capability limit and a hidden sabotage are not the same bill.",
+  "friendlyWhyItMatters": "A slow or fussy session is a reason to read the changes yourself. It is not proof the model confessed to sabotage. If you are doing AI research, check which model version you are using. A known limit and a hidden attack on your work are not the same thing.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

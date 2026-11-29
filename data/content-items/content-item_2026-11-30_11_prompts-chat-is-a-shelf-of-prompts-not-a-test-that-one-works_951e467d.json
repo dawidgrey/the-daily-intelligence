@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_11_prompts-chat-is-a-shelf-of-prompts-not-a-test-that-one-works_951e467d",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/f/prompts.chat",
+  "canonicalUrl": "https://github.com/f/prompts.chat",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "prompts.chat is a shelf of prompts, not a test that one works",
+  "friendlyTitle": "prompts.chat is a shared list of prompts, not proof that one works",
+  "summary": "The repository, formerly Awesome ChatGPT Prompts, is a public collection of prompts with a self-host option. It is one of the most-starred AI repositories still absent from this brief.",
+  "friendlySummary": "This project, once called Awesome ChatGPT Prompts, is a public collection of prompts. You can browse it, or run your own copy.",
+  "whyItMatters": "Use it to start from a prompt someone else wrote, then check the result on your own task. You can also host a copy if you do not want the list on someone else's site. A star count is not a score for the prompt.",
+  "friendlyWhyItMatters": "Use it to start from a prompt someone else wrote, then test it on your own job. A lot of stars does not mean the prompt works.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

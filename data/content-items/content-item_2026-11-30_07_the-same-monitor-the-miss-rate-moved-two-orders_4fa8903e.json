@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_07_the-same-monitor-the-miss-rate-moved-two-orders_4fa8903e",
+  "sourceKind": "research",
+  "sourceName": "UK AI Security Institute",
+  "sourceUrl": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+  "canonicalUrl": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "The same monitor. The miss rate moved two orders.",
+  "friendlyTitle": "The same safety checker missed far more when the test got harder.",
+  "summary": "The UK AI Security Institute tested one retired OpenAI monitor, built on GPT-5.4, against synthetic attacks from a weaker open model. Under a basic prompt the monitor missed about 0.2 percent of successful attacks. When the logs were rewritten to look ordinary, the miss rate reached about 23 percent. The attacks were tuned against a different monitor, not the one being scored. The institute says this was one test, and that a made-up transcript is not a live failure.",
+  "friendlySummary": "A UK government AI institute tested one old OpenAI safety checker. On an easy made-up test, it missed about 0.2 percent of harmful actions. When the logs were rewritten to look normal, it missed about 23 percent. The attacks were practiced against a different checker, not the one being scored. The institute says this was one test, and a made-up log is not a real incident.",
+  "whyItMatters": "A safety number is only as hard as the test behind it. If a vendor quotes a near-zero miss rate, ask what kind of test produced it. Do not treat 0.2 percent as a promise about the agent on your machine.",
+  "friendlyWhyItMatters": "A safety score is only as hard as the test behind it. If a company quotes a near-perfect score, ask what the test looked like. A 0.2 percent miss rate is not a promise about the agent you use.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

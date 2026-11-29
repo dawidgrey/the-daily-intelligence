@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-28T20:11:01Z",
+  "generatedAtUtc": "2026-11-29T20:11:36Z",
   "items": [
     {
-      "id": "content-item_2026-11-29_01_the-errata-inbox-is-closed-the-repeats-arrived-first_51e0eb9f",
-      "sourceKind": "article",
-      "sourceName": "Donald Knuth",
-      "title": "The errata inbox is closed. The repeats arrived first.",
-      "sourceUrl": "https://cs.stanford.edu/~knuth/moratorium.html"
-    },
-    {
-      "id": "content-item_2026-11-29_02_the-extra-turns-are-measured-the-sabotage-is-not_00b58e43",
-      "sourceKind": "research",
-      "sourceName": "Xinyu Du",
-      "title": "The extra turns are measured. The sabotage is not.",
-      "sourceUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-    },
-    {
-      "id": "content-item_2026-11-29_03_five-model-files-were-still-online-the-download-count-is-not-a-headcount_6756fa08",
-      "sourceKind": "article",
-      "sourceName": "Malspark",
-      "title": "Five model files were still online. The download count is not a headcount.",
-      "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-    },
-    {
-      "id": "content-item_2026-11-29_04_the-overview-is-off-on-school-laptops-the-search-product-is-not_946e7cf0",
-      "sourceKind": "article",
-      "sourceName": "AP",
-      "title": "The overview is off on school laptops. The search product is not.",
-      "sourceUrl": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1"
-    },
-    {
-      "id": "content-item_2026-11-29_05_the-repo-is-archived-no-successor-was-named_1b22e6e2",
-      "sourceKind": "article",
-      "sourceName": "GitHub",
-      "title": "The repo is archived. No successor was named.",
-      "sourceUrl": "https://github.com/p-e-w/heretic/issues/601"
-    },
-    {
-      "id": "content-item_2026-11-29_06_the-countersuit-is-filed-the-device-is-still-unreleased_f5ba09ef",
-      "sourceKind": "article",
-      "sourceName": "BBC",
-      "title": "The countersuit is filed. The device is still unreleased.",
-      "sourceUrl": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
-    },
-    {
-      "id": "content-item_2026-11-29_07_sawara-is-a-plan-the-small-model-is-aimed-at-early-2027_765ab0a3",
+      "id": "content-item_2026-11-30_01_the-download-date-is-31-december-the-revenue-figure-is-disputed_ab5e1d38",
       "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "Sawara is a plan. The small model is aimed at early 2027.",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      "title": "The download date is 31 December. The revenue figure is disputed.",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
     },
     {
-      "id": "content-item_2026-11-29_08_the-agent-read-the-rollout-channel-it-asked-for-the-key-it-did-not-leave_37d24649",
+      "id": "content-item_2026-11-30_02_the-aid-form-is-offline-new-accounts-are-closed_6e51c8d7",
+      "sourceKind": "article",
+      "sourceName": "NPR",
+      "title": "The aid form is offline. New accounts are closed.",
+      "sourceUrl": "https://text.npr.org/nx-s1-6057155"
+    },
+    {
+      "id": "content-item_2026-11-30_03_the-maths-papers-are-public-the-encryption-break-is-not_c31465ab",
+      "sourceKind": "research",
+      "sourceName": "Shtetl-Optimized",
+      "title": "The maths papers are public. The encryption break is not.",
+      "sourceUrl": "https://scottaaronson.blog/?p=10379"
+    },
+    {
+      "id": "content-item_2026-11-30_04_the-limit-is-admitted-the-sabotage-is-denied_82207b12",
+      "sourceKind": "article",
+      "sourceName": "TechCrunch",
+      "title": "The limit is admitted. The sabotage is denied.",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+      "id": "content-item_2026-11-30_05_the-alert-matched-someone-else-the-staff-did-not_0dc233c9",
+      "sourceKind": "article",
+      "sourceName": "The Guardian",
+      "title": "The alert matched someone else. The staff did not.",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error"
+    },
+    {
+      "id": "content-item_2026-11-30_06_the-friday-was-a-record-the-dollar-total-was-not-published_f394f2ef",
+      "sourceKind": "x",
+      "sourceName": "X",
+      "title": "The Friday was a record. The dollar total was not published.",
+      "sourceUrl": "https://x.com/ernietedeschi/status/2126761033972727947"
+    },
+    {
+      "id": "content-item_2026-11-30_07_the-same-monitor-the-miss-rate-moved-two-orders_4fa8903e",
+      "sourceKind": "research",
+      "sourceName": "UK AI Security Institute",
+      "title": "The same monitor. The miss rate moved two orders.",
+      "sourceUrl": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+    },
+    {
+      "id": "content-item_2026-11-30_08_the-fresh-read-found-the-gap-the-long-feature-still-fails-it_7b4910ff",
+      "sourceKind": "research",
+      "sourceName": "jonathannen.com",
+      "title": "The fresh read found the gap. The long feature still fails it.",
+      "sourceUrl": "https://jonathannen.com/cold-cases/"
+    },
+    {
+      "id": "content-item_2026-11-30_09_the-agents-were-idle-the-disk-was-not_4aba94f4",
+      "sourceKind": "article",
+      "sourceName": "Flavio Copes",
+      "title": "The agents were idle. The disk was not.",
+      "sourceUrl": "https://flaviocopes.com/mac-agent-file-churn/"
+    },
+    {
+      "id": "content-item_2026-11-30_10_two-signals-matched-a-planet-is-not-confirmed_74a2ddf8",
       "sourceKind": "research",
       "sourceName": "OpenAI",
-      "title": "The agent read the rollout channel. It asked for the key. It did not leave.",
-      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/"
+      "title": "Two signals matched. A planet is not confirmed.",
+      "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra/"
     },
     {
-      "id": "content-item_2026-11-29_09_the-shortcut-can-choose-the-speed-claim-is-a-lab-budget_bcf32450",
-      "sourceKind": "research",
-      "sourceName": "Google Research",
-      "title": "The shortcut can choose. The speed claim is a lab budget.",
-      "sourceUrl": "https://research.google/blog/supercharging-transformer-residual-connections/"
-    },
-    {
-      "id": "content-item_2026-11-29_10_the-second-machine-is-the-product-the-project-is-still-early_353a9783",
-      "sourceKind": "product",
-      "sourceName": "Fleetlayer",
-      "title": "The second machine is the product. The project is still early.",
-      "sourceUrl": "https://fleetlayer.ai/"
-    },
-    {
-      "id": "content-item_2026-11-29_11_google-research-is-a-code-shelf-not-an-app_6120c489",
+      "id": "content-item_2026-11-30_11_prompts-chat-is-a-shelf-of-prompts-not-a-test-that-one-works_951e467d",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Google Research is a code shelf, not an app",
-      "sourceUrl": "https://github.com/google-research/google-research"
+      "title": "prompts.chat is a shelf of prompts, not a test that one works",
+      "sourceUrl": "https://github.com/f/prompts.chat"
     },
     {
-      "id": "content-item_2026-11-29_12_ramgod-streams-experts-from-the-ssd-the-number-is-one-mac_89dcd897",
+      "id": "content-item_2026-11-30_12_langflow-draws-the-workflow-the-drawing-is-not-the-test_0ee82cf4",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "ramgod streams experts from the SSD. The number is one Mac.",
-      "sourceUrl": "https://github.com/Ri4dH/ramgod"
+      "title": "Langflow draws the workflow. The drawing is not the test.",
+      "sourceUrl": "https://github.com/langflow-ai/langflow"
     },
     {
-      "id": "content-item_2026-11-29_13_llm-zoomcamp-is-a-free-course-not-an-assistant_03355118",
+      "id": "content-item_2026-11-30_13_ui-ux-pro-max-tells-the-agent-which-stack-it-is-in_5f850bcb",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "LLM Zoomcamp is a free course, not an assistant",
-      "sourceUrl": "https://github.com/DataTalksClub/llm-zoomcamp"
+      "title": "UI UX Pro Max tells the agent which stack it is in",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     }
   ]
 }

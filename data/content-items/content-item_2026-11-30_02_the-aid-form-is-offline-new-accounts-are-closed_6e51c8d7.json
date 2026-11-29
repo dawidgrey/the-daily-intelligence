@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_02_the-aid-form-is-offline-new-accounts-are-closed_6e51c8d7",
+  "sourceKind": "article",
+  "sourceName": "NPR",
+  "sourceUrl": "https://text.npr.org/nx-s1-6057155",
+  "canonicalUrl": "https://text.npr.org/nx-s1-6057155",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "The aid form is offline. New accounts are closed.",
+  "friendlyTitle": "The college aid form is still offline. New accounts are closed.",
+  "summary": "NPR reports that College Board found unauthorized access to the systems students use to create accounts and to file CSS Profile applications for financial aid. The nonprofit says a subset of users had names and email addresses exposed, and that some passwords were reset. It says it has no evidence that test scores were accessed. As of Sunday morning the aid form was still disabled, and new accounts could not be created. College Board told NPR it believes artificial intelligence played a role. Its own notice says the activity involved sophisticated AI tools.",
+  "friendlySummary": "College Board says someone got into the systems students use to make accounts and to apply for financial aid. Some names and email addresses were exposed, and some passwords were reset. It says test scores were not accessed. On Sunday morning the aid form was still off, and people could not make new accounts. The organization says sophisticated AI tools were involved.",
+  "whyItMatters": "If a college aid form is part of your week, do not wait for the page to return before you change a password that was reset. A score page that still opens is not the same system as the aid form. College Board has not given a restore date.",
+  "friendlyWhyItMatters": "If you use that aid form, change a reset password now. Do not wait for the form to come back. Being able to see a test score is not the same as the aid form working.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

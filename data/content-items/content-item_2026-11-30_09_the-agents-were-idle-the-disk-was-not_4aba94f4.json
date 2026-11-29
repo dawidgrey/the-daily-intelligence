@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_09_the-agents-were-idle-the-disk-was-not_4aba94f4",
+  "sourceKind": "article",
+  "sourceName": "Flavio Copes",
+  "sourceUrl": "https://flaviocopes.com/mac-agent-file-churn/",
+  "canonicalUrl": "https://flaviocopes.com/mac-agent-file-churn/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "The agents were idle. The disk was not.",
+  "friendlyTitle": "The chat was waiting. The Mac was still working.",
+  "summary": "Flavio Copes writes that parallel coding agents can keep a Mac busy after the model has stopped talking, because each write wakes file watchers and Spotlight indexing. Turning Spotlight off for a volume does not stop those file-event notices. A .gitignore entry does not hide a folder from macOS, or from a dev server. He says to open Activity Monitor, on CPU and on disk, before changing a system setting.",
+  "friendlySummary": "Flavio Copes explains that several coding agents can make a Mac busy even after the model has stopped replying. Each file they write wakes other programs, including search indexing. Turning off Spotlight search for a disk does not stop those file notices. A Git ignore file does not hide a folder from the Mac. He says to check Activity Monitor before you change a system setting.",
+  "whyItMatters": "If the fans spin while the chat is waiting, look for a leftover dev server or a watcher on a build folder. Exclude that folder from Spotlight if indexing is the cost. Do not turn off file events for the whole machine to quiet one agent.",
+  "friendlyWhyItMatters": "If the fans get loud while you are waiting, look for a leftover local server or a tool watching a build folder. You can hide that folder from search. Do not switch off file notices for the whole computer to quiet one agent.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

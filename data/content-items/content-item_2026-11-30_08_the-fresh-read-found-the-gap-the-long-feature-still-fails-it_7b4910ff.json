@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_08_the-fresh-read-found-the-gap-the-long-feature-still-fails-it_7b4910ff",
+  "sourceKind": "research",
+  "sourceName": "jonathannen.com",
+  "sourceUrl": "https://jonathannen.com/cold-cases/",
+  "canonicalUrl": "https://jonathannen.com/cold-cases/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "The fresh read found the gap. The long feature still fails it.",
+  "friendlyTitle": "A fresh agent still finds gaps in long changes.",
+  "summary": "A review of 1,894 recent pull requests found that a cold read flagged a relevant gap in 15 percent of them. A fresh agent described the diff alone, and a separate judge compared that description with the change. The rate fell from 33 percent in September to 8 percent in November. Size was the strongest pattern: 2.4 percent of changes of 10 lines or fewer graded C or worse, against 39.5 percent over 1,000 lines. Most of the gaps were omissions, not claims of work that was not in the diff.",
+  "friendlySummary": "Someone checked 1,894 recent code changes. A new agent was shown only the code difference and asked to describe it. In 15 percent of cases, that description revealed a gap a reviewer should see. The rate fell from 33 percent in September to 8 percent in November. Short changes rarely failed. Changes over 1,000 lines failed much more often. Most gaps were things the code did that the description left out.",
+  "whyItMatters": "Before you merge an agent branch, have a separate session say what the diff does, and compare that with the description. A large feature is where that check still earns its time. A lower November rate is a feedback loop, not a reason to skip the read.",
+  "friendlyWhyItMatters": "Before you accept an agent's change, ask a separate session what the code difference actually does. Compare that with the written summary. This still matters most on a large new feature. A better month is not a reason to stop checking.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_03_the-maths-papers-are-public-the-encryption-break-is-not_c31465ab",
+  "sourceKind": "research",
+  "sourceName": "Shtetl-Optimized",
+  "sourceUrl": "https://scottaaronson.blog/?p=10379",
+  "canonicalUrl": "https://scottaaronson.blog/?p=10379",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "The maths papers are public. The encryption break is not.",
+  "friendlyTitle": "The maths papers are public. A broken password system is not.",
+  "summary": "Scott Aaronson writes that he is virtually certain, from sources he trusts, that AI labs are holding unpublished cryptography results. He also writes that he has not seen the details, and that he does not want a retold rumor treated as a named break. What he treats as public is a run of math proofs, including an OpenAI claim that the matrix-multiplication exponent is exactly 9/4, with a matching lower bound. A proof that can be checked is not a broken bank login.",
+  "friendlySummary": "Mathematician Scott Aaronson says he is almost sure AI labs are holding unpublished results about secret codes. He also says he has not seen the details, and he does not want a rumor treated as a named break. The public part is a set of maths proofs, including one claim about how fast computers can multiply grids of numbers. A checked proof is not a broken bank login.",
+  "whyItMatters": "If a headline says encryption is about to fail, ask which system, which paper, and who has checked it. Aaronson's own line is that the cryptography part is still unspecified. The useful preparation is being able to change an algorithm. It is not abandoning a password tonight because of a blog title.",
+  "friendlyWhyItMatters": "If a headline says your passwords are about to stop working, ask which system and which paper. The cryptography part is still unspecified. Being ready to change a method is useful. Throwing away a password tonight because of a blog title is not.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_10_two-signals-matched-a-planet-is-not-confirmed_74a2ddf8",
+  "sourceKind": "research",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+  "canonicalUrl": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "Two signals matched. A planet is not confirmed.",
+  "friendlyTitle": "Two people found possible planets. They are not confirmed.",
+  "summary": "OpenAI says two amateur astronomers used Codex and Astra on public telescope data, looking for repeated dips in starlight. Kevin Bond, an engineer at OpenAI, searched about 100,000 Kepler stars and flagged more than 200 signals, including 10 already confirmed planets. A SETI Institute astronomer independently found two of the same unconfirmed signals. Ethan Byrd sent one further candidate to researchers on NASA's TESS mission. OpenAI notes that a dip can also come from two stars, or from the instrument.",
+  "friendlySummary": "OpenAI says two amateur astronomers used AI tools to search public telescope data for stars that dim on a schedule. Kevin Bond, who works at OpenAI, searched about 100,000 stars and found more than 200 possible signals, including 10 planets that were already known. Another astronomer found two of the same unconfirmed signals on his own. A third person sent one more candidate to NASA researchers. A dimming star can also be two stars crossing, or a problem with the telescope.",
+  "whyItMatters": "If an agent flags a planet, the next step is another observation, not a caption. A matching signal is a lead. It is not a name in the catalog. NASA's Exoplanet Watch is the public way to take part without treating a model output as a discovery.",
+  "friendlyWhyItMatters": "If an AI says it found a planet, that is a lead, not a discovery. Someone still has to watch the star again. You can join the public search through NASA. Do not treat a model flag as a confirmed planet.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-11-30_13_ui-ux-pro-max-tells-the-agent-which-stack-it-is-in_5f850bcb",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "canonicalUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-29T20:11:36Z",
+  "createdAtUtc": "2026-11-29T20:11:36Z",
+  "updatedAtUtc": "2026-11-29T20:11:36Z",
+  "title": "UI UX Pro Max tells the agent which stack it is in",
+  "friendlyTitle": "UI UX Pro Max tells a coding agent which kind of app it is building",
+  "summary": "UI UX Pro Max is a design skill for coding agents, with separate guidance for web, desktop, and other stacks, including Qt. It was updated this week.",
+  "friendlySummary": "This is a design skill for coding agents. It has separate advice for websites, desktop apps, and other kinds of software, including Qt. It was updated this week.",
+  "whyItMatters": "Use it when an agent keeps writing styles for the wrong toolkit, such as web classes inside a desktop stylesheet. The skill can name a pattern for the stack you are in. It cannot see whether the screen is actually usable.",
+  "friendlyWhyItMatters": "Use it when an agent keeps writing the wrong kind of style, such as website classes inside a desktop app. The skill can name a pattern. It cannot tell you whether the screen is actually easy to use.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-11-30"
+  }
+}
