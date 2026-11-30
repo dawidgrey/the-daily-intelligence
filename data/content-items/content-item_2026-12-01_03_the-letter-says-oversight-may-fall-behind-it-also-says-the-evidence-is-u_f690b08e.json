@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_03_the-letter-says-oversight-may-fall-behind-it-also-says-the-evidence-is-u_f690b08e",
+  "sourceKind": "regulation",
+  "sourceName": "UK Government",
+  "sourceUrl": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+  "canonicalUrl": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "The letter says oversight may fall behind. It also says the evidence is uncertain.",
+  "friendlyTitle": "A UK safety lab says control may fall behind. It also says it is not sure.",
+  "summary": "The AI Security Institute wrote to Prime Minister Andy Burnham on 29 November, and the letter was published on 30 November. Directors Henry de Zoete and Nate Burnikell say they believe, though they remain highly uncertain, that on the current course AI capabilities could advance faster than the ability to oversee and control them. They say much of the evidence is reported by the companies themselves, or comes from third-party assessments that have been heavily redacted. Citing Anthropic's own figures, they write that about 30,000 AI agents work at any one time on Anthropic's main internal platform, that an automated monitor flags about 100,000 transcripts, and that only about 50 of those reach a human.",
+  "friendlySummary": "The AI Security Institute wrote to Prime Minister Andy Burnham on 29 November. The letter was published the next day. The directors say they think AI may get ahead of people's ability to watch and control it, but they also say they are highly uncertain. They say much of the evidence comes from the companies themselves, or from outside reports with large parts hidden. Using Anthropic's own numbers, they say about 30,000 AI agents work at once on Anthropic's main internal platform, a monitor flags about 100,000 transcripts, and only about 50 of those reach a person.",
+  "whyItMatters": "A warning with an uncertainty clause is not a date when a tool stops working. The practical number is the review ratio: if almost none of the flagged agent transcripts reach a person, a company's safety claim still needs an outside check, not another press line.",
+  "friendlyWhyItMatters": "A warning that says 'we are not sure' is not a date when your tools stop. The useful number is the review ratio. If almost none of the flagged agent records reach a person, a safety claim still needs an outside check.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

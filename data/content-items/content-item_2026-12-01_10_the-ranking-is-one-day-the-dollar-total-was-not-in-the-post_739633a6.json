@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_10_the-ranking-is-one-day-the-dollar-total-was-not-in-the-post_739633a6",
+  "sourceKind": "x",
+  "sourceName": "X",
+  "sourceUrl": "https://x.com/OpenRouter/status/2127441848339988867",
+  "canonicalUrl": "https://x.com/OpenRouter/status/2127441848339988867",
+  "credit": "@OpenRouter",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "The ranking is one day. The dollar total was not in the post.",
+  "friendlyTitle": "Google beat Anthropic on one day's spending. OpenRouter did not publish the dollar total.",
+  "summary": "OpenRouter posted that on the previous day, users spent more on models from Google than from Anthropic for the first time in 2026, and that Google was the top model maker by total spend on the platform. The post did not give a dollar amount, a share of traffic, or a weekly total. It linked to Gemini 4 Neon.",
+  "friendlySummary": "OpenRouter said that on the day before the post, users spent more on Google models than on Anthropic models for the first time in 2026. It also said Google was the top model maker by total spend on the platform that day. The post did not say how many dollars that was, what share of traffic it was, or what the week looked like. It linked to Gemini 4 Neon.",
+  "whyItMatters": "If you pick a model because of yesterday's spend chart, you are following one day. A missing total is not proof that the gap was large, or that Anthropic stopped being used.",
+  "friendlyWhyItMatters": "If you switch models because of yesterday's chart, you are following one day. A missing total does not mean the gap was large, or that people stopped using Anthropic.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_02_the-history-can-stay-on-the-training-opt-out-is-not-live-everywhere-yet_35b69391",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "canonicalUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "The history can stay on. The training opt-out is not live everywhere yet.",
+  "friendlyTitle": "You can keep search history and still say no to AI training. The switch is not everywhere yet.",
+  "summary": "Google said on 30 November it is adding a setting so people can keep Search Services History on and opt out of having future activity in Search services, including Google Search, Maps, and Shopping, used to train generative AI models. The setting will roll out globally over the coming months. The place to check is the Search Services History settings page.",
+  "friendlySummary": "Google said on 30 November it is adding a setting so you can keep your search history and stop future Search, Maps, and Shopping activity from being used to train generative AI. The setting will arrive around the world over the coming months. Check Search Services History settings to see if it is on your account.",
+  "whyItMatters": "Until the setting reaches your account, turning history off is still the only switch Google previously offered. A rollout over months is not a control you can assume is there this morning.",
+  "friendlyWhyItMatters": "Until you can see the new setting, turning history off is still the old all-or-nothing choice. A rollout over months does not mean the switch is on your account today.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

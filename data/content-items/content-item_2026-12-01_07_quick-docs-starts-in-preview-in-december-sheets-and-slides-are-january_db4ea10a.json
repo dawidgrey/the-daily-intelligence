@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_07_quick-docs-starts-in-preview-in-december-sheets-and-slides-are-january_db4ea10a",
+  "sourceKind": "product",
+  "sourceName": "Amazon",
+  "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+  "canonicalUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "Quick Docs starts in preview in December. Sheets and slides are January.",
+  "friendlyTitle": "Amazon's document tool opens in preview in December. Spreadsheets and slides wait until January.",
+  "summary": "AWS said Quick Docs, a document tool where agents can make tracked edits inside the file, will be available in preview for customers starting in December. Quick Sheets and Quick Slides are planned for preview in January 2027. Amazon said the Docs technology is already used by more than 150,000 Amazon employees each month. An industry catalog of connectors and agents is in preview now for seven industries, including financial services, legal, and life sciences. The post does not say these tools replace Microsoft 365 or Google Workspace.",
+  "friendlySummary": "AWS said Quick Docs, a document tool where an agent can suggest tracked edits inside the file, will open in preview for customers in December. Spreadsheets and slides are planned for preview in January 2027. Amazon said more than 150,000 of its own employees already use the Docs technology each month. A catalog of industry tools is in preview now for seven fields, including finance, law, and life sciences. Amazon did not say this replaces Word, Excel, or Google Docs.",
+  "whyItMatters": "A December preview is a date for customers already on Quick, not a file that opens in Word today. If an agent can edit the document, the useful control is the tracked suggestion you can reject.",
+  "friendlyWhyItMatters": "A December preview is for people already on Quick. It is not a file that opens in Word today. If an agent can edit the document, the useful part is that you can reject the suggestion.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-01",
+  "slug": "2026-12-01",
+  "status": "published",
+  "publicationDateUtc": "2026-11-30T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The delay is six weeks. The opt-out is not on every account yet. The spend chart is one day.",
+  "friendlyHeader": "The next training run waits until January. The Google switch is not on every account yet. One day's spending is not a new habit.",
+  "summary": "Today's brief is for people who already use AI and want the practical edge, not the slogan. Anthropic's chief executive says the next pretraining run waits until January. Google is splitting search history from AI training, but the switch rolls out over months. And one day's model spend is not a new default.",
+  "friendlySummary": "This issue is for people who already use AI and want the useful part. Anthropic's boss says the next big training run waits until January. Google is adding a way to keep search history without using it to train AI, but that switch is not everywhere yet. One day of model spending is not a reason to change tools.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-01_01_the-delay-is-six-weeks-smaller-research-was-not-paused_e357eaaa",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_02_the-history-can-stay-on-the-training-opt-out-is-not-live-everywhere-yet_35b69391",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_03_the-letter-says-oversight-may-fall-behind-it-also-says-the-evidence-is-u_f690b08e",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_04_the-limit-is-a-proposal-the-september-pause-is-the-part-they-say-already_42e75c4e",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_05_the-publisher-list-is-public-the-price-is-not_5f7e63fe",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_06_non-us-neoclouds-must-use-the-location-tool-the-compliance-chief-is-not_5f048030",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_07_quick-docs-starts-in-preview-in-december-sheets-and-slides-are-january_db4ea10a",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_08_the-largest-open-model-is-2-7-billion-parameters-the-memory-figure-is-on_4dbb5820",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_09_the-500-million-model-is-the-fast-one-the-page-rate-is-one-gpu_7d9b2122",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_10_the-ranking-is-one-day-the-dollar-total-was-not-in-the-post_739633a6",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_11_opendesign-keeps-the-design-files-local-the-star-count-is-not-a-finished_e681a03f",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_12_archify-draws-the-diagram-v3-3-3-is-a-tag-not-a-proof-the-picture-is-rig_c9baa337",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-01_13_ragflow-keeps-the-documents-a-retrieved-passage-is-not-a-checked-answer_53292bf1",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-01.json",
+    "itemCount": 13
+  }
+}

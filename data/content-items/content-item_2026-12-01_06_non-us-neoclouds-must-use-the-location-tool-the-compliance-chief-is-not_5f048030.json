@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_06_non-us-neoclouds-must-use-the-location-tool-the-compliance-chief-is-not_5f048030",
+  "sourceKind": "regulation",
+  "sourceName": "NVIDIA",
+  "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+  "canonicalUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "Non-US neoclouds must use the location tool. The compliance chief is not hired yet.",
+  "friendlyTitle": "Some cloud GPU sellers outside the US must use a location tool. The compliance boss is not hired yet.",
+  "summary": "NVIDIA said on 30 November it will require Fleet Intelligence for non-US neocloud providers. It describes the tool as a way for customers to verify product identity and location for Bureau of Industry and Security audits, and says it already covers more than 100,000 data-center GPUs. NVIDIA also created a chief compliance officer role, reporting to the chief executive and the board, and said it is evaluating external candidates. The chief security officer will report to the chief executive.",
+  "friendlySummary": "NVIDIA said on 30 November that non-US neocloud providers must use Fleet Intelligence. NVIDIA says customers can use the tool to check a product's identity and location for government export audits. It says the tool already covers more than 100,000 data-center GPUs. NVIDIA also created a chief compliance officer job, reporting to the chief executive and the board, and said it is still looking at outside candidates.",
+  "whyItMatters": "If you buy GPU cloud outside the United States from a neocloud, the new condition is a verification tool for audits, not a completed inspection. A role that is still being filled is not that inspection.",
+  "friendlyWhyItMatters": "If you rent GPUs from a cloud seller outside the United States, the new rule is a checking tool, not a finished inspection. A job that is still open is not that inspection.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-11-29T20:11:38Z",
+  "generatedAtUtc": "2026-11-30T20:10:57Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-01",
+      "slug": "2026-12-01",
+      "status": "published",
+      "publicationDateUtc": "2026-11-30T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The delay is six weeks. The opt-out is not on every account yet. The spend chart is one day.",
+      "friendlyHeader": "The next training run waits until January. The Google switch is not on every account yet. One day's spending is not a new habit.",
+      "summary": "Today's brief is for people who already use AI and want the practical edge, not the slogan. Anthropic's chief executive says the next pretraining run waits until January. Google is splitting search history from AI training, but the switch rolls out over months. And one day's model spend is not a new default.",
+      "friendlySummary": "This issue is for people who already use AI and want the useful part. Anthropic's boss says the next big training run waits until January. Google is adding a way to keep search history without using it to train AI, but that switch is not everywhere yet. One day of model spending is not a reason to change tools.",
+      "itemCount": 13,
+      "href": "issues/2026-12-01.html",
+      "dataUrl": "data/daily-publications/2026-12-01.json"
+    },
     {
       "id": "daily-publication_2026-11-30",
       "slug": "2026-11-30",

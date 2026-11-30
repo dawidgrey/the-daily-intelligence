@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_04_the-limit-is-a-proposal-the-september-pause-is-the-part-they-say-already_42e75c4e",
+  "sourceKind": "article",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "canonicalUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "The limit is a proposal. The September pause is the part they say already happened.",
+  "friendlyTitle": "The limit is a suggestion. OpenAI says the September pause already happened.",
+  "summary": "Sam Altman, Greg Brockman, and OpenAI published two proposed principles: limits on how capable superintelligence becomes relative to people, and a requirement to show safeguards before crossing capability thresholds. They say perplexity, used with other evaluations, is their closest current stand-in for a shared measure. They also say that in September they paused training and evaluation of their most capable models for safety and security work. The post does not name a new product change for ChatGPT users today.",
+  "friendlySummary": "Sam Altman, Greg Brockman, and OpenAI proposed two rules: limits on how much smarter a future system can be than people, and a requirement to show safety checks before crossing a capability line. They say a measure called perplexity, used with other tests, is their closest current yardstick. They also say that in September they paused training and testing of their most capable models for safety and security work. The post does not change ChatGPT for users today.",
+  "whyItMatters": "A principle is not a cap on the model you are using this morning. The useful line is the one they say they already took: a pause, at a competitive cost, that other labs were not required to match.",
+  "friendlyWhyItMatters": "A proposed rule is not a cap on the model you are using this morning. The useful part is the pause they say they already took. Other labs were not required to do the same.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

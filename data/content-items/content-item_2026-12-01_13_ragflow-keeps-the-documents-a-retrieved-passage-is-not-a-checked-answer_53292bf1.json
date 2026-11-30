@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_13_ragflow-keeps-the-documents-a-retrieved-passage-is-not-a-checked-answer_53292bf1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/infiniflow/ragflow",
+  "canonicalUrl": "https://github.com/infiniflow/ragflow",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "RAGFlow keeps the documents. A retrieved passage is not a checked answer.",
+  "friendlyTitle": "RAGFlow keeps your documents and finds passages for an agent. A found passage is not a checked answer.",
+  "summary": "RAGFlow is a self-hosted retrieval system that parses documents and supplies that context to agents. The current release tag is v1.0.0, from 6 November. A desktop build in the repo is marked draft.",
+  "friendlySummary": "RAGFlow is a system you can host yourself. It reads documents and gives the relevant parts to an AI agent. The current release tag is v1.0.0, from 6 November. A desktop version in the repo is marked as a draft.",
+  "whyItMatters": "Use it when answers should come from a document set you control, instead of pasting whole files into a chat. A retrieved passage still has to be read. The desktop build is not the finished product.",
+  "friendlyWhyItMatters": "Use it when answers should come from documents you control, instead of pasting whole files into a chat. You still have to read the passage it found. The desktop version is not finished.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

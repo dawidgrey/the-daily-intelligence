@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-29T20:11:36Z",
+  "generatedAtUtc": "2026-11-30T20:10:55Z",
   "items": [
     {
-      "id": "content-item_2026-11-30_01_the-download-date-is-31-december-the-revenue-figure-is-disputed_ab5e1d38",
+      "id": "content-item_2026-12-01_01_the-delay-is-six-weeks-smaller-research-was-not-paused_e357eaaa",
       "sourceKind": "article",
+      "sourceName": "Dario Amodei",
+      "title": "The delay is six weeks. Smaller research was not paused.",
+      "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "id": "content-item_2026-12-01_02_the-history-can-stay-on-the-training-opt-out-is-not-live-everywhere-yet_35b69391",
+      "sourceKind": "product",
+      "sourceName": "Google",
+      "title": "The history can stay on. The training opt-out is not live everywhere yet.",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "id": "content-item_2026-12-01_03_the-letter-says-oversight-may-fall-behind-it-also-says-the-evidence-is-u_f690b08e",
+      "sourceKind": "regulation",
+      "sourceName": "UK Government",
+      "title": "The letter says oversight may fall behind. It also says the evidence is uncertain.",
+      "sourceUrl": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
+    },
+    {
+      "id": "content-item_2026-12-01_04_the-limit-is-a-proposal-the-september-pause-is-the-part-they-say-already_42e75c4e",
+      "sourceKind": "article",
+      "sourceName": "OpenAI",
+      "title": "The limit is a proposal. The September pause is the part they say already happened.",
+      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "id": "content-item_2026-12-01_05_the-publisher-list-is-public-the-price-is-not_5f7e63fe",
+      "sourceKind": "product",
       "sourceName": "TechCrunch",
-      "title": "The download date is 31 December. The revenue figure is disputed.",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "title": "The publisher list is public. The price is not.",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
     },
     {
-      "id": "content-item_2026-11-30_02_the-aid-form-is-offline-new-accounts-are-closed_6e51c8d7",
-      "sourceKind": "article",
-      "sourceName": "NPR",
-      "title": "The aid form is offline. New accounts are closed.",
-      "sourceUrl": "https://text.npr.org/nx-s1-6057155"
+      "id": "content-item_2026-12-01_06_non-us-neoclouds-must-use-the-location-tool-the-compliance-chief-is-not_5f048030",
+      "sourceKind": "regulation",
+      "sourceName": "NVIDIA",
+      "title": "Non-US neoclouds must use the location tool. The compliance chief is not hired yet.",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
     },
     {
-      "id": "content-item_2026-11-30_03_the-maths-papers-are-public-the-encryption-break-is-not_c31465ab",
+      "id": "content-item_2026-12-01_07_quick-docs-starts-in-preview-in-december-sheets-and-slides-are-january_db4ea10a",
+      "sourceKind": "product",
+      "sourceName": "Amazon",
+      "title": "Quick Docs starts in preview in December. Sheets and slides are January.",
+      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "id": "content-item_2026-12-01_08_the-largest-open-model-is-2-7-billion-parameters-the-memory-figure-is-on_4dbb5820",
       "sourceKind": "research",
-      "sourceName": "Shtetl-Optimized",
-      "title": "The maths papers are public. The encryption break is not.",
-      "sourceUrl": "https://scottaaronson.blog/?p=10379"
+      "sourceName": "Allen Institute for AI",
+      "title": "The largest open model is 2.7 billion parameters. The memory figure is one context length.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro"
     },
     {
-      "id": "content-item_2026-11-30_04_the-limit-is-admitted-the-sabotage-is-denied_82207b12",
-      "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "The limit is admitted. The sabotage is denied.",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      "id": "content-item_2026-12-01_09_the-500-million-model-is-the-fast-one-the-page-rate-is-one-gpu_7d9b2122",
+      "sourceKind": "product",
+      "sourceName": "IBM Granite",
+      "title": "The 500 million model is the fast one. The page rate is one GPU.",
+      "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
     },
     {
-      "id": "content-item_2026-11-30_05_the-alert-matched-someone-else-the-staff-did-not_0dc233c9",
-      "sourceKind": "article",
-      "sourceName": "The Guardian",
-      "title": "The alert matched someone else. The staff did not.",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error"
-    },
-    {
-      "id": "content-item_2026-11-30_06_the-friday-was-a-record-the-dollar-total-was-not-published_f394f2ef",
+      "id": "content-item_2026-12-01_10_the-ranking-is-one-day-the-dollar-total-was-not-in-the-post_739633a6",
       "sourceKind": "x",
       "sourceName": "X",
-      "title": "The Friday was a record. The dollar total was not published.",
-      "sourceUrl": "https://x.com/ernietedeschi/status/2126761033972727947"
+      "title": "The ranking is one day. The dollar total was not in the post.",
+      "sourceUrl": "https://x.com/OpenRouter/status/2127441848339988867"
     },
     {
-      "id": "content-item_2026-11-30_07_the-same-monitor-the-miss-rate-moved-two-orders_4fa8903e",
-      "sourceKind": "research",
-      "sourceName": "UK AI Security Institute",
-      "title": "The same monitor. The miss rate moved two orders.",
-      "sourceUrl": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
-    },
-    {
-      "id": "content-item_2026-11-30_08_the-fresh-read-found-the-gap-the-long-feature-still-fails-it_7b4910ff",
-      "sourceKind": "research",
-      "sourceName": "jonathannen.com",
-      "title": "The fresh read found the gap. The long feature still fails it.",
-      "sourceUrl": "https://jonathannen.com/cold-cases/"
-    },
-    {
-      "id": "content-item_2026-11-30_09_the-agents-were-idle-the-disk-was-not_4aba94f4",
-      "sourceKind": "article",
-      "sourceName": "Flavio Copes",
-      "title": "The agents were idle. The disk was not.",
-      "sourceUrl": "https://flaviocopes.com/mac-agent-file-churn/"
-    },
-    {
-      "id": "content-item_2026-11-30_10_two-signals-matched-a-planet-is-not-confirmed_74a2ddf8",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "Two signals matched. A planet is not confirmed.",
-      "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra/"
-    },
-    {
-      "id": "content-item_2026-11-30_11_prompts-chat-is-a-shelf-of-prompts-not-a-test-that-one-works_951e467d",
+      "id": "content-item_2026-12-01_11_opendesign-keeps-the-design-files-local-the-star-count-is-not-a-finished_e681a03f",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "prompts.chat is a shelf of prompts, not a test that one works",
-      "sourceUrl": "https://github.com/f/prompts.chat"
+      "title": "OpenDesign keeps the design files local. The star count is not a finished review.",
+      "sourceUrl": "https://github.com/nexu-io/open-design"
     },
     {
-      "id": "content-item_2026-11-30_12_langflow-draws-the-workflow-the-drawing-is-not-the-test_0ee82cf4",
+      "id": "content-item_2026-12-01_12_archify-draws-the-diagram-v3-3-3-is-a-tag-not-a-proof-the-picture-is-rig_c9baa337",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Langflow draws the workflow. The drawing is not the test.",
-      "sourceUrl": "https://github.com/langflow-ai/langflow"
+      "title": "archify draws the diagram. v3.3.3 is a tag, not a proof the picture is right.",
+      "sourceUrl": "https://github.com/tt-a1i/archify"
     },
     {
-      "id": "content-item_2026-11-30_13_ui-ux-pro-max-tells-the-agent-which-stack-it-is-in_5f850bcb",
+      "id": "content-item_2026-12-01_13_ragflow-keeps-the-documents-a-retrieved-passage-is-not-a-checked-answer_53292bf1",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "UI UX Pro Max tells the agent which stack it is in",
-      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      "title": "RAGFlow keeps the documents. A retrieved passage is not a checked answer.",
+      "sourceUrl": "https://github.com/infiniflow/ragflow"
     }
   ]
 }

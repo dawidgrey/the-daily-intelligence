@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_12_archify-draws-the-diagram-v3-3-3-is-a-tag-not-a-proof-the-picture-is-rig_c9baa337",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/tt-a1i/archify",
+  "canonicalUrl": "https://github.com/tt-a1i/archify",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "archify draws the diagram. v3.3.3 is a tag, not a proof the picture is right.",
+  "friendlyTitle": "archify draws a diagram for a coding agent. The latest tag does not prove the picture is right.",
+  "summary": "archify is an agent skill for Claude Code, Codex, Cursor, and similar tools. It turns an idea, a plan, or a codebase into a diagram or a one-page answer. The latest release tag is v3.3.3.",
+  "friendlySummary": "archify is a skill for coding agents such as Claude Code, Codex, and Cursor. It turns an idea, a plan, or a codebase into a diagram or a one-page answer. The latest release tag is v3.3.3.",
+  "whyItMatters": "Use it when a picture of the system would be faster to check than a long reply. The picture still needs a person to see whether the boxes match the code.",
+  "friendlyWhyItMatters": "Use it when a picture of the system would be faster to check than a long reply. A person still has to see whether the boxes match the code.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}

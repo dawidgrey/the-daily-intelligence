@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-01_05_the-publisher-list-is-public-the-price-is-not_5f7e63fe",
+  "sourceKind": "product",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "canonicalUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-11-30T20:10:55Z",
+  "createdAtUtc": "2026-11-30T20:10:55Z",
+  "updatedAtUtc": "2026-11-30T20:10:55Z",
+  "title": "The publisher list is public. The price is not.",
+  "friendlyTitle": "Apple named the news partners. It did not name the price.",
+  "summary": "TechCrunch reports that Apple said on Monday it had struck partnerships so Siri AI can use publishers' reporting as part of its world knowledge. Terms were not disclosed. Named partners include the Associated Press, the BBC, CNN, The Guardian, The Washington Post, and local titles such as The Arizona Republic. Apple said more publishers will be added, and that Siri AI provides links to its sources.",
+  "friendlySummary": "TechCrunch reports that Apple said on Monday it made deals so Siri AI can use publishers' reporting when it answers questions. Apple did not say what it is paying. Named partners include the Associated Press, the BBC, CNN, The Guardian, The Washington Post, and some local papers. Apple said more publishers will be added, and that Siri AI shows links to sources.",
+  "whyItMatters": "A news answer from Siri is only as current as the deal behind it. If the answer does not show a link, you do not yet have the version Apple described.",
+  "friendlyWhyItMatters": "A news answer from Siri is only as current as the deal behind it. If the answer has no link, you do not yet have the version Apple described.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-01"
+  }
+}
