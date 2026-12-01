@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_10_the-browser-is-in-codex-cloud-it-is-not-on-every-cloud-task_fb803488",
+  "sourceKind": "x",
+  "sourceName": "OpenAI Developers",
+  "sourceUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
+  "canonicalUrl": "https://x.com/OpenAIDevs/status/2127535412822659537",
+  "credit": "@OpenAIDevs",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "The browser is in Codex Cloud. It is not on every cloud task.",
+  "friendlyTitle": "Codex can use a browser in the cloud. Not every cloud task has it.",
+  "summary": "OpenAI Developers posted that Codex can now use a browser and a desktop in Codex Cloud to build and test features or reproduce bugs. The post says you can try the result through a private preview link or connect over SSH, and that you can start in the Default environment without a repository, or create an environment with a GitHub or GitLab repository. OpenAI's cloud-environment docs say browser and computer use are available when those tools are turned on for the task, and that a cloud task can keep running after you close your computer.",
+  "friendlySummary": "OpenAI Developers posted that Codex can now use a browser and a desktop in Codex Cloud to build and test features, or to try to reproduce a bug. You can watch the result through a private preview link, or connect with SSH. You can start without a code repository, or attach a GitHub or GitLab repository. OpenAI's docs say the browser and computer tools are there when they are turned on for that task, and that the cloud task can keep running after you close your computer.",
+  "whyItMatters": "A cloud browser is a computer you are not watching, unless you open the preview. A private link is not a public site. If the tool is not offered on the task you started, the post's feature is not the task you have.",
+  "friendlyWhyItMatters": "A browser in the cloud is a computer you are not watching, unless you open the preview. A private link is not a public website. If the tool is not offered on the task you started, you do not have the feature the post describes.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

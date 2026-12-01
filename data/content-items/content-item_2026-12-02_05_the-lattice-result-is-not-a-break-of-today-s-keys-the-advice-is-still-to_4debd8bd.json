@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_05_the-lattice-result-is-not-a-break-of-today-s-keys-the-advice-is-still-to_4debd8bd",
+  "sourceKind": "research",
+  "sourceName": "Cryptography Incident Review Group",
+  "sourceUrl": "https://cirg.org/statements/1/",
+  "canonicalUrl": "https://cirg.org/statements/1/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "The lattice result is not a break of today's keys. The advice is still to switch.",
+  "friendlyTitle": "The new math does not break today's locks. The advice is still to switch.",
+  "summary": "The Cryptography Incident Review Group published an initial assessment of lattice-cryptography results Anthropic shared with several members on 16 November. The group says Anthropic's most prominent claim is a quantum algorithm that, for very large sizes, would scale differently from earlier attacks on some structured-lattice problems used by the NIST standards ML-KEM and ML-DSA. Applied to the current standards, the group says the new attack needs vastly more computation than earlier attacks that are already far beyond practical reach, and that it requires large-scale quantum computation.",
+  "friendlySummary": "A panel of cryptography experts published a first read of lattice-cryptography results that Anthropic shared with some of them on 16 November. The main claim is a quantum method that, at very large sizes, would scale differently from older attacks on some of the math behind two new encryption standards. For the sizes used today, the panel says the new method needs far more computing than older attacks that are already impossible in practice. It also needs a large quantum computer.",
+  "whyItMatters": "A theoretical result is not a reason to delay the move off older locks that a future quantum computer could break with less work. The group says the current NIST standards are not compromised by this attack, and that organisations should keep migrating, pick the highest security level they can support, and design systems so a scheme can be replaced.",
+  "friendlyWhyItMatters": "This is not a reason to delay the move off older locks. The panel says today's versions of the new standards are not broken by this result. Keep switching. Use the strongest setting you can, and build systems so a lock can be replaced later.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

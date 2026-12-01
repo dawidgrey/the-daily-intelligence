@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_09_the-statement-is-testimony-it-is-not-a-new-chip-rule_7407e591",
+  "sourceKind": "article",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+  "canonicalUrl": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "The statement is testimony. It is not a new chip rule.",
+  "friendlyTitle": "The statement is testimony. It is not a new chip rule.",
+  "summary": "The Verge published the opening statement Jensen Huang delivered to Congress on 1 December, after Nvidia's board reinstated him as chief executive on 23 November. He says America should get the most advanced chips first and more of them than any other country, that open models should stay available with evaluation and safeguards, and that not every sale should be permitted. He also says Nvidia has complied with export-control laws and that he does not believe he gave Alice Huang confidential information. He says he never received a defensive intelligence briefing about her.",
+  "friendlySummary": "The Verge published the opening statement Jensen Huang gave to Congress on 1 December. Nvidia's board had put him back as chief executive on 23 November. He says the United States should get the most advanced chips first, and more of them than any other country. He says open models should stay available, with tests and safeguards. He also says not every sale should be allowed. He says Nvidia has followed export laws, and that he does not believe he gave confidential information to Alice Huang.",
+  "whyItMatters": "A hearing statement is not a new limit on the GPU you can buy this morning. If you depend on an open model or on a cloud GPU, the practical question is still which rule Congress or the administration writes next, not which sentence was in the opening remarks.",
+  "friendlyWhyItMatters": "A statement at a hearing is not a new limit on the chip you can buy this morning. If you rely on an open model or a rented graphics chip, the rule that matters is the one Congress or the government writes next.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

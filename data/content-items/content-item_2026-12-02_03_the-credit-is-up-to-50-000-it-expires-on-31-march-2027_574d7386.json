@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_03_the-credit-is-up-to-50-000-it-expires-on-31-march-2027_574d7386",
+  "sourceKind": "product",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+  "canonicalUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "The credit is up to $50,000. It expires on 31 March 2027.",
+  "friendlyTitle": "The credit is up to $50,000. It ends on 31 March 2027.",
+  "summary": "OpenAI said on 1 December it is expanding work with AWS. Eligible AWS customers in essential-services industries can receive $50,000 in OpenAI-funded AWS credits toward qualifying Daybreak models on Amazon Bedrock, from a pool of up to $25 million. Credits expire on 31 March 2027. OpenAI also said Amazon Bedrock Managed Agents for OpenAI is in public preview, and that AWS and OpenAI will jointly staff engineers inside a customer's own environment.",
+  "friendlySummary": "OpenAI said on 1 December it is doing more work with AWS. Some eligible AWS customers in essential-services industries can get $50,000 in credits for named models on Amazon Bedrock. The total pool is up to $25 million. The credits expire on 31 March 2027. A managed-agent product is in public preview. AWS and OpenAI also say they will put engineers inside a customer's own account.",
+  "whyItMatters": "A credit for an eligible industry account is not a discount on the ChatGPT plan you already pay for. OpenAI says security teams still decide which changes to make. A joint engineering offer is a program you have to join, not a switch that is already on.",
+  "friendlyWhyItMatters": "A credit for a qualifying company account is not a discount on the chat plan you already pay for. OpenAI says people still decide which security changes to make. An offer of extra engineers is something you have to join. It is not already switched on.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

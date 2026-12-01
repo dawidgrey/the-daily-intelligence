@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_08_dr-tulu-2-is-4-billion-parameters-the-lead-is-on-their-ten-tests_8ce253a3",
+  "sourceKind": "research",
+  "sourceName": "Allen Institute for AI",
+  "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "canonicalUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "DR Tulu 2 is 4 billion parameters. The lead is on their ten tests.",
+  "friendlyTitle": "The new research agent has 4 billion parameters. The lead is on their ten tests.",
+  "summary": "Ai2 released DR Tulu 2 on 1 December, an open 4-billion-parameter research agent trained with reinforcement learning in simulated search environments, without distillation from a larger teacher. Ai2 says it leads open research agents on 9 of 10 benchmarks they report, and beats Tongyi DeepResearch with a page summarizer by 9.7 points on average across those ten. Weights, data, training code, and a technical report are public.",
+  "friendlySummary": "Ai2 released DR Tulu 2 on 1 December. It is an open research agent with 4 billion parameters. It was trained by practice in simulated search, not by copying a bigger model's answers. Ai2 says it leads other open research agents on 9 of 10 tests they report. The weights, the data, the training code, and a technical report are public.",
+  "whyItMatters": "A small open research agent is something you can inspect and retrain. A higher score on their tests is not a checked answer on your question. The training search was simulated. Ai2 says that transferred to the live web in their tests. That is their measurement, not a guarantee for your documents.",
+  "friendlyWhyItMatters": "A small open research agent is something you can inspect and retrain. A higher score on their tests is not a checked answer to your question. They say practice in a simulation carried over to the live web in their tests. That is their measurement, not a promise for your files.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_06_the-judge-did-not-sanction-the-lawyer-she-did-ban-the-habit-in-her-court_c1c99eba",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "The judge did not sanction the lawyer. She did ban the habit in her court.",
+  "friendlyTitle": "The judge did not fine the lawyer. She did ban the habit in her court.",
+  "summary": "TechCrunch reports that U.S. District Judge Nancy Rosenstengel, in Illinois's Southern District, wrote that plaintiff's lawyer Tom Applewhite kept typing on his phone and reading answers during a hearing in a workplace disability case. He told the court he was using an AI system trained on his case records. The judge wrote that he was almost entirely dependent on it to address the court, and that he kept using it after she told him to argue the case himself. She did not sanction him. She did revise her own courtroom guidelines to prohibit AI use while presenting arguments.",
+  "friendlySummary": "TechCrunch reports that a federal judge in Illinois watched a lawyer type on his phone and then read the answer, almost every time she asked a question. He said he was using an AI trained on his case files. She told him to argue the case himself. He kept using the AI. She did not punish him. She did change her own court rules so lawyers cannot use AI while they are speaking in her court.",
+  "whyItMatters": "A live answer from a model is not an argument you have checked. The judge said the client did not lose because of the AI use, but a habit a court has now banned in that room is a habit that can still cost you the room's confidence.",
+  "friendlyWhyItMatters": "A live answer from a model is not an argument you have checked. The judge said the client did not lose because of the AI. A habit a court has now banned can still cost you the court's trust.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

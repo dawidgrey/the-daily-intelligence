@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_04_cellgemma-runs-on-one-gpu-the-lab-result-is-cells-not-a-treatment_55688403",
+  "sourceKind": "research",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "canonicalUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "CellGemma runs on one GPU. The lab result is cells, not a treatment.",
+  "friendlyTitle": "The new cell model runs on one graphics card. The test was in a dish, not a patient.",
+  "summary": "Google DeepMind released CellGemma on 1 December, an open Apache 2.0 model based on Gemma 4 E4B for predicting how cells respond to drugs, immune signals, gene edits, and recorded treatments. DeepMind says it was trained on more than 564 million cell states and can run on one modern workstation GPU. In a lab test with academic partners, drugs the model prioritized increased a surface protein on thyroid cancer cell lines, and human CAR T cells then cleared those pretreated cells in a dish. CAR T cells alone did not.",
+  "friendlySummary": "Google DeepMind released CellGemma on 1 December. It is an open model that predicts how cells react to drugs, immune signals, and gene changes. DeepMind says it was trained on more than 564 million cell states and can run on one modern workstation graphics card. In a lab test, drugs the model picked raised a protein on thyroid cancer cells in a dish. Immune cells then cleared those pretreated cells. The immune cells alone did not.",
+  "whyItMatters": "A result in a cell line is not a treatment you can ask a doctor for. The useful part for a researcher is a small open model that can rank candidates before the bench work, not a claim that the ranking is already a cure.",
+  "friendlyWhyItMatters": "A result in a dish is not a treatment you can ask a doctor for. The useful part is a small open model that can help a researcher choose what to test next. A ranking is not a cure.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

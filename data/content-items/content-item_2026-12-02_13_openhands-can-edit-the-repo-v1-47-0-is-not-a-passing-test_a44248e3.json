@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_13_openhands-can-edit-the-repo-v1-47-0-is-not-a-passing-test_a44248e3",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/OpenHands/OpenHands",
+  "canonicalUrl": "https://github.com/OpenHands/OpenHands",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "OpenHands can edit the repo. v1.47.0 is not a passing test.",
+  "friendlyTitle": "OpenHands can edit the code. A release tag is not a passing test.",
+  "summary": "GitHub search listed OpenHands/OpenHands at about 94,700 stars. The page describes it as AI-driven development, with a self-hosting guide in the repository. The latest release tag shown was v1.47.0, from 29 November. The license shown is MIT.",
+  "friendlySummary": "A GitHub search listed OpenHands at about 94,700 stars. It is an AI coding agent, and the repository includes a self-hosting guide. The latest release tag shown was v1.47.0, from 29 November. The license shown is MIT.",
+  "whyItMatters": "Use it when you want a coding agent that can edit a repository and run commands, including on a machine you host. A release tag is not a green test on the latest commit. Read the diff before you merge it.",
+  "friendlyWhyItMatters": "Use it when you want a coding agent that can edit a repository and run commands, including on a computer you host. A release tag is not proof that the newest commit passed its tests. Read the change before you merge it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}

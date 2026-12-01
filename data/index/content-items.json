@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-11-30T20:10:55Z",
+  "generatedAtUtc": "2026-12-01T20:10:02Z",
   "items": [
     {
-      "id": "content-item_2026-12-01_01_the-delay-is-six-weeks-smaller-research-was-not-paused_e357eaaa",
-      "sourceKind": "article",
-      "sourceName": "Dario Amodei",
-      "title": "The delay is six weeks. Smaller research was not paused.",
-      "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-    },
-    {
-      "id": "content-item_2026-12-01_02_the-history-can-stay-on-the-training-opt-out-is-not-live-everywhere-yet_35b69391",
-      "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "The history can stay on. The training opt-out is not live everywhere yet.",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-    },
-    {
-      "id": "content-item_2026-12-01_03_the-letter-says-oversight-may-fall-behind-it-also-says-the-evidence-is-u_f690b08e",
-      "sourceKind": "regulation",
-      "sourceName": "UK Government",
-      "title": "The letter says oversight may fall behind. It also says the evidence is uncertain.",
-      "sourceUrl": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
-    },
-    {
-      "id": "content-item_2026-12-01_04_the-limit-is-a-proposal-the-september-pause-is-the-part-they-say-already_42e75c4e",
-      "sourceKind": "article",
-      "sourceName": "OpenAI",
-      "title": "The limit is a proposal. The September pause is the part they say already happened.",
-      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-    },
-    {
-      "id": "content-item_2026-12-01_05_the-publisher-list-is-public-the-price-is-not_5f7e63fe",
-      "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "The publisher list is public. The price is not.",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
-    },
-    {
-      "id": "content-item_2026-12-01_06_non-us-neoclouds-must-use-the-location-tool-the-compliance-chief-is-not_5f048030",
-      "sourceKind": "regulation",
-      "sourceName": "NVIDIA",
-      "title": "Non-US neoclouds must use the location tool. The compliance chief is not hired yet.",
-      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-    },
-    {
-      "id": "content-item_2026-12-01_07_quick-docs-starts-in-preview-in-december-sheets-and-slides-are-january_db4ea10a",
+      "id": "content-item_2026-12-02_01_the-400-token-speed-is-on-trainium3-turbo-mode-is-a-limited-preview_982c3126",
       "sourceKind": "product",
       "sourceName": "Amazon",
-      "title": "Quick Docs starts in preview in December. Sheets and slides are January.",
-      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+      "title": "The 400-token speed is on Trainium3. Turbo mode is a limited preview.",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "id": "content-item_2026-12-01_08_the-largest-open-model-is-2-7-billion-parameters-the-memory-figure-is-on_4dbb5820",
+      "id": "content-item_2026-12-02_02_greenlight-is-in-preview-the-rules-sit-outside-the-agent_12ea6303",
+      "sourceKind": "product",
+      "sourceName": "Amazon",
+      "title": "Greenlight is in preview. The rules sit outside the agent.",
+      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "id": "content-item_2026-12-02_03_the-credit-is-up-to-50-000-it-expires-on-31-march-2027_574d7386",
+      "sourceKind": "product",
+      "sourceName": "OpenAI",
+      "title": "The credit is up to $50,000. It expires on 31 March 2027.",
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "id": "content-item_2026-12-02_04_cellgemma-runs-on-one-gpu-the-lab-result-is-cells-not-a-treatment_55688403",
+      "sourceKind": "research",
+      "sourceName": "Google DeepMind",
+      "title": "CellGemma runs on one GPU. The lab result is cells, not a treatment.",
+      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "id": "content-item_2026-12-02_05_the-lattice-result-is-not-a-break-of-today-s-keys-the-advice-is-still-to_4debd8bd",
+      "sourceKind": "research",
+      "sourceName": "Cryptography Incident Review Group",
+      "title": "The lattice result is not a break of today's keys. The advice is still to switch.",
+      "sourceUrl": "https://cirg.org/statements/1/"
+    },
+    {
+      "id": "content-item_2026-12-02_06_the-judge-did-not-sanction-the-lawyer-she-did-ban-the-habit-in-her-court_c1c99eba",
+      "sourceKind": "article",
+      "sourceName": "TechCrunch",
+      "title": "The judge did not sanction the lawyer. She did ban the habit in her court.",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    },
+    {
+      "id": "content-item_2026-12-02_07_muse-charm-is-299-the-store-date-is-thursday-via-bloomberg_e1c1b76b",
+      "sourceKind": "product",
+      "sourceName": "The Verge",
+      "title": "Muse Charm is $299. The store date is Thursday, via Bloomberg.",
+      "sourceUrl": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+    },
+    {
+      "id": "content-item_2026-12-02_08_dr-tulu-2-is-4-billion-parameters-the-lead-is-on-their-ten-tests_8ce253a3",
       "sourceKind": "research",
       "sourceName": "Allen Institute for AI",
-      "title": "The largest open model is 2.7 billion parameters. The memory figure is one context length.",
-      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro"
+      "title": "DR Tulu 2 is 4 billion parameters. The lead is on their ten tests.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2"
     },
     {
-      "id": "content-item_2026-12-01_09_the-500-million-model-is-the-fast-one-the-page-rate-is-one-gpu_7d9b2122",
-      "sourceKind": "product",
-      "sourceName": "IBM Granite",
-      "title": "The 500 million model is the fast one. The page rate is one GPU.",
-      "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      "id": "content-item_2026-12-02_09_the-statement-is-testimony-it-is-not-a-new-chip-rule_7407e591",
+      "sourceKind": "article",
+      "sourceName": "The Verge",
+      "title": "The statement is testimony. It is not a new chip rule.",
+      "sourceUrl": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
     },
     {
-      "id": "content-item_2026-12-01_10_the-ranking-is-one-day-the-dollar-total-was-not-in-the-post_739633a6",
+      "id": "content-item_2026-12-02_10_the-browser-is-in-codex-cloud-it-is-not-on-every-cloud-task_fb803488",
       "sourceKind": "x",
-      "sourceName": "X",
-      "title": "The ranking is one day. The dollar total was not in the post.",
-      "sourceUrl": "https://x.com/OpenRouter/status/2127441848339988867"
+      "sourceName": "OpenAI Developers",
+      "title": "The browser is in Codex Cloud. It is not on every cloud task.",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2127535412822659537"
     },
     {
-      "id": "content-item_2026-12-01_11_opendesign-keeps-the-design-files-local-the-star-count-is-not-a-finished_e681a03f",
+      "id": "content-item_2026-12-02_11_langchain-is-a-library-a-star-count-is-not-a-finished-agent_2f4fb623",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "OpenDesign keeps the design files local. The star count is not a finished review.",
-      "sourceUrl": "https://github.com/nexu-io/open-design"
+      "title": "LangChain is a library. A star count is not a finished agent.",
+      "sourceUrl": "https://github.com/langchain-ai/langchain"
     },
     {
-      "id": "content-item_2026-12-01_12_archify-draws-the-diagram-v3-3-3-is-a-tag-not-a-proof-the-picture-is-rig_c9baa337",
+      "id": "content-item_2026-12-02_12_taste-skill-steers-the-page-v2-5-1-is-not-a-user-test_e331123f",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "archify draws the diagram. v3.3.3 is a tag, not a proof the picture is right.",
-      "sourceUrl": "https://github.com/tt-a1i/archify"
+      "title": "Taste Skill steers the page. v2.5.1 is not a user test.",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill"
     },
     {
-      "id": "content-item_2026-12-01_13_ragflow-keeps-the-documents-a-retrieved-passage-is-not-a-checked-answer_53292bf1",
+      "id": "content-item_2026-12-02_13_openhands-can-edit-the-repo-v1-47-0-is-not-a-passing-test_a44248e3",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "RAGFlow keeps the documents. A retrieved passage is not a checked answer.",
-      "sourceUrl": "https://github.com/infiniflow/ragflow"
+      "title": "OpenHands can edit the repo. v1.47.0 is not a passing test.",
+      "sourceUrl": "https://github.com/OpenHands/OpenHands"
     }
   ]
 }

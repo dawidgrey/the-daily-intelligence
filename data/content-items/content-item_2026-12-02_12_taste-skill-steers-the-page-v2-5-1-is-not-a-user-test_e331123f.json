@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-02_12_taste-skill-steers-the-page-v2-5-1-is-not-a-user-test_e331123f",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/Leonxlnx/taste-skill",
+  "canonicalUrl": "https://github.com/Leonxlnx/taste-skill",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-01T20:10:01Z",
+  "createdAtUtc": "2026-12-01T20:10:01Z",
+  "updatedAtUtc": "2026-12-01T20:10:01Z",
+  "title": "Taste Skill steers the page. v2.5.1 is not a user test.",
+  "friendlyTitle": "Taste Skill steers the page. A version tag is not a user test.",
+  "summary": "GitHub search listed Leonxlnx/taste-skill at about 124,100 stars. The repository describes agent skills that give coding agents art direction, reference images, and a browser check instead of a generic page. The latest release tag on the page was v2.5.1, from 7 November. The license shown is MIT.",
+  "friendlySummary": "A GitHub search listed Taste Skill at about 124,100 stars. It is a set of agent skills that tell a coding agent how to design a page, using art direction, reference images, and a browser check. The latest release tag on the page was v2.5.1, from 7 November. The license shown is MIT.",
+  "whyItMatters": "Install it in a coding agent when you want a page to follow a design system instead of a default layout. A skill is a set of instructions. It is not a test with your users, and a star count is not a design review.",
+  "friendlyWhyItMatters": "Install it in a coding agent when you want a page to follow a design system instead of a generic layout. A skill is a set of instructions. It is not a test with your users. A star count is not a design review.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-02"
+  }
+}
