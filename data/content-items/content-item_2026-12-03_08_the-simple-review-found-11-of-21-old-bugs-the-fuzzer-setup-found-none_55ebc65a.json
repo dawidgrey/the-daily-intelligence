@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-03_08_the-simple-review-found-11-of-21-old-bugs-the-fuzzer-setup-found-none_55ebc65a",
+  "sourceKind": "research",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/research/finding-logic-bugs",
+  "canonicalUrl": "https://www.anthropic.com/research/finding-logic-bugs",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-02T20:10:15Z",
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "title": "The simple review found 11 of 21 old bugs. The fuzzer setup found none.",
+  "friendlyTitle": "A plain code review found 11 of 21 old bugs. The fuzzer setup found none.",
+  "summary": "Anthropic compared four ways of using a model to find logic bugs, the kind that break a program's own rules without crashing it. On 21 already-patched bugs from SQLite, zstd, brotli, and image-png, a plain agent reading the code with Claude Mythos 5 rediscovered 11 when given no hint. Fuzzing and symbolic-execution setups rediscovered none in that same blind test. When a person supplied the broken rule, the simple review found 20 of 21.",
+  "friendlySummary": "Anthropic tested four ways of using a model to find logic bugs. These are mistakes where a program breaks its own rules without crashing. On 21 bugs that had already been fixed, in four open-source projects, a plain agent reading the code found 11 when it was given no hint. Setups that used fuzzing or symbolic execution found none in that same test. When a person told the model which rule was broken, the plain review found 20 of 21.",
+  "whyItMatters": "A rediscovered old bug is not a new hole in the version you run today. Anthropic says the same work also found bugs in Caliptra, macOS, eBPF, and the Rust compiler. It recommends that defenders start with a simple agent review before buying specialized tooling. Later Claude models remember many of the older public bugs, so the useful comparison is between methods run on the same model, not a claim that every find was new.",
+  "friendlyWhyItMatters": "Finding an old, already-fixed bug is not the same as finding a new hole in the software you run today. Anthropic says the work also found bugs in four other codebases, including macOS and the Rust compiler. It tells defenders to start with a simple agent review before paying for special tools. Newer models remember some of the older public bugs. The fair comparison is between methods that used the same model.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-03"
+  }
+}

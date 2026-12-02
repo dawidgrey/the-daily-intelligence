@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-01T20:10:02Z",
+  "generatedAtUtc": "2026-12-02T20:10:15Z",
   "items": [
     {
-      "id": "content-item_2026-12-02_01_the-400-token-speed-is-on-trainium3-turbo-mode-is-a-limited-preview_982c3126",
-      "sourceKind": "product",
-      "sourceName": "Amazon",
-      "title": "The 400-token speed is on Trainium3. Turbo mode is a limited preview.",
-      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
-    },
-    {
-      "id": "content-item_2026-12-02_02_greenlight-is-in-preview-the-rules-sit-outside-the-agent_12ea6303",
-      "sourceKind": "product",
-      "sourceName": "Amazon",
-      "title": "Greenlight is in preview. The rules sit outside the agent.",
-      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
-    },
-    {
-      "id": "content-item_2026-12-02_03_the-credit-is-up-to-50-000-it-expires-on-31-march-2027_574d7386",
+      "id": "content-item_2026-12-03_01_dots-is-on-plus-the-email-address-is-not-live-the-wallet-is-u-s-only_472e764e",
       "sourceKind": "product",
       "sourceName": "OpenAI",
-      "title": "The credit is up to $50,000. It expires on 31 March 2027.",
-      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026"
+      "title": "Dots is on Plus. The email address is not live. The wallet is U.S. only.",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
-      "id": "content-item_2026-12-02_04_cellgemma-runs-on-one-gpu-the-lab-result-is-cells-not-a-treatment_55688403",
-      "sourceKind": "research",
-      "sourceName": "Google DeepMind",
-      "title": "CellGemma runs on one GPU. The lab result is cells, not a treatment.",
-      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-    },
-    {
-      "id": "content-item_2026-12-02_05_the-lattice-result-is-not-a-break-of-today-s-keys-the-advice-is-still-to_4debd8bd",
-      "sourceKind": "research",
-      "sourceName": "Cryptography Incident Review Group",
-      "title": "The lattice result is not a break of today's keys. The advice is still to switch.",
-      "sourceUrl": "https://cirg.org/statements/1/"
-    },
-    {
-      "id": "content-item_2026-12-02_06_the-judge-did-not-sanction-the-lawyer-she-did-ban-the-habit-in-her-court_c1c99eba",
-      "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "The judge did not sanction the lawyer. She did ban the habit in her court.",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
-    },
-    {
-      "id": "content-item_2026-12-02_07_muse-charm-is-299-the-store-date-is-thursday-via-bloomberg_e1c1b76b",
+      "id": "content-item_2026-12-03_02_the-0-39-second-start-is-google-s-test-the-glasses-are-10-december_aaac7196",
       "sourceKind": "product",
-      "sourceName": "The Verge",
-      "title": "Muse Charm is $299. The store date is Thursday, via Bloomberg.",
-      "sourceUrl": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+      "sourceName": "Google",
+      "title": "The 0.39-second start is Google's test. The glasses are 10 December.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     },
     {
-      "id": "content-item_2026-12-02_08_dr-tulu-2-is-4-billion-parameters-the-lead-is-on-their-ten-tests_8ce253a3",
+      "id": "content-item_2026-12-03_03_the-label-does-not-cut-reach-a-missing-label-can_757639fc",
+      "sourceKind": "regulation",
+      "sourceName": "TechCrunch",
+      "title": "The label does not cut reach. A missing label can.",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+      "id": "content-item_2026-12-03_04_the-driverless-match-is-las-vegas-the-airport-is-not-on-the-route_e053feff",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "The driverless match is Las Vegas. The airport is not on the route.",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    },
+    {
+      "id": "content-item_2026-12-03_05_the-advice-is-to-inventory-the-locks-the-press-release-does-not-name-a-b_5729b9b4",
+      "sourceKind": "regulation",
+      "sourceName": "National Security Agency",
+      "title": "The advice is to inventory the locks. The press release does not name a broken app.",
+      "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "id": "content-item_2026-12-03_06_claude-can-sit-in-the-customer-s-building-it-is-not-a-copy-on-a-laptop_b8d92069",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "Claude can sit in the customer's building. It is not a copy on a laptop.",
+      "sourceUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "id": "content-item_2026-12-03_07_the-46-is-perfect-completion-on-one-test-a-booking-is-not-included_622a06fa",
       "sourceKind": "research",
       "sourceName": "Allen Institute for AI",
-      "title": "DR Tulu 2 is 4 billion parameters. The lead is on their ten tests.",
-      "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2"
+      "title": "The 46% is perfect completion on one test. A booking is not included.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2"
     },
     {
-      "id": "content-item_2026-12-02_09_the-statement-is-testimony-it-is-not-a-new-chip-rule_7407e591",
+      "id": "content-item_2026-12-03_08_the-simple-review-found-11-of-21-old-bugs-the-fuzzer-setup-found-none_55ebc65a",
+      "sourceKind": "research",
+      "sourceName": "Anthropic",
+      "title": "The simple review found 11 of 21 old bugs. The fuzzer setup found none.",
+      "sourceUrl": "https://www.anthropic.com/research/finding-logic-bugs"
+    },
+    {
+      "id": "content-item_2026-12-03_09_the-rule-is-for-contributions-it-is-not-a-ban-on-the-editor_5124a3a6",
       "sourceKind": "article",
-      "sourceName": "The Verge",
-      "title": "The statement is testimony. It is not a new chip rule.",
-      "sourceUrl": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+      "sourceName": "GameMaker",
+      "title": "The rule is for contributions. It is not a ban on the editor.",
+      "sourceUrl": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
     },
     {
-      "id": "content-item_2026-12-02_10_the-browser-is-in-codex-cloud-it-is-not-on-every-cloud-task_fb803488",
-      "sourceKind": "x",
-      "sourceName": "OpenAI Developers",
-      "title": "The browser is in Codex Cloud. It is not on every cloud task.",
-      "sourceUrl": "https://x.com/OpenAIDevs/status/2127535412822659537"
+      "id": "content-item_2026-12-03_10_the-cure-claim-is-a-ceo-s-rejection-the-partnerships-are-not-a-drug_7d6a3e7e",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "The cure claim is a CEO's rejection. The partnerships are not a drug.",
+      "sourceUrl": "https://www.reuters.com/world/bayer-ceo-anderson-says-ai-will-not-overnight-revolutionize-medicine-2026-12-02/"
     },
     {
-      "id": "content-item_2026-12-02_11_langchain-is-a-library-a-star-count-is-not-a-finished-agent_2f4fb623",
+      "id": "content-item_2026-12-03_11_the-port-is-the-slow-5-the-check-is-same-result-not-your-speedup_3400785e",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "LangChain is a library. A star count is not a finished agent.",
-      "sourceUrl": "https://github.com/langchain-ai/langchain"
+      "title": "The port is the slow 5%. The check is same result, not your speedup.",
+      "sourceUrl": "https://github.com/EL4CTEO/fast-anything"
     },
     {
-      "id": "content-item_2026-12-02_12_taste-skill-steers-the-page-v2-5-1-is-not-a-user-test_e331123f",
+      "id": "content-item_2026-12-03_12_the-slogan-is-100-000-the-description-and-the-readme-do-not-share-a-coun_9a2d9775",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Taste Skill steers the page. v2.5.1 is not a user test.",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill"
+      "title": "The slogan is $100,000. The description and the README do not share a count.",
+      "sourceUrl": "https://github.com/nexu-io/opengame"
     },
     {
-      "id": "content-item_2026-12-02_13_openhands-can-edit-the-repo-v1-47-0-is-not-a-passing-test_a44248e3",
+      "id": "content-item_2026-12-03_13_the-description-says-12-kb-the-table-says-33-2-kb_a519f60a",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "OpenHands can edit the repo. v1.47.0 is not a passing test.",
-      "sourceUrl": "https://github.com/OpenHands/OpenHands"
+      "title": "The description says 12 KB. The table says 33.2 KB.",
+      "sourceUrl": "https://github.com/alesha-pro/llm.asm"
     }
   ]
 }

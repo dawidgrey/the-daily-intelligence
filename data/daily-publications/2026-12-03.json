@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-03",
+  "slug": "2026-12-03",
+  "status": "published",
+  "publicationDateUtc": "2026-12-02T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The assistant is on Plus. The first sound is 0.39 seconds. The Las Vegas car has no driver.",
+  "friendlyHeader": "The helper is on the paid chat plan. The new voice starts in under half a second. The Las Vegas car has no driver.",
+  "summary": "Today's brief is for people who already use AI and want the limit, not the slogan. OpenAI is putting its proactive assistant on the Plus plan. Google says its new live voice model starts speaking in 0.39 seconds on its own test. In Las Vegas, an Uber match can now be a Hyundai with no one at the wheel, and it still does not go to the airport.",
+  "friendlySummary": "This issue is for people who already use AI and want the limit, not the slogan. OpenAI is putting its proactive helper on the Plus plan. Google says its new live voice model starts speaking in 0.39 seconds on Google's own test. In Las Vegas, an Uber ride can now be a car with no one driving, and it still does not go to the airport.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-03_01_dots-is-on-plus-the-email-address-is-not-live-the-wallet-is-u-s-only_472e764e",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_02_the-0-39-second-start-is-google-s-test-the-glasses-are-10-december_aaac7196",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_03_the-label-does-not-cut-reach-a-missing-label-can_757639fc",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_04_the-driverless-match-is-las-vegas-the-airport-is-not-on-the-route_e053feff",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_05_the-advice-is-to-inventory-the-locks-the-press-release-does-not-name-a-b_5729b9b4",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_06_claude-can-sit-in-the-customer-s-building-it-is-not-a-copy-on-a-laptop_b8d92069",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_07_the-46-is-perfect-completion-on-one-test-a-booking-is-not-included_622a06fa",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_08_the-simple-review-found-11-of-21-old-bugs-the-fuzzer-setup-found-none_55ebc65a",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_09_the-rule-is-for-contributions-it-is-not-a-ban-on-the-editor_5124a3a6",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_10_the-cure-claim-is-a-ceo-s-rejection-the-partnerships-are-not-a-drug_7d6a3e7e",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_11_the-port-is-the-slow-5-the-check-is-same-result-not-your-speedup_3400785e",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_12_the-slogan-is-100-000-the-description-and-the-readme-do-not-share-a-coun_9a2d9775",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-03_13_the-description-says-12-kb-the-table-says-33-2-kb_a519f60a",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-03.json",
+    "itemCount": 13
+  }
+}

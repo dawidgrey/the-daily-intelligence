@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-03_13_the-description-says-12-kb-the-table-says-33-2-kb_a519f60a",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/alesha-pro/llm.asm",
+  "canonicalUrl": "https://github.com/alesha-pro/llm.asm",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-02T20:10:15Z",
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "title": "The description says 12 KB. The table says 33.2 KB.",
+  "friendlyTitle": "The short text says 12 KB. The table says 33.2 KB.",
+  "summary": "llm.asm is an MIT-licensed set of x86-64 assembly projects for running and training small language models with no C library. GitHub listed 4,857 stars on 3 December. The short description says a Qwen3-0.6B inference build is 12 KB. The README table lists that static build at 33.2 KB, or 33,248 bytes, and gives the author's own figure of 126.8 tokens per second on one CPU test, with 64 of 64 cases matching PyTorch.",
+  "friendlySummary": "llm.asm is a set of assembly-language projects, under the MIT license, for running and training small language models without the usual C library. GitHub listed 4,857 stars on 3 December. The short description says one Qwen3-0.6B build is 12 KB. The table in the README lists that same kind of build at 33.2 KB. The author also lists 126.8 tokens a second on one CPU test, and says 64 of 64 cases matched PyTorch.",
+  "whyItMatters": "Read it if you want to see a transformer with no C runtime. Do not treat the speed table as an independent review, and do not use the short description's 12 KB figure when the table disagrees. A parity check on 64 cases is not a general proof.",
+  "friendlyWhyItMatters": "Read it if you want to see how a small language model can be written in assembly. Do not treat the speed table as someone else's review. Do not use the 12 KB figure when the table says 33.2 KB. Matching 64 test cases is not proof for every input.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-03"
+  }
+}

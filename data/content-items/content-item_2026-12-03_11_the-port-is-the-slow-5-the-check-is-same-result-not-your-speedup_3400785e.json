@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-03_11_the-port-is-the-slow-5-the-check-is-same-result-not-your-speedup_3400785e",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/EL4CTEO/fast-anything",
+  "canonicalUrl": "https://github.com/EL4CTEO/fast-anything",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-02T20:10:15Z",
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "title": "The port is the slow 5%. The check is same result, not your speedup.",
+  "friendlyTitle": "It rewrites the slow part, not the whole app. The check is the same result, not your speed.",
+  "summary": "fast-anything is an agent skill and MCP server that profiles an app, asks a coding agent to port only the hot functions to Rust, and checks that the port returns the same result. GitHub listed 5,517 stars on 3 December. The repository was created on 21 November. Its license field says Apache-2.0. The description names Python, JavaScript and TypeScript, Ruby, Java, Kotlin, Go, PHP, C and C++, C#, and R.",
+  "friendlySummary": "fast-anything is a skill for a coding agent. It finds the slow functions in an app, asks the agent to rewrite only those in Rust, and checks that the new code returns the same result. GitHub listed 5,517 stars on 3 December. The repository was created on 21 November. GitHub's license field says Apache-2.0. It says it works with Python, JavaScript, Ruby, Java, Go, and several other languages.",
+  "whyItMatters": "Use it when a profile already shows a few functions dominating runtime, not as a reason to rewrite the app. A same-result check is not a speed measurement on your machine. A star count is not a finished review of the port.",
+  "friendlyWhyItMatters": "Use it when you already know a few functions are most of the runtime. Do not use it as a reason to rewrite the whole app. A check that the answer matches is not a measurement of how much faster your machine got. A star count is not a review.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-03"
+  }
+}

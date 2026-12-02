@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-03_04_the-driverless-match-is-las-vegas-the-airport-is-not-on-the-route_e053feff",
+  "sourceKind": "product",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-02T20:10:15Z",
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "title": "The driverless match is Las Vegas. The airport is not on the route.",
+  "friendlyTitle": "The car with no driver is in Las Vegas. It does not go to the airport.",
+  "summary": "TechCrunch reports that Motional, majority-owned by Hyundai, started a fully driverless robotaxi service on Uber in Las Vegas on 2 December. Riders who request UberX, Uber Comfort, Uber Electric, or Uber Comfort Electric may be matched with a Hyundai Ioniq 5 at no extra cost, and can decline it for a human driver. Pick-ups are at designated points on the Strip, in the Downtown District, and at Town Square. The fleet starts small, and the cars are not going to the airport.",
+  "friendlySummary": "TechCrunch reports that Motional, mostly owned by Hyundai, started a fully driverless taxi on Uber in Las Vegas on 2 December. If you request a normal Uber, Comfort, or Electric ride, you may be matched with a Hyundai Ioniq 5 at no extra cost. You can say no and take a human driver instead. Pick-ups are at set points on the Strip, downtown, and at one shopping center. The fleet starts small. The cars are not going to the airport.",
+  "whyItMatters": "A launch day is not a city-wide service. Motional's cars joined the Uber app in March with a person still at the wheel. Las Vegas is now the first U.S. city where Uber riders can be matched with two fully driverless partners. Zoox is the other. Tesla and Waymo still plan their own apps, not this Uber option.",
+  "friendlyWhyItMatters": "One launch day is not service across the whole city. These cars were already in the Uber app in March, but a person was still driving. Las Vegas is now the first U.S. city where Uber can match you with two different driverless companies. The other is Zoox. Tesla and Waymo are planning their own apps, not this Uber option.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-03"
+  }
+}

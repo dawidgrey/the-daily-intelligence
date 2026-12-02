@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-03_12_the-slogan-is-100-000-the-description-and-the-readme-do-not-share-a-coun_9a2d9775",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/nexu-io/opengame",
+  "canonicalUrl": "https://github.com/nexu-io/opengame",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-02T20:10:15Z",
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "title": "The slogan is $100,000. The description and the README do not share a count.",
+  "friendlyTitle": "The slogan is $100,000. The two descriptions do not use the same count.",
+  "summary": "OpenGame is an Apache-2.0 toolkit for coding agents that remix game templates and publish to stores and ad networks, including Unity and Unreal targets. GitHub listed 4,898 stars on 3 December. The repository description says 20 or more coding agents and 100 or more games to remix. The README image text says 25 built-in templates and 22 local agents. The headline promise is a first $100,000 game.",
+  "friendlySummary": "OpenGame is a free toolkit, under the Apache-2.0 license, that helps coding agents remix game templates and publish them. GitHub listed 4,898 stars on 3 December. The short description says more than 20 coding agents and more than 100 games to remix. The picture on the README says 25 built-in templates and 22 local agents. The headline promises your first $100,000 game.",
+  "whyItMatters": "Use the templates if you want an agent to start a playable project and a publish path. Do not treat either count as a catalogue you have checked, and do not treat the dollar line as revenue. A template is not a shipped game.",
+  "friendlyWhyItMatters": "Use the templates if you want an agent to start a playable project and a way to publish it. Do not treat either count as a list you have checked. Do not treat the dollar line as money earned. A template is not a finished game.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-03"
+  }
+}

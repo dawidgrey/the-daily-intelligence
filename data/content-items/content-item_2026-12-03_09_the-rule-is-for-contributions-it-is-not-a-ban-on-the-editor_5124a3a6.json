@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-03_09_the-rule-is-for-contributions-it-is-not-a-ban-on-the-editor_5124a3a6",
+  "sourceKind": "article",
+  "sourceName": "GameMaker",
+  "sourceUrl": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+  "canonicalUrl": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-02T20:10:15Z",
+  "createdAtUtc": "2026-12-02T20:10:15Z",
+  "updatedAtUtc": "2026-12-02T20:10:15Z",
+  "title": "The rule is for contributions. It is not a ban on the editor.",
+  "friendlyTitle": "The rule is for people sending code back. It is not a ban on the editor.",
+  "summary": "GameMaker said on 1 December that people contributing to its source must follow the AI rules already used by the Godot project. A contributor may not send AI-written text in a human conversation, may not let an agent submit a pull request, and may not use AI to generate substantial code or user-facing docs, images, or audio. Changes of 15 lines or fewer are treated as trivial. Larger changes are judged one by one. Machine translation of human-written English is allowed when English is not the contributor's first language.",
+  "friendlySummary": "GameMaker said on 1 December that people who contribute to its source code must follow the same AI rules as the Godot project. You cannot send AI-written replies to other people. You cannot let an agent submit the change for you. You cannot use AI to write a large piece of code, or the docs, images, and audio that users see. A change of 15 lines or fewer is treated as small. Bigger changes are judged one by one.",
+  "whyItMatters": "The post says GameMaker is not removing its editors or replacing them with chatbots, and it is not a rule for the game you build for yourself. It is a gate on code sent back to the engine. A 15-line line is a starting test, not a promise that a short change is safe.",
+  "friendlyWhyItMatters": "GameMaker says it is not removing the editor or replacing it with a chatbot. This is not a rule for the game you make on your own. It is a rule for code you send back to the engine. A short change is not automatically a safe change.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-03"
+  }
+}
