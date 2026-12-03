@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_06_deepseek-may-withhold-a-public-download-reuters-does-not-link-the-policy_c9e4d9c3",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+  "canonicalUrl": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "DeepSeek may withhold a public download. Reuters does not link the policy document.",
+  "friendlyTitle": "DeepSeek may hold back a public download. The news story does not link the policy file.",
+  "summary": "Reuters reported on 3 December that DeepSeek set conditions for withholding its most advanced models from public download. Reuters says the company described three risk levels, with stricter requirements as models get more capable. For a model that matches or surpasses leading systems in any of four areas, a public download may not proceed unless an internal red-line assessment ends with a documented margin of safety. The four areas Reuters names are cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control.",
+  "friendlySummary": "Reuters reported on 3 December that DeepSeek set conditions for keeping its most advanced models off public download. Reuters says the company described three risk levels, and the rules get stricter as the models get more capable. If a model matches or passes leading systems in any of four areas, a public download may not go ahead unless an internal safety review ends with a written margin of safety. The four areas Reuters names are cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control.",
+  "whyItMatters": "A news report is not the policy file. Reuters says DeepSeek would test a model meant for public download without the extra safety filters used in its online service, and quotes the company: the question is rarely whether to release, but through which channel and on what terms. The article does not name a model that was pulled, and it does not publish the threshold for a margin of safety.",
+  "friendlyWhyItMatters": "A news story is not the policy file. Reuters says DeepSeek would test a downloadable model without the extra safety filters used in its online service. It quotes the company: the question is rarely whether to release, but through which channel and on what terms. The article does not name a model that was pulled. It does not publish the number that counts as a safe margin.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

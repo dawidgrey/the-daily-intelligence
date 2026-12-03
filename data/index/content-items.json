@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-02T20:10:15Z",
+  "generatedAtUtc": "2026-12-03T20:10:07Z",
   "items": [
     {
-      "id": "content-item_2026-12-03_01_dots-is-on-plus-the-email-address-is-not-live-the-wallet-is-u-s-only_472e764e",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "Dots is on Plus. The email address is not live. The wallet is U.S. only.",
-      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      "id": "content-item_2026-12-04_01_prelude-9b-is-a-base-model-the-instruct-version-is-still-pending_27013ee3",
+      "sourceKind": "research",
+      "sourceName": "OpenEuroLLM",
+      "title": "Prelude 9B is a base model. The instruct version is still pending.",
+      "sourceUrl": "https://openeurollm.eu/blog/prelude-announcement"
     },
     {
-      "id": "content-item_2026-12-03_02_the-0-39-second-start-is-google-s-test-the-glasses-are-10-december_aaac7196",
+      "id": "content-item_2026-12-04_02_minimax-m4-is-described-as-open-weight-the-weights-are-not-in-the-reposi_386f9e1a",
+      "sourceKind": "product",
+      "sourceName": "MiniMax",
+      "title": "MiniMax M4 is described as open-weight. The weights are not in the repository.",
+      "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "id": "content-item_2026-12-04_03_medgemma-2-can-run-offline-it-is-not-a-diagnosis_bebb008f",
       "sourceKind": "product",
       "sourceName": "Google",
-      "title": "The 0.39-second start is Google's test. The glasses are 10 December.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      "title": "MedGemma 2 can run offline. It is not a diagnosis.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
     },
     {
-      "id": "content-item_2026-12-03_03_the-label-does-not-cut-reach-a-missing-label-can_757639fc",
-      "sourceKind": "regulation",
-      "sourceName": "TechCrunch",
-      "title": "The label does not cut reach. A missing label can.",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-    },
-    {
-      "id": "content-item_2026-12-03_04_the-driverless-match-is-las-vegas-the-airport-is-not-on-the-route_e053feff",
+      "id": "content-item_2026-12-04_04_cloudflare-moved-its-full-post-quantum-date-from-2029-to-2027-the-certif_0ab6bb69",
       "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "The driverless match is Las Vegas. The airport is not on the route.",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+      "sourceName": "Cloudflare",
+      "title": "Cloudflare moved its full post-quantum date from 2029 to 2027. The certificate is still classical.",
+      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/"
     },
     {
-      "id": "content-item_2026-12-03_05_the-advice-is-to-inventory-the-locks-the-press-release-does-not-name-a-b_5729b9b4",
-      "sourceKind": "regulation",
-      "sourceName": "National Security Agency",
-      "title": "The advice is to inventory the locks. The press release does not name a broken app.",
-      "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-    },
-    {
-      "id": "content-item_2026-12-03_06_claude-can-sit-in-the-customer-s-building-it-is-not-a-copy-on-a-laptop_b8d92069",
+      "id": "content-item_2026-12-04_05_tailscale-1-106-adds-a-hybrid-handshake-the-other-device-has-to-be-on-1_7a1fb5cf",
       "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "Claude can sit in the customer's building. It is not a copy on a laptop.",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      "sourceName": "Tailscale",
+      "title": "Tailscale 1.106 adds a hybrid handshake. The other device has to be on 1.106 too.",
+      "sourceUrl": "https://tailscale.com/blog/pqc-key-exchange"
     },
     {
-      "id": "content-item_2026-12-03_07_the-46-is-perfect-completion-on-one-test-a-booking-is-not-included_622a06fa",
-      "sourceKind": "research",
-      "sourceName": "Allen Institute for AI",
-      "title": "The 46% is perfect completion on one test. A booking is not included.",
-      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2"
-    },
-    {
-      "id": "content-item_2026-12-03_08_the-simple-review-found-11-of-21-old-bugs-the-fuzzer-setup-found-none_55ebc65a",
-      "sourceKind": "research",
-      "sourceName": "Anthropic",
-      "title": "The simple review found 11 of 21 old bugs. The fuzzer setup found none.",
-      "sourceUrl": "https://www.anthropic.com/research/finding-logic-bugs"
-    },
-    {
-      "id": "content-item_2026-12-03_09_the-rule-is-for-contributions-it-is-not-a-ban-on-the-editor_5124a3a6",
-      "sourceKind": "article",
-      "sourceName": "GameMaker",
-      "title": "The rule is for contributions. It is not a ban on the editor.",
-      "sourceUrl": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
-    },
-    {
-      "id": "content-item_2026-12-03_10_the-cure-claim-is-a-ceo-s-rejection-the-partnerships-are-not-a-drug_7d6a3e7e",
+      "id": "content-item_2026-12-04_06_deepseek-may-withhold-a-public-download-reuters-does-not-link-the-policy_c9e4d9c3",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "The cure claim is a CEO's rejection. The partnerships are not a drug.",
-      "sourceUrl": "https://www.reuters.com/world/bayer-ceo-anderson-says-ai-will-not-overnight-revolutionize-medicine-2026-12-02/"
+      "title": "DeepSeek may withhold a public download. Reuters does not link the policy document.",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
     },
     {
-      "id": "content-item_2026-12-03_11_the-port-is-the-slow-5-the-check-is-same-result-not-your-speedup_3400785e",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "The port is the slow 5%. The check is same result, not your speedup.",
-      "sourceUrl": "https://github.com/EL4CTEO/fast-anything"
+      "id": "content-item_2026-12-04_07_crashtral-predicts-a-frontal-impact-in-seconds-the-weights-are-january-2_615528d7",
+      "sourceKind": "research",
+      "sourceName": "Mistral",
+      "title": "Crashtral predicts a frontal impact in seconds. The weights are January 2027.",
+      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/"
     },
     {
-      "id": "content-item_2026-12-03_12_the-slogan-is-100-000-the-description-and-the-readme-do-not-share-a-coun_9a2d9775",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "The slogan is $100,000. The description and the README do not share a count.",
-      "sourceUrl": "https://github.com/nexu-io/opengame"
+      "id": "content-item_2026-12-04_08_molmo-3-points-in-3d-the-scores-are-ai2-s-own-tests_c794660d",
+      "sourceKind": "research",
+      "sourceName": "Allen Institute for AI",
+      "title": "Molmo 3 points in 3D. The scores are Ai2's own tests.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
-      "id": "content-item_2026-12-03_13_the-description-says-12-kb-the-table-says-33-2-kb_a519f60a",
+      "id": "content-item_2026-12-04_09_a-honeytoken-can-stop-the-request-it-did-not-stop-every-escape-in-the-te_7f6ba5fc",
+      "sourceKind": "research",
+      "sourceName": "Anthropic",
+      "title": "A honeytoken can stop the request. It did not stop every escape in the test.",
+      "sourceUrl": "https://www.anthropic.com/research/honeytokens"
+    },
+    {
+      "id": "content-item_2026-12-04_10_rex-is-open-and-free-the-windows-app-is-still-alpha_82167a40",
+      "sourceKind": "product",
+      "sourceName": "Superlogical",
+      "title": "Rex is open, and free. The Windows app is still alpha.",
+      "sourceUrl": "https://www.superlogical.com/updates/rex-available-to-everyone"
+    },
+    {
+      "id": "content-item_2026-12-04_11_the-roster-is-277-markdown-files-a-file-is-not-a-tested-hire_ec643c90",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "The description says 12 KB. The table says 33.2 KB.",
-      "sourceUrl": "https://github.com/alesha-pro/llm.asm"
+      "title": "The roster is 277 Markdown files. A file is not a tested hire.",
+      "sourceUrl": "https://github.com/msitarzewski/agency-agents"
+    },
+    {
+      "id": "content-item_2026-12-04_12_the-badge-says-134-design-files-a-lookalike-page-is-not-a-brand-license_b92762e4",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "The badge says 134 design files. A lookalike page is not a brand license.",
+      "sourceUrl": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "id": "content-item_2026-12-04_13_kordoc-reads-a-korean-official-file-the-0-965-score-is-the-project-s-own_0d37007d",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "kordoc reads a Korean official file. The 0.965 score is the project's own bench.",
+      "sourceUrl": "https://github.com/chrisryugj/kordoc"
     }
   ]
 }

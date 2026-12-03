@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_08_molmo-3-points-in-3d-the-scores-are-ai2-s-own-tests_c794660d",
+  "sourceKind": "research",
+  "sourceName": "Allen Institute for AI",
+  "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+  "canonicalUrl": "https://huggingface.co/blog/allenai/molmo3",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "Molmo 3 points in 3D. The scores are Ai2's own tests.",
+  "friendlyTitle": "Molmo 3 can point in 3D space. The scores are the lab's own tests.",
+  "summary": "Ai2 released Molmo 3 on 3 December, an open vision-language family in 4B and 8B sizes, with weights, training data, and code. It adds depth, surface orientation, 3D grounding, and segmentation while keeping Molmo 2's image and video understanding. Ai2 says that in its tests Molmo 3 beat Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction, and led the vision-language models it compared on its own 2D and 3D multi-view pointing benchmarks.",
+  "friendlySummary": "The Allen Institute for AI released Molmo 3 on 3 December. It is an open vision model in 4B and 8B sizes, with the weights, the training data, and the code. It adds distance, surface direction, 3D pointing, and outlines, and it keeps the older model's ability to read images and video. The lab says that on its tests Molmo 3 beat Gemini 4 Argon and GPT-6 Astra at judging depth and surface direction from a point. It also led the vision models it compared on its own pointing tests.",
+  "whyItMatters": "A lab score is not a robot that already works in your kitchen. The 4B and 8B weights are public, along with 11 new datasets and training code, including a vLLM path for the pointing and segmentation heads. A pointing result on Ai2's benchmark is not a measurement of a closed model on your own photos. The demo is on Ai2's playground.",
+  "friendlyWhyItMatters": "A lab score is not a robot that already works in your kitchen. The 4B and 8B weights are public, with 11 new datasets and the training code. A pointing score on the lab's own test is not a measurement of a closed model on your own photos. You can try a demo on the lab's playground.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

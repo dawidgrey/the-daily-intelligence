@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_10_rex-is-open-and-free-the-windows-app-is-still-alpha_82167a40",
+  "sourceKind": "product",
+  "sourceName": "Superlogical",
+  "sourceUrl": "https://www.superlogical.com/updates/rex-available-to-everyone",
+  "canonicalUrl": "https://www.superlogical.com/updates/rex-available-to-everyone",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "Rex is open, and free. The Windows app is still alpha.",
+  "friendlyTitle": "Rex is open, and it costs nothing. The Windows app is still a test version.",
+  "summary": "Superlogical opened Rex to everyone and removed the waitlist. No invite and no account are required. The Mac app needs macOS 15 or later. The iPhone and iPad apps need iOS 18 or later. Rex Server runs on Linux, Windows, and FreeBSD, and a session keeps running after you disconnect. Superlogical says the Windows client is still in alpha, with a public release expected early in 2027. A native Linux client is planned for the new year.",
+  "friendlySummary": "Superlogical opened Rex to everyone and removed the waitlist. You do not need an invite or an account. The Mac app needs macOS 15 or later. The iPhone and iPad apps need iOS 18 or later. The server runs on Linux, Windows, and FreeBSD, and a session keeps going after you disconnect. Superlogical says the Windows app is still in alpha, with a public release expected early in 2027. A native Linux app is planned for the new year.",
+  "whyItMatters": "A free terminal is not a finished agent. Rex can group panes into working, waiting on you, and done, and scripts can start a command, wait for it, and read the screen. Superlogical says Rex has no telemetry and that it cannot see your sessions. That is the company's claim, not an independent audit. The beta figures are also theirs: invitations sent to just under 140,000 people since 5 October, and tens of thousands of daily users.",
+  "friendlyWhyItMatters": "A free terminal is not a finished helper. Rex can group panes into working, waiting on you, and done. A script can start a command, wait for it, and read the screen. Superlogical says Rex collects no usage data and that it cannot see your sessions. That is the company's claim, not a separate audit. The beta numbers are also theirs: invitations sent to just under 140,000 people since 5 October, and tens of thousands of daily users.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_01_prelude-9b-is-a-base-model-the-instruct-version-is-still-pending_27013ee3",
+  "sourceKind": "research",
+  "sourceName": "OpenEuroLLM",
+  "sourceUrl": "https://openeurollm.eu/blog/prelude-announcement",
+  "canonicalUrl": "https://openeurollm.eu/blog/prelude-announcement",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "Prelude 9B is a base model. The instruct version is still pending.",
+  "friendlyTitle": "The 9B model is a base model. The chat version is not out yet.",
+  "summary": "OpenEuroLLM announced Prelude 9B, a dense text-only base model, as its first official release. The Apache 2.0 package includes the base model, pre-anneal and post-anneal checkpoints, intermediate checkpoints, training data, configuration, code, training logs, and evaluation results. It was trained on the Leonardo supercomputer with 1,024 GPUs on about 10 trillion tokens, across 35 languages, with an 80% mix of English, math, and code. Context was trained at 4,000 tokens and extended to 256,000.",
+  "friendlySummary": "OpenEuroLLM announced Prelude 9B, its first official model. It is a text-only base model, and the package is under the Apache 2.0 license. You also get earlier checkpoints, the training data, the code, the logs, and the test scores. It was trained on a European supercomputer, on about 10 trillion tokens, in 35 languages. Most of the mix is English, math, and code. It was trained on short context and then extended to 256,000 tokens.",
+  "whyItMatters": "This is not a chatbot. OpenEuroLLM says Prelude has not been instruction-tuned, aligned, or safety-filtered, has no refusal behaviour, and has a knowledge cutoff at the end of 2025. It is meant for research and later fine-tuning. A post-trained version is described as coming in the next few weeks, not as available now. It works with transformers, vLLM, and SGLang.",
+  "friendlyWhyItMatters": "This is not a chat helper. The lab says it has not been trained to follow instructions, has no safety filter, and will not refuse a request. Its knowledge stops at the end of 2025. It is for research and for later training. A version you can talk to is planned for the next few weeks. It is not available now. It runs with common open tools, including transformers, vLLM, and SGLang.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

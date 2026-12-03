@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_05_tailscale-1-106-adds-a-hybrid-handshake-the-other-device-has-to-be-on-1_7a1fb5cf",
+  "sourceKind": "product",
+  "sourceName": "Tailscale",
+  "sourceUrl": "https://tailscale.com/blog/pqc-key-exchange",
+  "canonicalUrl": "https://tailscale.com/blog/pqc-key-exchange",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "Tailscale 1.106 adds a hybrid handshake. The other device has to be on 1.106 too.",
+  "friendlyTitle": "Tailscale 1.106 adds a second lock. The other device has to be updated too.",
+  "summary": "Tailscale said on 3 December that client version 1.106, released on 2 December, adds a hybrid handshake between two devices. On top of the usual WireGuard step, both sides add a one-time ML-KEM-768 key agreement. If either device is on an older version, the connection falls back to the standard WireGuard handshake. Tailscale says cryptographer Deirdre Connolly reviewed the protocol change.",
+  "friendlySummary": "Tailscale said on 3 December that version 1.106, released on 2 December, adds a hybrid handshake between two devices. On top of the usual WireGuard step, both sides add a one-time ML-KEM-768 key agreement. If either device is still on an older version, the connection falls back to the normal WireGuard handshake. Tailscale says cryptographer Deirdre Connolly reviewed the change.",
+  "whyItMatters": "Updating one laptop does not upgrade the tunnel. The stated goal is to protect recorded traffic if WireGuard's cryptography is broken later. Tailscale says an attacker would have to break both WireGuard and ML-KEM-768 to recover keys from traffic between updated clients. This is the first step it describes, not a finished post-quantum product. It does not say which cryptography the NSA notice was referring to.",
+  "friendlyWhyItMatters": "Updating one laptop does not upgrade the tunnel. The stated goal is to protect traffic someone records now, if WireGuard's lock is broken later. Tailscale says an attacker would have to break both locks to recover keys from traffic between updated clients. This is the first step it describes, not a finished product. It does not say which lock the government notice was talking about.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

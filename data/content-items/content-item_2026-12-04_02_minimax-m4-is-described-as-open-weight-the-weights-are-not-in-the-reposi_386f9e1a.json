@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_02_minimax-m4-is-described-as-open-weight-the-weights-are-not-in-the-reposi_386f9e1a",
+  "sourceKind": "product",
+  "sourceName": "MiniMax",
+  "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "canonicalUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "MiniMax M4 is described as open-weight. The weights are not in the repository.",
+  "friendlyTitle": "MiniMax calls M4 an open model. The weight file is not there yet.",
+  "summary": "MiniMax published a repository for MiniMax-M4, describing an open-weight multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1 million token context window. The README, updated on 3 December, says the weights will be released soon. The file list is a technical report, figures, and the README. It is not a checkpoint you can download from that page.",
+  "friendlySummary": "MiniMax posted a repository for MiniMax-M4. It describes a model that can read more than text, with 2.74 trillion total parameters, 66 billion active on each token, and a 1 million token window. The page was updated on 3 December. It says the weights will be released soon. What is in the repository is a technical report, pictures, and the README. There is no model file to download.",
+  "whyItMatters": "An announcement is not a local model. MiniMax says M4 can offload its runtime memory cache to SSDs, and that on an Ascend 950DT it was faster than many smaller open-weight models running on a GB300. That speed line is MiniMax's own comparison, not an independent review. Until a weight file is public, the useful fact is the missing download.",
+  "friendlyWhyItMatters": "A post is not a model on your computer. MiniMax says M4 can move its working memory onto SSDs, and that one of its chips ran it faster than many smaller open models on a GB300. That speed claim is MiniMax's own test, not a separate review. Until the weight file is public, the useful fact is that you cannot download it yet.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

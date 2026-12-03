@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-02T20:10:16Z",
+  "generatedAtUtc": "2026-12-03T20:10:09Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-04",
+      "slug": "2026-12-04",
+      "status": "published",
+      "publicationDateUtc": "2026-12-03T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The 9B model is not a chatbot. M4 has no weights yet. The new handshake needs both devices on 1.106.",
+      "friendlyHeader": "The small open model is not a chat helper. The huge model is not a file you can download yet. The new lock needs both devices updated.",
+      "summary": "Today's brief is for people who already use AI and want the limit, not the slogan. OpenEuroLLM's first official model is a 9B base model you can download, and it is not an assistant. MiniMax says M4 is open-weight, and the repository still says the weights are coming. If you use Tailscale, version 1.106 adds a post-quantum step only when both devices have it.",
+      "friendlySummary": "This issue is for people who already use AI and want the limit, not the slogan. Europe's new 9B model is a base model you can download. It is not a chat helper. MiniMax says its new model is open, and the download is not there yet. If you use Tailscale, the new lock only turns on when both devices are updated.",
+      "itemCount": 13,
+      "href": "issues/2026-12-04.html",
+      "dataUrl": "data/daily-publications/2026-12-04.json"
+    },
     {
       "id": "daily-publication_2026-12-03",
       "slug": "2026-12-03",

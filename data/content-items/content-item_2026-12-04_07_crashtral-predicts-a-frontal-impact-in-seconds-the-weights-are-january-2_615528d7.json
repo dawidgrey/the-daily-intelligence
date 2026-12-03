@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-04_07_crashtral-predicts-a-frontal-impact-in-seconds-the-weights-are-january-2_615528d7",
+  "sourceKind": "research",
+  "sourceName": "Mistral",
+  "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "canonicalUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-03T20:10:07Z",
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "title": "Crashtral predicts a frontal impact in seconds. The weights are January 2027.",
+  "friendlyTitle": "The crash model answers a front impact in seconds. The weight file is planned for January 2027.",
+  "summary": "Mistral announced Crashtral, also called Mistral Crash Dynamics, a physics model for full-vehicle frontal impact. It says the largest version has 1.5 billion parameters and was pre-trained on 40,000 simulations across eight vehicles. The model takes a vehicle mesh, impact speed, initial barrier distance, and a query time, and predicts node displacement, stress, and plastic strain. Mistral says a classical full-vehicle run can take hours, and up to 24 hours for the most detailed models. Crashtral is an early preview.",
+  "friendlySummary": "Mistral announced Crashtral, a physics model for a full-vehicle front impact. It says the largest version has 1.5 billion parameters and was trained on 40,000 simulations across eight vehicles. You give it the vehicle mesh, the impact speed, the starting distance to the barrier, and a time. It predicts how the parts move, plus stress and plastic strain. Mistral says a classical full-vehicle run can take hours, and up to 24 hours for the most detailed models. This is an early preview.",
+  "whyItMatters": "A preview is not a weight file, and a frontal impact is not every crash. Mistral says open weights are planned for Hugging Face in January 2027. The millimeter-scale accuracy line is Mistral's own evaluation. After the weights are public, fine-tuning through Mistral Forge is a service conversation, not a download you already have. The paper is on arXiv as 2612.04257.",
+  "friendlyWhyItMatters": "A preview is not a file you can download, and a front impact is not every crash. Mistral says the open weights are planned for Hugging Face in January 2027. The claim of millimeter-scale accuracy is Mistral's own test. After the weights are public, adapting the model through Mistral Forge is a service conversation, not a download you already have. The paper is on arXiv as 2612.04257.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-04"
+  }
+}

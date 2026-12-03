@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-04",
+  "slug": "2026-12-04",
+  "status": "published",
+  "publicationDateUtc": "2026-12-03T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The 9B model is not a chatbot. M4 has no weights yet. The new handshake needs both devices on 1.106.",
+  "friendlyHeader": "The small open model is not a chat helper. The huge model is not a file you can download yet. The new lock needs both devices updated.",
+  "summary": "Today's brief is for people who already use AI and want the limit, not the slogan. OpenEuroLLM's first official model is a 9B base model you can download, and it is not an assistant. MiniMax says M4 is open-weight, and the repository still says the weights are coming. If you use Tailscale, version 1.106 adds a post-quantum step only when both devices have it.",
+  "friendlySummary": "This issue is for people who already use AI and want the limit, not the slogan. Europe's new 9B model is a base model you can download. It is not a chat helper. MiniMax says its new model is open, and the download is not there yet. If you use Tailscale, the new lock only turns on when both devices are updated.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-04_01_prelude-9b-is-a-base-model-the-instruct-version-is-still-pending_27013ee3",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_02_minimax-m4-is-described-as-open-weight-the-weights-are-not-in-the-reposi_386f9e1a",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_03_medgemma-2-can-run-offline-it-is-not-a-diagnosis_bebb008f",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_04_cloudflare-moved-its-full-post-quantum-date-from-2029-to-2027-the-certif_0ab6bb69",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_05_tailscale-1-106-adds-a-hybrid-handshake-the-other-device-has-to-be-on-1_7a1fb5cf",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_06_deepseek-may-withhold-a-public-download-reuters-does-not-link-the-policy_c9e4d9c3",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_07_crashtral-predicts-a-frontal-impact-in-seconds-the-weights-are-january-2_615528d7",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_08_molmo-3-points-in-3d-the-scores-are-ai2-s-own-tests_c794660d",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_09_a-honeytoken-can-stop-the-request-it-did-not-stop-every-escape-in-the-te_7f6ba5fc",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_10_rex-is-open-and-free-the-windows-app-is-still-alpha_82167a40",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_11_the-roster-is-277-markdown-files-a-file-is-not-a-tested-hire_ec643c90",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_12_the-badge-says-134-design-files-a-lookalike-page-is-not-a-brand-license_b92762e4",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-04_13_kordoc-reads-a-korean-official-file-the-0-965-score-is-the-project-s-own_0d37007d",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-03T20:10:07Z",
+  "updatedAtUtc": "2026-12-03T20:10:07Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-04.json",
+    "itemCount": 13
+  }
+}
