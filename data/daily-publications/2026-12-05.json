@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-05",
+  "slug": "2026-12-05",
+  "status": "published",
+  "publicationDateUtc": "2026-12-04T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The $50 billion is a report. The 35B model is a download. The Chrome date is 15 March 2027.",
+  "friendlyHeader": "The $50 billion number is a news report. The new open model is a file you can download. Chrome's warning date is 15 March 2027.",
+  "summary": "Today's brief is for people who already use AI and want the limit, not the slogan. The Wall Street Journal's revenue figure is not a number OpenAI confirmed. Qwen's new open model is a file you can run, and the comparison chart is Qwen's. If you run a website, Chrome's certificate change has a date, and it does not apply to every chain.",
+  "friendlySummary": "This issue is for people who already use AI and want the limit, not the slogan. A newspaper reported OpenAI's revenue. OpenAI did not confirm that number. Qwen's new open model is a file you can run, and the score chart is Qwen's own. If you run a website, Chrome has set a date for one kind of certificate. It does not apply to every site.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-05_01_the-50-billion-figure-is-the-journal-s-openai-did-not-confirm-the-miss_e6928d91",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_02_qwen4-35b-a3b-is-a-download-the-score-chart-is-qwen-s_dbb2285f",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_03_the-11-4x-is-one-model-on-four-b300s-the-converter-is-a-customer-trial_471c86a7",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_04_loss-missed-the-rl-jump-most-claude-models-this-year-used-under-1e26-flo_ed911eca",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_05_eval-awareness-rose-that-chart-is-not-a-rate-of-bad-actions_ec02305e",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_06_chrome-s-p-256-date-is-15-march-2027-it-is-the-authority-key-not-every-c_9cef87e0",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_07_california-agencies-can-skip-the-seat-fee-they-still-have-to-ask_9d208886",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_08_the-search-tool-scored-0-of-20-one-prompt-line-made-it-20-of-20_34b8a0d2",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_09_ash-fits-an-8-gb-jetson-the-original-as-released-did-not_294380d1",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_10_the-lattice-result-is-not-a-reason-to-rotate-ml-kem-this-weekend_06e17e27",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_11_the-proxy-holds-the-key-the-agent-still-sees-the-answer_d41cb98c",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_12_copilotkit-speaks-ag-ui-1-0-the-svelte-package-that-crashed-was-0-1-0_44e57140",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-05_13_the-course-is-eight-lectures-the-last-commit-is-20-february-2024_814287a4",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-05.json",
+    "itemCount": 13
+  }
+}

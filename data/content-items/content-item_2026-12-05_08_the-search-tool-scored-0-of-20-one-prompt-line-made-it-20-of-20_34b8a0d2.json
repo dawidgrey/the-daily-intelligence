@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_08_the-search-tool-scored-0-of-20-one-prompt-line-made-it-20-of-20_34b8a0d2",
+  "sourceKind": "research",
+  "sourceName": "HITL Systems",
+  "sourceUrl": "https://github.com/hitl-systems/agent-memory-experiment",
+  "canonicalUrl": "https://github.com/hitl-systems/agent-memory-experiment",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "The search tool scored 0 of 20. One prompt line made it 20 of 20.",
+  "friendlyTitle": "A search tool scored 0 of 20. One line in the prompt made it 20 of 20.",
+  "summary": "A public experiment run on 4 December gave Claude Sonnet 5.5, through Claude Code 2.1.336, a task that never mentioned a past decision: all HTTP calls in a seven-file project must use httpx. Across 120 fresh runs, the agent followed the decision in every run where the record reached it, 77 of 77, and in none where it did not, 0 of 23. A search tool with no cue scored 0 of 20. The same tool plus one line, telling the agent to search project memory before choosing a library, scored 20 of 20.",
+  "friendlySummary": "A public test on 4 December gave Claude Sonnet 5.5 a coding task that never mentioned an old decision. The decision was that every web call in a seven-file project must use the httpx library. Across 120 fresh runs, the agent followed the decision every time the record reached it, 77 of 77, and never when it did not, 0 of 23. A search tool with no hint scored 0 of 20. The same tool plus one line, telling the agent to search project memory before picking a library, scored 20 of 20.",
+  "whyItMatters": "A memory tool is not memory if the agent searches for the task's word and misses the decision. In the uncued arm, 18 of 20 runs called the tool and searched for export. The record is about the HTTP client, so the keyword search returned nothing. Putting the record in the prompt worked whether or not the prompt said to follow it, 20 of 20 either way. A decision file in the repo worked in 17 of 20 runs. The other three never opened the docs folder. The whole run's list-price estimate was $2.57, with a median of 11 seconds and 8 turns. The authors say this is one model, one easy task, a tiny repo, and keyword search only. A standing account rule they could not turn off may have raised the in-repo score.",
+  "friendlyWhyItMatters": "A memory tool is not memory if the agent searches for the task's own word and misses the decision. In the arm with no hint, 18 of 20 runs called the tool and searched for export. The record is about the HTTP library, so the word search came back empty. Putting the record in the prompt worked whether or not the prompt said to follow it, 20 of 20 either way. A decision file in the project worked in 17 of 20 runs. The other three never opened the docs folder. The whole test's list price was $2.57. A typical run took 11 seconds and 8 turns. The authors say this is one model, one easy task, a tiny project, and word search only. A standing account rule they could not turn off may have raised the score for the file-in-the-repo arm.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

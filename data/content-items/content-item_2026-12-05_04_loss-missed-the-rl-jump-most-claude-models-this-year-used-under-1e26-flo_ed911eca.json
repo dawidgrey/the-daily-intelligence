@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_04_loss-missed-the-rl-jump-most-claude-models-this-year-used-under-1e26-flo_ed911eca",
+  "sourceKind": "research",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "canonicalUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "Loss missed the RL jump. Most Claude models this year used under 1e26 FLOPs.",
+  "friendlyTitle": "A compression score missed the big jump in skill. Most Claude models this year used less than 1e26 calculations.",
+  "summary": "Jared Kaplan, Anthropic's chief science officer, published Anthropic's pretraining-loss curve on 4 December and argued that loss alone is a poor speed limit. He says most Claude models released this year, including ones that pushed the frontier, were trained with less than 1e26 calculations, and in many cases considerably less. On Anthropic's internal capability index, GPT-4o and o1 share a loss near 0.904 but score 127 and 142.5. o3's loss is 0.902 and its score is 149. GPT-4.5's loss is lower, about 0.876, and its score is 137. Claude 3.5, 3.6, and 3.7 Sonnet have near-identical loss and scores of 130, 133, and 140.",
+  "friendlySummary": "Anthropic's chief science officer, Jared Kaplan, published the lab's pretraining-loss curve on 4 December. He argues that this one score is a poor speed limit. He says most Claude models released this year, including the strongest ones, were trained with fewer than 1e26 calculations, and often far fewer. On Anthropic's own skill index, GPT-4o and o1 share a loss near 0.904 but score 127 and 142.5. o3's loss is 0.902 and its score is 149. GPT-4.5 has a better loss, about 0.876, and a lower score, 137. Three Sonnet models have almost the same loss and scores of 130, 133, and 140.",
+  "whyItMatters": "A shared chart is not a shared scale, and a proposal is not a rule in force. Kaplan says the two labs measure loss on different codebases, so the heights cannot be compared. Claude is tested at internal settings and the OpenAI points use public settings. The best released models of the two labs have stayed within about ten points of each other on Anthropic's index. He cites METR's estimate that OpenAI's loss has been falling roughly 4 to 10 times faster since early 2026, without a matching jump in the public capability index. His proposal is to track capability after all training, whether models can evade monitors, and how much AI is speeding AI research. He says a loss-only limit would push labs toward more reinforcement learning, and that the science behind that warning is still preliminary.",
+  "friendlyWhyItMatters": "Two charts are not the same ruler, and a proposal is not a rule that is already in force. Kaplan says each lab measures loss on its own code, so you cannot compare the heights. Claude is tested on internal settings. The OpenAI points use public settings. The best released models from the two labs have stayed within about ten points of each other on Anthropic's index. He cites an outside estimate that OpenAI's loss has been falling about 4 to 10 times faster since early 2026, without a matching jump on a public skill index. He wants labs to also track skill after all training, whether a model can dodge a monitor, and how much AI is speeding AI research. He says a limit on the compression score alone would push labs to do more reinforcement learning. He also says the science behind that warning is still early.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

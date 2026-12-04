@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_07_california-agencies-can-skip-the-seat-fee-they-still-have-to-ask_9d208886",
+  "sourceKind": "product",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+  "canonicalUrl": "https://openai.com/index/expanding-ai-access-california-government",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "California agencies can skip the seat fee. They still have to ask.",
+  "friendlyTitle": "California agencies can skip the monthly seat fee. They still have to ask for a quote.",
+  "summary": "OpenAI said on 4 December that eligible California state and local agencies can use ChatGPT Enterprise with no monthly platform fee per user, a 50% discount on usage, and no minimum seat count or spending commitment. An agency starts by requesting a quote from sites-contract@openai.com and submitting Form 20A. The purchasing page is California's statewide OpenAI listing. An informational webinar is set for 10 December.",
+  "friendlySummary": "OpenAI said on 4 December that eligible California state and local agencies can use ChatGPT Enterprise with no monthly platform fee per person, a 50% discount on use, and no minimum number of seats or spending promise. An agency starts by asking for a quote at sites-contract@openai.com and sending Form 20A. The buying page is California's statewide OpenAI listing. A webinar is set for 10 December.",
+  "whyItMatters": "A statewide agreement is not an account on every desk. OpenAI says the aim is less time on paperwork and faster public services for about 40 million residents. It does not report a California result. The examples it gives are from other states: Minnesota linguists drafting translations they still review, with work that once took weeks done in under 48 hours, and a North Carolina treasurer's office search for businesses holding unclaimed money. A rural county can start small. A quote and a form still sit between the announcement and a login.",
+  "friendlyWhyItMatters": "A statewide deal is not an account on every desk. OpenAI says the aim is less time on paperwork and faster public services for about 40 million residents. It does not report a result from California. The examples are from other states. In Minnesota, linguists draft translations and still review them, and work that once took weeks can be done in under 48 hours. In North Carolina, a treasurer's office used ChatGPT to look for businesses holding money owed to residents. A small county can start small. A quote and a form still sit between the announcement and a login.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_01_the-50-billion-figure-is-the-journal-s-openai-did-not-confirm-the-miss_e6928d91",
+  "sourceKind": "article",
+  "sourceName": "CNBC",
+  "sourceUrl": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "canonicalUrl": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "The $50 billion figure is the Journal's. OpenAI did not confirm the miss.",
+  "friendlyTitle": "The $50 billion number comes from a newspaper. OpenAI did not confirm it missed its target.",
+  "summary": "CNBC reported on 4 December that the Wall Street Journal said OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below an internal fourth-quarter target, and roughly unchanged from the end of September. CNBC says the company combines subscription revenue with an estimate of what customers would spend over a year at their recent rate of use. A person familiar with the situation told CNBC that broader trend lines remain strong and that internal targets may be volatile.",
+  "friendlySummary": "CNBC reported on 4 December that the Wall Street Journal said OpenAI ended November with about $50 billion in a yearly revenue measure. That was nearly 20% below an internal target for the last three months of the year, and about the same as the end of September. CNBC says the measure mixes subscription money with a guess of what customers would spend over a year at their recent pace. A person familiar with the situation told CNBC that the wider trend still looks strong, and that internal targets can move around.",
+  "whyItMatters": "A reported miss is not a filing, and an annualized estimate is not a completed year of cash. An OpenAI spokesperson told CNBC that 1.2 billion people use ChatGPT every week, that the enterprise revenue run rate doubled in the third quarter, and that ads are scaling. CNBC says those ads, launched in February, reached a $1 billion annualized run rate within 200 days and recently reached $3 billion. In Friday trading CNBC reported the Nasdaq down nearly 2%, CoreWeave down 11%, and Nvidia down more than 7%. The Financial Times, cited by CNBC, said on Tuesday that the latest fundraising target was cut to up to $20 billion at a $1.25 trillion valuation.",
+  "friendlyWhyItMatters": "A news report is not a public filing. A yearly estimate is not cash already collected for a full year. An OpenAI spokesperson told CNBC that 1.2 billion people use ChatGPT every week, that business revenue doubled in the third quarter on a yearly pace, and that ads are growing. CNBC says those ads started in February, hit a $1 billion yearly pace within 200 days, and recently reached $3 billion. On Friday, CNBC reported the Nasdaq down nearly 2%, CoreWeave down 11%, and Nvidia down more than 7%. CNBC also cites the Financial Times, which said on Tuesday that the latest fundraising aim was cut to as much as $20 billion, at a $1.25 trillion valuation.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

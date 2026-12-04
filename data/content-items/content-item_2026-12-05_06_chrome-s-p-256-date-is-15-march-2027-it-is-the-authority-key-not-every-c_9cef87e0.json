@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_06_chrome-s-p-256-date-is-15-march-2027-it-is-the-authority-key-not-every-c_9cef87e0",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "canonicalUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "Chrome's P-256 date is 15 March 2027. It is the authority key, not every certificate.",
+  "friendlyTitle": "Chrome's date for one old lock is 15 March 2027. It is the authority's key, not every certificate.",
+  "summary": "The Chrome Security Team said on 3 December that from 15 March 2027 Chrome intends to stop trusting certification-authority keys that use ECDSA P-256, also called secp256r1. A site whose certificate chain includes such an authority key will need a replacement from an authority that does not use that key, ideally one that meets CNSA 1.0. After the date, Chrome will show a full-page warning to visitors. Chrome says it has already spoken with the authorities that use the affected keys.",
+  "friendlySummary": "The Chrome security team said on 3 December that from 15 March 2027 Chrome plans to stop trusting certificate-authority keys that use ECDSA P-256, also called secp256r1. If your site's certificate chain uses one of those authority keys, you need a new certificate from an authority that does not use that key. Chrome prefers one that meets the CNSA 1.0 standard. After the date, visitors will see a full-page warning. Chrome says it has already told the authorities that use the affected keys.",
+  "whyItMatters": "A full-page warning is a deadline for some sites, not a break of every login on that date. The check is the authority key in the chain, not the leaf by itself. Chrome also urges operators to move their own server keys off ECDSA P-256 and to turn on the hybrid ML-KEM exchange, X25519MLKEM768. It says support for Merkle Tree Certificates is planned for very early 2027, with interoperability tests already running, and that most other major browsers have announced support. A site that does not chain to a P-256 authority key is outside this particular cutoff.",
+  "friendlyWhyItMatters": "A full-page warning is a deadline for some sites. It does not mean every login breaks on that day. The check is the authority's key in the chain, not only the certificate with your site's name. Chrome also asks site owners to move their own server keys off ECDSA P-256, and to turn on a hybrid post-quantum exchange called X25519MLKEM768. It says a newer certificate type is planned for very early 2027, tests are already running, and most other major browsers have said they will support it. A site that does not chain to a P-256 authority key is outside this particular cutoff.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

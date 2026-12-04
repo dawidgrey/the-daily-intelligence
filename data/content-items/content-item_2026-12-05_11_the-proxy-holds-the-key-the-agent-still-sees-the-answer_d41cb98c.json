@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_11_the-proxy-holds-the-key-the-agent-still-sees-the-answer_d41cb98c",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/Infisical/infisical",
+  "canonicalUrl": "https://github.com/Infisical/infisical",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "The proxy holds the key. The agent still sees the answer.",
+  "friendlyTitle": "The proxy holds the key. The agent still sees the answer.",
+  "summary": "GitHub Trending listed Infisical/infisical with 102 stars today and 31,254 stars in total. The README describes an open-source platform for secrets, certificates, privileged access, and AI agent access. Agent Vault sends an agent's request through a proxy that attaches the real credential at the network boundary. The listed guides cover Claude Code, Codex, OpenCode, and agents you build yourself. Sessions are time-bound. Session logs are an encrypted record stored in your own Amazon S3 bucket.",
+  "friendlySummary": "GitHub Trending listed Infisical/infisical with 102 stars today and 31,254 stars in total. The page describes an open-source platform for secrets, certificates, privileged access, and AI agent access. Agent Vault sends an agent's request through a proxy. The proxy attaches the real credential at the network edge. The listed guides cover Claude Code, Codex, OpenCode, and agents you build yourself. A session lasts for a set time. Session logs are an encrypted record stored in your own Amazon S3 bucket.",
+  "whyItMatters": "You can keep a model key off the agent's disk and still let it call the API. The README's claim is that a prompt-injected agent then has no secret to leak. That is not a claim that the agent cannot read the response, or send data out through a tool you already allowed. The repository is MIT, except the ee directories, which need an Infisical license. A local start is Docker Compose, then an account at localhost port 80. The CLI scan covers 140-plus secret types. A honey token alerts when a decoy is used. It does not stop the first read.",
+  "friendlyWhyItMatters": "You can keep a model key off the agent's disk and still let it call the API. The page says a prompt-injected agent then has no secret to leak. That does not mean the agent cannot read the answer, or send data out through a tool you already allowed. The repository is MIT, except the ee folders, which need an Infisical license. A local start is Docker Compose, then an account at localhost port 80. The command-line scan covers more than 140 kinds of secrets. A honey token sends an alert when a decoy is used. It does not stop the first read.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

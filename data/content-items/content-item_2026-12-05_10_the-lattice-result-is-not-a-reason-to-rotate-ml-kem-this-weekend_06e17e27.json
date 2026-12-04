@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_10_the-lattice-result-is-not-a-reason-to-rotate-ml-kem-this-weekend_06e17e27",
+  "sourceKind": "article",
+  "sourceName": "Trail of Bits",
+  "sourceUrl": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+  "canonicalUrl": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "The lattice result is not a reason to rotate ML-KEM this weekend.",
+  "friendlyTitle": "The new lattice result is not a reason to change ML-KEM this weekend.",
+  "summary": "Trail of Bits said on 1 December that Anthropic's quantum algorithms for module lattices do not break lattice-based cryptography, and that no practical attack exists. Its advice for anyone already using ML-KEM, ML-DSA, or FN-DSA is to do nothing now. The claimed improvement applies to power-of-two cyclotomic rings of extremely large degree. Standardized schemes use fixed degrees of 256, 512, or 1024. Trail of Bits says Anthropic's paper states that the attacks are not practical for the parameter sets of ML-KEM and ML-DSA.",
+  "friendlySummary": "Trail of Bits said on 1 December that Anthropic's new quantum methods for a kind of lattice do not break the lattice locks already in use, and that no practical attack exists. If you already use ML-KEM, ML-DSA, or FN-DSA, the advice is to do nothing now. The claimed improvement needs rings of extremely large degree. The standard versions use fixed degrees of 256, 512, or 1024. Trail of Bits says Anthropic's paper states that the attacks are not practical for the settings used by ML-KEM and ML-DSA.",
+  "whyItMatters": "A theoretical result is not a broken login, and a rushed key change can be the larger risk. Trail of Bits says continuing to use these algorithms does not put you at extra risk of a quantum computer reading the data, and that a mistaken rotation is the greater danger. A very conservative estimate it cites puts the new attack above 2^1000 operations, against roughly 2^20 for the best quantum attacks on elliptic curves. The result does not affect RSA, elliptic curves, AES, SHA-2, or Bitcoin. As of the post, NIST had not issued a statement. The practical preparation is still an inventory of where classical cryptography sits, and the ability to change an algorithm later if a standards body says so.",
+  "friendlyWhyItMatters": "A theory paper is not a broken login. A rushed key change can be the bigger risk. Trail of Bits says keeping these algorithms does not add a risk that a quantum computer can read the data today. A mistake while swapping keys is the greater danger. A very cautious estimate it cites puts the new attack above 2 to the power of 1000 operations. The best quantum attacks on elliptic curves are about 2 to the power of 20. The result does not affect RSA, elliptic curves, AES, SHA-2, or Bitcoin. When the post was written, NIST had not issued a statement. The useful preparation is still a list of where the old locks sit, and a way to change the algorithm later if a standards body says to.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_02_qwen4-35b-a3b-is-a-download-the-score-chart-is-qwen-s_dbb2285f",
+  "sourceKind": "product",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/qwen4",
+  "canonicalUrl": "https://huggingface.co/blog/qwen4",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "Qwen4-35B-A3B is a download. The score chart is Qwen's.",
+  "friendlyTitle": "The new Qwen model is a file you can download. The score chart is Qwen's own.",
+  "summary": "Hugging Face said on 4 December that Qwen4-35B-A3B is on the Hub under Apache 2.0, with day-0 support in transformers, llama.cpp, vLLM, SGLang, MLX, and Hugging Face inference. It is a multimodal mixture-of-experts model: about 35 billion main parameters, about 3.8 billion active per token, plus about 20.5 billion per-layer n-gram embedding parameters, about 56 billion in total. It takes text, images, and video, and writes text, with a native 1 million token window. Checkpoints include BF16, FP8, and GGUF.",
+  "friendlySummary": "Hugging Face said on 4 December that Qwen4-35B-A3B is on the Hub under the Apache 2.0 license. It works on day one with common open tools, including transformers, llama.cpp, vLLM, and SGLang. It has about 35 billion main parameters, about 3.8 billion turned on for each token, and about 20.5 billion extra lookup parameters. The total is about 56 billion. It can read text, pictures, and video, and it writes text. The window is 1 million tokens. The files include full precision, FP8, and GGUF.",
+  "whyItMatters": "A download is not a chat app, and a vendor chart is not an independent test. Hugging Face says the benchmark comparison is the Qwen team's, and this post does not add a separate score. Reasoning effort defaults to high, and can be set to xhigh, low, or off. The vision path samples video at 2 frames per second and merges image patches before they reach the text decoder. The active-parameter count is the compute per token, not a promise that a laptop can hold the full weight file.",
+  "friendlyWhyItMatters": "A download is not a chat app you open. A company chart is not a separate test. Hugging Face says the comparison chart comes from the Qwen team. This post does not add its own score. The model thinks at a high setting unless you turn that down or off. For video, it samples 2 frames a second. The 3.8 billion figure is the work per token. It is not a promise that the whole file fits on a laptop.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

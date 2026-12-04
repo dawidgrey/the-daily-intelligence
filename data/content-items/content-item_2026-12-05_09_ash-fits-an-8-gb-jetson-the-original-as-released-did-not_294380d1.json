@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_09_ash-fits-an-8-gb-jetson-the-original-as-released-did-not_294380d1",
+  "sourceKind": "research",
+  "sourceName": "Multiverse Computing",
+  "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "canonicalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "Ash fits an 8 GB Jetson. The original, as released, did not.",
+  "friendlyTitle": "The smaller robot model fits an 8 GB Jetson. The original file, as released, did not.",
+  "summary": "Multiverse Computing published Ash on 4 December, a compressed version of Physical Intelligence's π0.5 robot model. The released π0.5 checkpoint has 3.62 billion parameters and a 7.47 GB weight file. Ash-Droid has 1.51 billion parameters and a 3.02 GB file. Ash-Libero has 1.46 billion and 2.92 GB. On the authors' own runs, Ash-Droid scored 30.8% on MolmoSpaces against 20.5% for the original, and 41.8% on RoboLab against 30.6%. On a Jetson Orin Nano Super with 8 GB, the original did not fit at full precision. Ash-Droid answered in 230 milliseconds.",
+  "friendlySummary": "Multiverse Computing published Ash on 4 December. It is a smaller copy of Physical Intelligence's π0.5 robot model. The original checkpoint has 3.62 billion parameters and a 7.47 GB file. Ash-Droid has 1.51 billion parameters and a 3.02 GB file. Ash-Libero has 1.46 billion and a 2.92 GB file. On the authors' own tests, Ash-Droid scored 30.8% on one home-task bench against 20.5% for the original, and 41.8% on a tabletop bench against 30.6%. On an NVIDIA Jetson Orin Nano Super with 8 GB of memory, the original did not fit at full precision. Ash-Droid answered in 230 milliseconds.",
+  "whyItMatters": "A smaller file that fits on the robot is not a robot you can buy, and the scores are the authors' runs. They say most of the MolmoSpaces gain came from extra training, not from compression: a full-size teacher scored 29.9%, and Ash-Droid matches it at 42% of the size. The 95% interval on the 10-point MolmoSpaces gap is +9.1 to +11.4, and Ash-Droid was ahead on all nine tasks. On a Raspberry Pi 5 with 8 GB, in INT8, the original took 16.9 seconds and Ash-Droid took 7.1 seconds. A decision every few hundred milliseconds is a control loop. A 7-second answer on a Pi is not.",
+  "friendlyWhyItMatters": "A smaller file that fits on the robot is not a robot you can buy. The scores are the authors' own runs. They say most of the gain on the home-task bench came from extra training, not from making the file smaller. A full-size teacher scored 29.9%, and Ash-Droid matches it at 42% of the size. The likely range on that 10-point gap is +9.1 to +11.4, and Ash-Droid was ahead on all nine tasks. On a Raspberry Pi 5 with 8 GB, using smaller numbers, the original took 16.9 seconds and Ash-Droid took 7.1 seconds. A decision every few hundred milliseconds can sit in a control loop. A 7-second answer on a Pi cannot.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}

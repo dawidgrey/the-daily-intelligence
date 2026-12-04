@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-05_12_copilotkit-speaks-ag-ui-1-0-the-svelte-package-that-crashed-was-0-1-0_44e57140",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/CopilotKit/CopilotKit",
+  "canonicalUrl": "https://github.com/CopilotKit/CopilotKit",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-04T20:11:27Z",
+  "createdAtUtc": "2026-12-04T20:11:27Z",
+  "updatedAtUtc": "2026-12-04T20:11:27Z",
+  "title": "CopilotKit speaks AG-UI 1.0. The Svelte package that crashed was 0.1.0.",
+  "friendlyTitle": "CopilotKit speaks AG-UI 1.0. The Svelte package that crashed was version 0.1.0.",
+  "summary": "GitHub Trending listed CopilotKit/CopilotKit among today's TypeScript repositories, with 22 stars on the morning scrape and about 39,100 stars in total. The README describes an open-source frontend for agents: chat, generative UI, shared state, and a pause for a person, in React, Angular, Vue, React Native, Slack, and Teams. It says the stack now speaks AG-UI 1.0 and the A2UI 1.0 spec. The latest release tag on the page is svelte/v0.1.1, dated 3 December. The license is MIT.",
+  "friendlySummary": "GitHub Trending listed CopilotKit/CopilotKit among today's TypeScript repositories, with 22 stars on the morning scrape and about 39,100 stars in total. The page describes an open-source front end for agents: chat, generated interface, shared state, and a pause for a person. It covers React, Angular, Vue, React Native, Slack, and Teams. It says the stack now speaks AG-UI 1.0 and the A2UI 1.0 spec. The latest release tag on the page is svelte/v0.1.1, dated 3 December. The license is MIT.",
+  "whyItMatters": "You can put an agent you already run in front of a user, and make it wait before it acts. The README's starter uses a built-in agent pointed at openai:gpt-6-luna, so the example is not model-free. A commit on 3 December says @copilotkit/svelte 0.1.0 crashed SvelteKit apps that installed it from npm, because the package pointed at TypeScript source. Version 0.1.1 is the fix the repository shipped. Soar, the hosted coworker product, is early access. It is not the MIT tree. A sidebar component is not a finished approval workflow until you wire the pause.",
+  "friendlyWhyItMatters": "You can put an agent you already run in front of a user, and make it wait before it acts. The starter on the page uses a built-in agent pointed at openai:gpt-6-luna, so the example is not free of a model key. A commit on 3 December says the Svelte package at version 0.1.0 crashed SvelteKit apps that installed it from npm, because the package pointed at TypeScript source. Version 0.1.1 is the fix the repository shipped. Soar, the hosted coworker product, is early access. It is not the MIT code. A chat sidebar is not a finished approval step until you wire the pause.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-05"
+  }
+}
