@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_04_meinke-said-one-part-of-one-model-chen-called-that-a-mischaracterization_a37aed59",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "Meinke said one part of one model. Chen called that a mischaracterization.",
+  "friendlyTitle": "Apollo's research head said the review covers one part of one model. OpenAI's research head said that is a misreading.",
+  "summary": "TechCrunch reported on 4 December that Alex Meinke, head of research at Apollo Research, said on X that OpenAI has interpreted the full scope of Apollo's assessment as one part of one model's training. Mark Chen, OpenAI's head of research, replied that this mischaracterized the initial access OpenAI intended to give, and that discussions were still going. Chen said the evaluators had the lab's highest-compute reinforcement-learning run to date, plus documentation, sampling access to checkpoints, all training transcripts, access to monitors, and staff. He said Apollo can request more. Chen confirmed a description of that \"one part\" as the entire reinforcement-learning lineage of the next frontier model.",
+  "friendlySummary": "TechCrunch reported on 4 December that Alex Meinke, head of research at Apollo Research, said on X that OpenAI has treated the whole review as one part of one model's training. Mark Chen, OpenAI's head of research, replied that this misread the access OpenAI meant to give at the start, and that talks were still going. Chen said the reviewers had the lab's biggest reinforcement-learning run so far, plus documents, samples of checkpoints, all training transcripts, access to monitors, and staff. He said Apollo can ask for more. Chen confirmed a description of that \"one part\" as the whole reinforcement-learning line of the next frontier model.",
+  "whyItMatters": "A public disagreement is not a finished evaluation, and access to one training run is not access to every model. Apollo's own 16 November announcement of the four-month, six-person pilot already said the terms fell short of its principles for a credible embedded evaluation. OpenAI may withhold in-scope material for security, intellectual property, or technical reasons, must give written reasons, and may redact confidential evidence in the public report. It may not redact a verdict merely because a finding is unfavorable. Nightingale wrote that the access, as that group understands it, is not enough to assess the claims scoped for Apollo. TechCrunch said Apollo did not answer its questions, and that OpenAI had not specified what Meinke mischaracterized.",
+  "friendlyWhyItMatters": "A public argument is not a finished review. Access to one training run is not access to every model. Apollo's own 16 November announcement of the four-month, six-person pilot already said the terms fell short of its own rules for a review outsiders can trust. OpenAI may hold back some in-scope material for security, intellectual property, or technical reasons. It must give written reasons. It may black out confidential evidence in the public report. It may not black out a verdict just because the finding is unfavorable. Another group, Nightingale, wrote that the access, as they understand it, is not enough to test the claims Apollo was asked to assess. TechCrunch said Apollo did not answer its questions, and that OpenAI had not said what Meinke got wrong.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}

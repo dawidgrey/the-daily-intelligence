@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_10_45-percent-is-standardized-tasks-29-percent-is-judgement-both-figures-ar_60a4a409",
+  "sourceKind": "article",
+  "sourceName": "World Economic Forum",
+  "sourceUrl": "https://www.weforum.org/stories/artificial-intelligence/ai-impact-on-junior-roles-cutting-entry-level-jobs-false-economy/",
+  "canonicalUrl": "https://www.weforum.org/stories/artificial-intelligence/ai-impact-on-junior-roles-cutting-entry-level-jobs-false-economy/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "45 percent is standardized tasks. 29 percent is judgement. Both figures are one survey.",
+  "friendlyTitle": "45 percent is for routine tasks. 29 percent is for judgement. Both numbers come from one survey.",
+  "summary": "A World Economic Forum article published 3 December argues that cutting junior roles because AI can do routine drafts is a false economy. The author's cited survey asked 1,435 German managers in the information economy and manufacturing whether they would use AI instead of hiring a junior. For standardized tasks, 45 percent said they were likely to choose AI, and the share was higher at firms in economic difficulty. For complex tasks that need judgement and independent problem-solving, the share was 29 percent.",
+  "friendlySummary": "A World Economic Forum article published 3 December argues that cutting junior jobs because AI can do routine drafts is a false saving. The author's survey asked 1,435 German managers in information work and manufacturing whether they would use AI instead of hiring a junior. For standard tasks, 45 percent said they were likely to choose AI. The share was higher at firms in trouble. For harder tasks that need judgement and independent problem-solving, the share was 29 percent.",
+  "whyItMatters": "A manager's stated preference is not a hiring record, and a German sample is not a global rate. The article also says the drop in junior hiring began before generative AI, and that other studies, not this survey, are the source for the claim that juniors are a shrinking share of new hires. Its practical point is the pipeline: if the first drafts move to a model, the firm still has to decide who learns the judgement the model does not have. The piece is one author's argument, not a Forum forecast.",
+  "friendlyWhyItMatters": "What a manager says they would do is not a hiring record. A German sample is not a world rate. The article also says the drop in junior hiring started before generative AI. Other studies, not this survey, are the source for the claim that juniors are a smaller share of new hires. The practical point is the pipeline. If a model writes the first draft, the firm still has to decide who learns the judgement the model does not have. This is one author's argument, not a forecast from the Forum.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}

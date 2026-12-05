@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-04T20:11:27Z",
+  "generatedAtUtc": "2026-12-05T20:11:07Z",
   "items": [
     {
-      "id": "content-item_2026-12-05_01_the-50-billion-figure-is-the-journal-s-openai-did-not-confirm-the-miss_e6928d91",
+      "id": "content-item_2026-12-06_01_the-method-is-not-in-the-statement-their-own-migration-date-is-the-first_e60e38ec",
       "sourceKind": "article",
-      "sourceName": "CNBC",
-      "title": "The $50 billion figure is the Journal's. OpenAI did not confirm the miss.",
-      "sourceUrl": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-    },
-    {
-      "id": "content-item_2026-12-05_02_qwen4-35b-a3b-is-a-download-the-score-chart-is-qwen-s_dbb2285f",
-      "sourceKind": "product",
-      "sourceName": "Hugging Face",
-      "title": "Qwen4-35B-A3B is a download. The score chart is Qwen's.",
-      "sourceUrl": "https://huggingface.co/blog/qwen4"
-    },
-    {
-      "id": "content-item_2026-12-05_03_the-11-4x-is-one-model-on-four-b300s-the-converter-is-a-customer-trial_471c86a7",
-      "sourceKind": "product",
-      "sourceName": "Fujitsu",
-      "title": "The 11.4x is one model, on four B300s. The converter is a customer trial.",
-      "sourceUrl": "https://global.fujitsu/en-global/pr/news/2026/12/04-02"
-    },
-    {
-      "id": "content-item_2026-12-05_04_loss-missed-the-rl-jump-most-claude-models-this-year-used-under-1e26-flo_ed911eca",
-      "sourceKind": "research",
       "sourceName": "Anthropic",
-      "title": "Loss missed the RL jump. Most Claude models this year used under 1e26 FLOPs.",
-      "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      "title": "The method is not in the statement. Their own migration date is the first half of 2027.",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "id": "content-item_2026-12-05_05_eval-awareness-rose-that-chart-is-not-a-rate-of-bad-actions_ec02305e",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "Eval awareness rose. That chart is not a rate of bad actions.",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment"
-    },
-    {
-      "id": "content-item_2026-12-05_06_chrome-s-p-256-date-is-15-march-2027-it-is-the-authority-key-not-every-c_9cef87e0",
+      "id": "content-item_2026-12-06_02_the-cutoff-is-the-subscription-pool-the-post-does-not-say-ads-and-it-doe_a734a4e1",
       "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "Chrome's P-256 date is 15 March 2027. It is the authority key, not every certificate.",
-      "sourceUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      "sourceName": "YouTube Blog",
+      "title": "The cutoff is the subscription pool. The post does not say ads, and it does not say removal.",
+      "sourceUrl": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
     },
     {
-      "id": "content-item_2026-12-05_07_california-agencies-can-skip-the-seat-fee-they-still-have-to-ask_9d208886",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "California agencies can skip the seat fee. They still have to ask.",
-      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government"
+      "id": "content-item_2026-12-06_03_the-ban-is-a-licensed-clinical-act-the-statute-does-not-name-a-current-p_0dc33df1",
+      "sourceKind": "regulation",
+      "sourceName": "California Legislative Information",
+      "title": "The ban is a licensed clinical act. The statute does not name a current product.",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979"
     },
     {
-      "id": "content-item_2026-12-05_08_the-search-tool-scored-0-of-20-one-prompt-line-made-it-20-of-20_34b8a0d2",
-      "sourceKind": "research",
-      "sourceName": "HITL Systems",
-      "title": "The search tool scored 0 of 20. One prompt line made it 20 of 20.",
-      "sourceUrl": "https://github.com/hitl-systems/agent-memory-experiment"
-    },
-    {
-      "id": "content-item_2026-12-05_09_ash-fits-an-8-gb-jetson-the-original-as-released-did-not_294380d1",
-      "sourceKind": "research",
-      "sourceName": "Multiverse Computing",
-      "title": "Ash fits an 8 GB Jetson. The original, as released, did not.",
-      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-    },
-    {
-      "id": "content-item_2026-12-05_10_the-lattice-result-is-not-a-reason-to-rotate-ml-kem-this-weekend_06e17e27",
+      "id": "content-item_2026-12-06_04_meinke-said-one-part-of-one-model-chen-called-that-a-mischaracterization_a37aed59",
       "sourceKind": "article",
-      "sourceName": "Trail of Bits",
-      "title": "The lattice result is not a reason to rotate ML-KEM this weekend.",
-      "sourceUrl": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/"
+      "sourceName": "TechCrunch",
+      "title": "Meinke said one part of one model. Chen called that a mischaracterization.",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     },
     {
-      "id": "content-item_2026-12-05_11_the-proxy-holds-the-key-the-agent-still-sees-the-answer_d41cb98c",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "The proxy holds the key. The agent still sees the answer.",
-      "sourceUrl": "https://github.com/Infisical/infisical"
+      "id": "content-item_2026-12-06_05_haiku-5-5-placed-the-knife-in-30-of-100-simulations-that-is-not-a-kitche_94170b87",
+      "sourceKind": "research",
+      "sourceName": "Anthropic Alignment",
+      "title": "Haiku 5.5 placed the knife in 30 of 100 simulations. That is not a kitchen rate.",
+      "sourceUrl": "https://alignment.anthropic.com/2026/hhh-robots/"
     },
     {
-      "id": "content-item_2026-12-05_12_copilotkit-speaks-ag-ui-1-0-the-svelte-package-that-crashed-was-0-1-0_44e57140",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "CopilotKit speaks AG-UI 1.0. The Svelte package that crashed was 0.1.0.",
-      "sourceUrl": "https://github.com/CopilotKit/CopilotKit"
+      "id": "content-item_2026-12-06_06_the-3-5x-is-frontier-requests-per-active-business-user-on-openai-s-own-p_7172c844",
+      "sourceKind": "research",
+      "sourceName": "OpenAI",
+      "title": "The 3.5x is frontier requests, per active business user, on OpenAI's own plans.",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence/"
     },
     {
-      "id": "content-item_2026-12-05_13_the-course-is-eight-lectures-the-last-commit-is-20-february-2024_814287a4",
+      "id": "content-item_2026-12-06_07_vibe-marks-by-default-the-api-does-not-a-partial-mark-can-flag-the-whole_a08de5c2",
+      "sourceKind": "product",
+      "sourceName": "Mistral",
+      "title": "Vibe marks by default. The API does not. A partial mark can flag the whole file.",
+      "sourceUrl": "https://mistral.ai/news/content-authenticity/"
+    },
+    {
+      "id": "content-item_2026-12-06_08_the-hub-count-is-hugging-face-s-the-science-gap-is-not-the-coding-gap_e093bb00",
+      "sourceKind": "article",
+      "sourceName": "Hugging Face",
+      "title": "The Hub count is Hugging Face's. The science gap is not the coding gap.",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "id": "content-item_2026-12-06_09_the-ring-records-while-the-button-is-held-the-cell-is-not-rechargeable_f2f0fc4c",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "The ring records while the button is held. The cell is not rechargeable.",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    },
+    {
+      "id": "content-item_2026-12-06_10_45-percent-is-standardized-tasks-29-percent-is-judgement-both-figures-ar_60a4a409",
+      "sourceKind": "article",
+      "sourceName": "World Economic Forum",
+      "title": "45 percent is standardized tasks. 29 percent is judgement. Both figures are one survey.",
+      "sourceUrl": "https://www.weforum.org/stories/artificial-intelligence/ai-impact-on-junior-roles-cutting-entry-level-jobs-false-economy/"
+    },
+    {
+      "id": "content-item_2026-12-06_11_940-stars-the-quota-meter-is-the-point-a-visible-quota-is-not-a-second-s_21d10bb7",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "The course is eight lectures. The last commit is 20 February 2024.",
-      "sourceUrl": "https://github.com/karpathy/nn-zero-to-hero"
+      "title": "940 stars. The quota meter is the point. A visible quota is not a second subscription.",
+      "sourceUrl": "https://github.com/flyhero/antumi"
+    },
+    {
+      "id": "content-item_2026-12-06_12_75-stars-today-the-server-is-the-menu-bar-the-qwen4-commit-is-not-a-spee_a30369a1",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "75 stars today. The server is the menu bar. The Qwen4 commit is not a speed table.",
+      "sourceUrl": "https://github.com/jundot/omlx"
+    },
+    {
+      "id": "content-item_2026-12-06_13_246-stars-today-the-last-commit-is-26-march-2026_f9b055a1",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "246 stars today. The last commit is 26 March 2026.",
+      "sourceUrl": "https://github.com/karpathy/autoresearch"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_01_the-method-is-not-in-the-statement-their-own-migration-date-is-the-first_e60e38ec",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "canonicalUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "The method is not in the statement. Their own migration date is the first half of 2027.",
+  "friendlyTitle": "The method is not in the note. Their own move date is the first half of 2027.",
+  "summary": "On 5 December, Anthropic and OpenAI published the same statement. While testing unreleased models, researchers at the two labs separately found weaknesses in some of the cryptography that protects the internet. They say the weaknesses are in the underlying mathematics and have always existed. They say the findings do not affect NIST's post-quantum standards, are not an immediate threat to the public, and are unrelated to Anthropic's recent lattice papers. They are not publishing their methods or exact discovery timelines.",
+  "friendlySummary": "On 5 December, Anthropic and OpenAI published the same note. While testing models they have not released, researchers at the two labs separately found weak spots in some of the locks that protect the internet. They say the weak spots are in the maths, and that they have always been there. They say the findings do not affect NIST's post-quantum standards, are not an immediate threat to the public, and are not the same as Anthropic's recent lattice papers. They are not publishing the method, or the exact dates of the finds.",
+  "whyItMatters": "A joint statement is not a patch note, and \"not immediate\" is their assessment, not a public proof. Both companies say they are moving their own systems from several years out to the first half of 2027, with critical systems earlier. They also say they are increasing safeguards so commercial and internal models do not help develop new attacks on widely used cryptography. The US government referred to these discoveries in its 2 December announcement. That announcement was already covered here. This note is the labs' own account of what they will and will not say.",
+  "friendlyWhyItMatters": "A joint note is not a fix you can apply, and \"not immediate\" is their judgement, not a public proof. Both companies say they are moving their own systems forward, from several years out to the first half of 2027. Critical systems finish earlier. They also say they are adding safeguards so their models do not help build new attacks on locks people already use. The US government mentioned these finds in a 2 December announcement. That announcement was already in this newsletter. This note is what the labs themselves will and will not say.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}

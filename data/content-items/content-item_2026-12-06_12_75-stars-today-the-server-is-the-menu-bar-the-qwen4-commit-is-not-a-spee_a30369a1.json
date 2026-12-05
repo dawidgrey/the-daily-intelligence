@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_12_75-stars-today-the-server-is-the-menu-bar-the-qwen4-commit-is-not-a-spee_a30369a1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/jundot/omlx",
+  "canonicalUrl": "https://github.com/jundot/omlx",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "75 stars today. The server is the menu bar. The Qwen4 commit is not a speed table.",
+  "friendlyTitle": "75 new stars today. It runs from the Mac menu bar. The new Qwen4 commit is not a speed chart.",
+  "summary": "omlx is first on GitHub's Python trending page today, with 24,387 stars and 75 new stars. It is an Apache-2.0 inference server for Apple Silicon, run from the macOS menu bar, with continuous batching and an SSD cache. Release 0.8.5 is dated 4 December. A commit on 5 December changes decode, speculative verify, and prefill for Qwen4-35B-A3B.",
+  "friendlySummary": "omlx is first on GitHub's Python trending page today. It has 24,387 stars and 75 new stars. It is a free inference server for Apple Silicon, run from the Mac menu bar, with continuous batching and a cache on the SSD. The licence is Apache-2.0. Release 0.8.5 is dated 4 December. A commit on 5 December changes how it runs Qwen4-35B-A3B.",
+  "whyItMatters": "The README says any OpenAI-compatible client can use http://localhost:8000/v1, and that the server also speaks an Anthropic-shaped API, including vision inputs. That is the practical use: point a local app at the Mac instead of a hosted endpoint. The 5 December Qwen4 commit is a code change. It is not a published speed comparison, and it does not say the full weight file fits in every Mac.",
+  "friendlyWhyItMatters": "The README says any app that speaks the OpenAI API can use http://localhost:8000/v1. It also says the server speaks an Anthropic-shaped API, including pictures. The practical use is to point a local app at the Mac instead of a hosted service. The 5 December Qwen4 commit is a code change. It is not a published speed chart, and it does not say the whole model file fits in every Mac.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}

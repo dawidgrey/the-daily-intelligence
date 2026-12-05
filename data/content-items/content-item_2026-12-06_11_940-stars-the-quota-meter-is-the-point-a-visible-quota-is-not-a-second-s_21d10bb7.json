@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_11_940-stars-the-quota-meter-is-the-point-a-visible-quota-is-not-a-second-s_21d10bb7",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/flyhero/antumi",
+  "canonicalUrl": "https://github.com/flyhero/antumi",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "940 stars. The quota meter is the point. A visible quota is not a second subscription.",
+  "friendlyTitle": "940 stars. The point is a meter for your plan. A visible limit is not a second subscription.",
+  "summary": "Antumi is on today's GitHub trending TypeScript list. The repository page shows 940 stars and 133 forks. It is an Apache-2.0 desktop workbench for Claude Code, Codex, Cursor, and other agents. The project description says it shows the quota, keeps a task going when that quota runs out, runs tasks in parallel, and lets agents delegate. The latest release, v0.22.4, is dated 3 December. A commit on 5 December puts a message sent while an agent is working straight into the queue.",
+  "friendlySummary": "Antumi is on today's GitHub trending TypeScript list. The repository page shows 940 stars and 133 forks. It is a free desktop workbench for Claude Code, Codex, Cursor, and other agents. The licence is Apache-2.0. The project says it shows your quota, keeps a task going when that quota runs out, runs tasks in parallel, and lets agents hand work to each other. The latest release, v0.22.4, is dated 3 December. A commit on 5 December puts a message you send while an agent is working straight into the queue.",
+  "whyItMatters": "Use it when you already pay for more than one coding agent and want one window for the quota, the queue, and parallel tasks, instead of a new model. Seeing the quota is not the same as adding capacity. When a plan runs out, the app's claim is that work can move to another connected agent. That handoff still depends on the second account you already have. 940 stars is a small project next to the other two repos in this issue.",
+  "friendlyWhyItMatters": "Use it when you already pay for more than one coding agent and want one window for the limit, the queue, and parallel tasks. It is not a new model. Seeing the limit is not the same as getting more use. When one plan runs out, the app's claim is that the work can move to another agent you already connected. That still depends on the second account. 940 stars is a small project next to the other two repos in this issue.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}

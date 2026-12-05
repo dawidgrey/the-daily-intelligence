@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_03_the-ban-is-a-licensed-clinical-act-the-statute-does-not-name-a-current-p_0dc33df1",
+  "sourceKind": "regulation",
+  "sourceName": "California Legislative Information",
+  "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+  "canonicalUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "The ban is a licensed clinical act. The statute does not name a current product.",
+  "friendlyTitle": "The ban is a clinical job that needs a licence. The law does not name a current product.",
+  "summary": "Assembly Bill 1979, Chapter 854, was approved by the governor and filed with the secretary of state on 30 September 2026. It requires a health facility, clinic, physician's office, or group-practice office to take reasonable steps so a licensed professional can still exercise independent judgment when care is informed by a clinical decision support system. It prohibits using a tool that includes artificial intelligence to independently perform a clinical function the law requires a licensed person to perform, or to direct unlicensed staff in that kind of function. Documentation and messages that do not apply professional judgment, including automated updates about a health record, are outside that prohibition. A business that offers a health-care chatbot for managing a person's information, or for diagnosis, treatment, or management of a condition, is treated as a health-care provider under the state's medical-privacy law.",
+  "friendlySummary": "California's Assembly Bill 1979 was signed and filed on 30 September 2026. It tells a hospital, clinic, doctor's office, or group practice to take reasonable steps so a licensed professional can still use their own judgement when a clinical support tool informs the care. It bans using an AI tool to do, on its own, a clinical job the law says a licensed person must do. It also bans using that tool to direct unlicensed staff in that kind of job. Notes and messages that do not use professional judgement, including automatic updates about a health record, are outside that ban. A business that offers a health-care chatbot for managing a person's information, or for diagnosis, treatment, or managing a condition, is treated as a health-care provider under the state's medical-privacy law.",
+  "whyItMatters": "A ban on an independent licensed act is not a ban on every alert, note, or suggestion. Governing reported on 13 October that the law takes effect on 1 January, and that neither the author's office nor the nurses' union that sponsored the bill gave an example of a current use it would stop. The chaptered text is not an urgency statute, and it does not print its own start date. A physician who violates the section is subject to the Medical Board of California or the Osteopathic Medical Board. A licensing board may seek an injunction if the violation is unlicensed practice.",
+  "friendlyWhyItMatters": "A ban on doing a licensed job alone is not a ban on every alert, note, or suggestion. Governing reported on 13 October that the law takes effect on 1 January, and that neither the author's office nor the nurses' union that backed the bill gave an example of a current use it would stop. The signed text is not an emergency law, and it does not print its own start date. A doctor who breaks the rule is subject to the state medical board. A licensing board may ask a court to stop a use if it amounts to practising without a licence.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}

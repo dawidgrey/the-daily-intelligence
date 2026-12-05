@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-06",
+  "slug": "2026-12-06",
+  "status": "published",
+  "publicationDateUtc": "2026-12-05T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The method is not published. The cutoff is the subscription pool. The line is a licensed clinical act.",
+  "friendlyHeader": "The labs will not publish the method. YouTube's new rule is about subscription money. California's line is a job that needs a licence.",
+  "summary": "Today's brief is for people who already use AI and want the limit, not the slogan. Anthropic and OpenAI say unreleased models found weaknesses in some internet cryptography. They are not publishing the method. If you put music on YouTube, the new money rule is the subscription pool for tracks that are fully AI, not a removal and not an ad cut. If you work in a California clinic, the statute draws the line at a licensed clinical act.",
+  "friendlySummary": "This issue is for people who already use AI and want the limit, not the slogan. Anthropic and OpenAI say unreleased models found weak spots in some of the locks that protect the internet. They are not publishing how. If you put music on YouTube, the new rule is about subscription money for songs that are fully made by AI. It is not a ban, and it is not an ad cut. If you work in a California clinic, the new law draws a line at a clinical job that the law says a licensed person must do.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-06_01_the-method-is-not-in-the-statement-their-own-migration-date-is-the-first_e60e38ec",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_02_the-cutoff-is-the-subscription-pool-the-post-does-not-say-ads-and-it-doe_a734a4e1",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_03_the-ban-is-a-licensed-clinical-act-the-statute-does-not-name-a-current-p_0dc33df1",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_04_meinke-said-one-part-of-one-model-chen-called-that-a-mischaracterization_a37aed59",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_05_haiku-5-5-placed-the-knife-in-30-of-100-simulations-that-is-not-a-kitche_94170b87",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_06_the-3-5x-is-frontier-requests-per-active-business-user-on-openai-s-own-p_7172c844",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_07_vibe-marks-by-default-the-api-does-not-a-partial-mark-can-flag-the-whole_a08de5c2",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_08_the-hub-count-is-hugging-face-s-the-science-gap-is-not-the-coding-gap_e093bb00",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_09_the-ring-records-while-the-button-is-held-the-cell-is-not-rechargeable_f2f0fc4c",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_10_45-percent-is-standardized-tasks-29-percent-is-judgement-both-figures-ar_60a4a409",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_11_940-stars-the-quota-meter-is-the-point-a-visible-quota-is-not-a-second-s_21d10bb7",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_12_75-stars-today-the-server-is-the-menu-bar-the-qwen4-commit-is-not-a-spee_a30369a1",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-06_13_246-stars-today-the-last-commit-is-26-march-2026_f9b055a1",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-06.json",
+    "itemCount": 13
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-06_13_246-stars-today-the-last-commit-is-26-march-2026_f9b055a1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/karpathy/autoresearch",
+  "canonicalUrl": "https://github.com/karpathy/autoresearch",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-05T20:11:07Z",
+  "createdAtUtc": "2026-12-05T20:11:07Z",
+  "updatedAtUtc": "2026-12-05T20:11:07Z",
+  "title": "246 stars today. The last commit is 26 March 2026.",
+  "friendlyTitle": "246 new stars today. The last commit is 26 March 2026.",
+  "summary": "Andrej Karpathy's autoresearch is on GitHub's Python trending page today, with 101,372 stars, 13,878 forks, and 246 new stars. An agent edits one file, train.py, trains for a fixed five minutes, and keeps the change only if validation bits per byte improve. The human edits program.md, the instruction file, not the training loop. The latest commit on the repository page is 26 March 2026.",
+  "friendlySummary": "Andrej Karpathy's autoresearch is on GitHub's Python trending page today. It has 101,372 stars, 13,878 forks, and 246 new stars. An agent edits one file, train.py, trains for a fixed five minutes, and keeps the change only if a validation score gets better. The person edits program.md, the instruction file, not the training loop. The latest commit on the repository page is 26 March 2026.",
+  "whyItMatters": "Use it as a small, reviewable loop for overnight experiments on one NVIDIA GPU, not as a current research release. The README says it was tested on an H100, needs Python 3.10 or newer and uv, and that a smaller machine should lower the sequence length and the model depth before expecting the same run to fit. Trending today is not a new tag. The licence is MIT.",
+  "friendlyWhyItMatters": "Use it as a small loop you can review, for overnight experiments on one NVIDIA graphics card. It is not a new release. The README says it was tested on an H100, needs Python 3.10 or newer, and that a smaller machine should shorten the sequence and make the model shallower before expecting the same run to fit. Trending today is not a new version. The licence is MIT.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-06"
+  }
+}
