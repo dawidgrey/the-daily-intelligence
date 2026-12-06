@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_04_the-new-instruction-keeps-the-cache-it-is-a-preview-and-only-on-gemini-4_cc1f9018",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "canonicalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "The new instruction keeps the cache. It is a preview, and only on Gemini 4.",
+  "friendlyTitle": "The new instruction keeps the saved prompt. It is a preview, and only on Gemini 4.",
+  "summary": "On 3 December, Google said the Gemini Interactions API can take a system_input step in the middle of a conversation. That step can add a new system instruction, or add and remove function tools, without rewriting the top-level system instruction the prompt cache depends on. A newer instruction wins when it conflicts with an earlier one. Rules on different topics stay in force together. Only function tools can be added or removed this way. MCP server tools cannot.",
+  "friendlySummary": "On 3 December, Google said the Gemini API can take a new system instruction in the middle of a chat. That step can also add or remove function tools, without rewriting the original instruction that the saved prompt depends on. A newer instruction wins when it conflicts with an older one. Rules about different topics stay in force together. Only function tools can be added or removed this way. MCP server tools cannot.",
+  "whyItMatters": "A long agent session no longer has to choose between a stale rule and a full re-read of the history. Google says there is no separate fee. The new step is billed as ordinary input tokens, and earlier turns can still use cached rates. It is a public preview on Gemini 4 models, through the v1beta Interactions API. Enterprise Agent Platform support is not in this post. Google also says the application must still authorize every function call. A system instruction is not a permission.",
+  "friendlyWhyItMatters": "A long agent session no longer has to choose between an old rule and paying to reread the whole chat. Google says there is no separate fee. The new step is billed like normal input, and earlier turns can still use the cheaper saved-prompt rate. It is a public preview on Gemini 4 models. The enterprise platform is not included in this post. Google also says your app must still approve every function call. An instruction to the model is not a permission.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

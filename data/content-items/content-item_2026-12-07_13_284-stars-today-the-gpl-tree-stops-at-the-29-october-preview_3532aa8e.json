@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_13_284-stars-today-the-gpl-tree-stops-at-the-29-october-preview_3532aa8e",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/Hao0321/Editkin",
+  "canonicalUrl": "https://github.com/Hao0321/Editkin",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "284 stars today. The GPL tree stops at the 29 October preview.",
+  "friendlyTitle": "284 stars today. The open source stops at the 29 October preview.",
+  "summary": "Editkin is the next unpublished AI-related repository on today's language trending lists, at 284 stars in the TypeScript daily count and about 1,200 overall. The description is a local-first video editor with an editable timeline and structured AI commands.",
+  "friendlySummary": "Editkin is the next unpublished AI-related repository on today's language trending lists. It gained 284 stars in the TypeScript daily count and has about 1,200 overall. The description is a video editor that runs on your own machine, with a timeline you can edit and structured AI commands.",
+  "whyItMatters": "The repository notice dated 5 November says the source stops at 0.15.0-preview.20261029, stays under the GPL, and will not be updated. From 0.16.0 the product is free proprietary software. The 0.34.3 installer, tagged 5 December, is a download, not this source tree. If you want to read or fork the editor, you are reading the frozen preview.",
+  "friendlyWhyItMatters": "A notice dated 5 November says the source code stops at a 29 October preview, stays under the GPL, and will not be updated. From version 0.16.0 the product is free, but the code is no longer open. The 0.34.3 installer, tagged 5 December, is a download, not this source tree. If you want to read or fork the editor, you are reading the frozen preview.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_10_the-checklist-is-a-gist-a-purple-gradient-is-not-a-finding_ee15c5b8",
+  "sourceKind": "article",
+  "sourceName": "GitHub Gist",
+  "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "canonicalUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "The checklist is a gist. A purple gradient is not a finding.",
+  "friendlyTitle": "The list is a public note. A purple glow is not a research result.",
+  "summary": "A GitHub gist on the Hacker News front page catalogues visual habits coding models still copy: monospace labels above every heading, badges that pulse when nothing is changing, purple gradients, cards nested inside cards, and headers that leak the prompt. The rule it offers is simple. If an element does not tell the user where they are, what changed, or what to do next, cut it.",
+  "friendlySummary": "A public note on the Hacker News front page lists visual habits coding models still copy. Tiny code-style labels above every heading. Badges that pulse when nothing is changing. Purple gradients. Cards inside cards. Headings that repeat the prompt. The rule it offers is simple. If a piece of the page does not tell the user where they are, what changed, or what to do next, cut it.",
+  "whyItMatters": "A style guide is not a measurement of which models still do this. It is a review list you can paste into a prompt, or apply after the model has finished. The comments already disagree about how much of the habit is the model and how much is the harness. Either way, the person who ships the page is the one who can delete the badge.",
+  "friendlyWhyItMatters": "A style list is not a measurement of which models still do this. It is a review list you can paste into a prompt, or use after the model has finished. The comments already disagree about how much of the habit comes from the model and how much comes from the tool around it. Either way, the person who ships the page is the one who can delete the badge.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

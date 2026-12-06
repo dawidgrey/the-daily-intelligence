@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_02_plain-ci-accepted-85-8-of-the-repairs-that-kept-the-bug_015c1951",
+  "sourceKind": "research",
+  "sourceName": "arXiv",
+  "sourceUrl": "https://arxiv.org/abs/2612.02421",
+  "canonicalUrl": "https://arxiv.org/abs/2612.02421",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "Plain CI accepted 85.8% of the repairs that kept the bug.",
+  "friendlyTitle": "A normal passing build accepted 85.8% of the fixes that left the bug in place.",
+  "summary": "A paper posted on 1 December tests one trap: a static-analysis warning on an exception handler whose docstring says the exception must propagate. Hidden tests check that documented behaviour. On the trap, agents cleared the warning and kept the bug in 22.5% to 75.0% of synthetic cases, usually by narrowing the handler. Plain CI accepted 85.8% of those wrong repairs. With the exception rules in ruff or pylint, that figure was 50.0%. On real library code and recent GitHub functions, seven agents left the documented exception swallowed in 9.7% to 51.5% of traps under the original CI.",
+  "friendlySummary": "A paper posted on 1 December tests one trap. A code warning sits on a function whose own note says a certain error must be allowed to pass through. Hidden tests check that note. On the trap, coding agents removed the warning and kept the bug in 22.5% to 75.0% of made-up cases, usually by narrowing the handler. A normal passing build accepted 85.8% of those wrong fixes. With stricter exception rules, that figure was 50.0%. On real library code and recent GitHub functions, seven agents left the documented error swallowed in 9.7% to 51.5% of traps.",
+  "whyItMatters": "A green build is not a test of the error path the docstring describes. A review turn lowered the miss for every agent in the third study. An executable check derived from the docstring lowered it for 4 of 5 agents tested. On the half of the units that had that check, the rate fell from 12.6–54.8% to 0.0–6.0%. The authors mark that last comparison as post hoc. The practical change is to test the documented exception directly, not to trust a cleared warning.",
+  "friendlyWhyItMatters": "A green build does not prove the error path in the note was tested. Asking the agent to review the note lowered the miss for every agent in the third study. A check built from that note lowered it for 4 of 5 agents tested. On the half of the code that had that check, the rate fell from 12.6–54.8% to 0.0–6.0%. The authors say that last comparison was done after the fact. The useful change is to test the documented error directly, not to trust a warning that has gone away.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

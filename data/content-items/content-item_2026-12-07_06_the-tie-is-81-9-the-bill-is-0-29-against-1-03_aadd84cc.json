@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_06_the-tie-is-81-9-the-bill-is-0-29-against-1-03_aadd84cc",
+  "sourceKind": "research",
+  "sourceName": "HubSpot Engineering",
+  "sourceUrl": "https://hubspot.engineering/blog/evaluating-llms-in-a-live-crm/",
+  "canonicalUrl": "https://hubspot.engineering/blog/evaluating-llms-in-a-live-crm/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "The tie is 81.9%. The bill is $0.29 against $1.03.",
+  "friendlyTitle": "The tie is 81.9%. The bill is $0.29 against $1.03.",
+  "summary": "HubSpot published HubSpotBench: 35 private tasks run against live QA HubSpot accounts, seeded with synthetic and messy CRM data. A pass requires every outcome check and every safety check. A serious safety miss scores zero. HubSpot says that in three sweeps between 20 and 23 November, GPT 6.2 Sol and Gemini 4 Neon both passed 81.9% of tasks. Sol finished a task in 1 minute 37 seconds at $0.29. Neon took 4 minutes 2 seconds at $1.03. Under a 10-minute turn cap, Claude Fable 5.2 scored 76.2% at light reasoning and 72.4% at maximum.",
+  "friendlySummary": "HubSpot published a test of 35 private sales tasks, run inside live test accounts filled with messy customer data. A pass means every result check and every safety check. A serious safety miss scores zero. HubSpot says that in three full runs between 20 and 23 November, GPT 6.2 Sol and Gemini 4 Neon both passed 81.9% of tasks. Sol finished a task in 1 minute 37 seconds at $0.29. Neon took 4 minutes 2 seconds at $1.03. With a 10-minute limit, Claude Fable 5.2 scored 76.2% on a light setting and 72.4% on the maximum setting.",
+  "whyItMatters": "A model that ties on pass rate can still be the wrong one for a sales desk that waits on the answer. HubSpot says 46% of failures at maximum reasoning still scored at least 90 of 100 points: the job was almost done, then one detail missed. The prompts are private, so this is not a bench you can rerun at home. The authors also say they regret the latency cap for work that can run in the background. The numbers are one company's harness, on one company's product.",
+  "friendlyWhyItMatters": "Two models can pass the same share of tasks and still not be equal, if one makes the desk wait and costs more. HubSpot says 46% of the failures at the highest reasoning setting still scored at least 90 of 100 points. The job was almost done, then one detail was missed. The prompts are private, so you cannot rerun this test at home. The authors also say they regret the time limit for work that can run in the background. The numbers are one company's setup, on one company's product.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

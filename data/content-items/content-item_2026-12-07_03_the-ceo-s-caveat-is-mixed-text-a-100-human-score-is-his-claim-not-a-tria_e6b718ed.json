@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_03_the-ceo-s-caveat-is-mixed-text-a-100-human-score-is-his-claim-not-a-tria_e6b718ed",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "credit": "Max Spero (@max_spero_)",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "The CEO's caveat is mixed text. A 100% human score is his claim, not a trial.",
+  "friendlyTitle": "The boss's warning is about mixed text. A 100% human score is his claim, not a published test.",
+  "summary": "TechCrunch reported on 6 December that Pangram CEO Max Spero wrote on X that people should not treat the detector as infallible. He said the company is highly confident that text written with no AI at all will score 100% human. He also said fully AI text may not always score 100% AI, and that mixed text — sentences that combine AI and a person — is the current weak spot. The post answered Eric S. Raymond, who said Pangram flagged parts of a LessWrong piece after a research conversation with Sol 6.2 that he did not paste in.",
+  "friendlySummary": "TechCrunch reported on 6 December that Pangram's chief executive, Max Spero, wrote on X that people should not treat the detector as never wrong. He said the company is highly confident that writing done with no AI at all will score 100% human. He also said fully AI text may not always score 100% AI, and that mixed text — lines that combine AI and a person — is the current weak spot. He was answering a programmer who said Pangram flagged parts of a blog post after a research chat with a model that he did not paste in.",
+  "whyItMatters": "A detector used as a gate is only as good as the case it is worst at. Spero asked people to send the misses. TechCrunch notes Substack's integration, a $50 million round reported by Bloomberg, and the Caine Prize dispute, which the prize committee later cleared. None of that is a published error rate for mixed text. If a school, a publisher, or a client treats a Pangram score as a verdict, the CEO's own line is that mixed writing is where it still fails.",
+  "friendlyWhyItMatters": "A detector used as a gate is only as good as the case it is worst at. Spero asked people to send the misses. TechCrunch notes that Substack uses the tool, that Bloomberg reported a $50 million funding round, and that a literary prize later cleared an author the detector had flagged. None of that is a published error rate for mixed text. If a school, a publisher, or a client treats the score as a verdict, the boss's own line is that mixed writing is where it still fails.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

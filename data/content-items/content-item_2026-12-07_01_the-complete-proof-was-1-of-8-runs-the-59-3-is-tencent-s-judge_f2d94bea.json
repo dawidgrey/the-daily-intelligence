@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_01_the-complete-proof-was-1-of-8-runs-the-59-3-is-tencent-s-judge_f2d94bea",
+  "sourceKind": "research",
+  "sourceName": "Tencent Hy",
+  "sourceUrl": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "canonicalUrl": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "The complete proof was 1 of 8 runs. The 59.3% is Tencent's judge.",
+  "friendlyTitle": "The full proof was 1 try in 8. The 59.3% score is Tencent's own judge.",
+  "summary": "On 2 December, Tencent Hy published a bench of 140 open mathematics problems, plus the raw chain-of-thought for the 52 problems Hy4 solved. On the remaining case of Hammer's X-ray question, open since 1983, Hy4 said it could not solve the problem in 7 of 8 independent attempts and delivered a complete proof on the eighth. The answer in that proof is no: two different planar convex bodies can give the same directed X-ray readings from both points. Tencent says Hy4 with HyProver then resolved the question in higher dimensions. On the full bench, Tencent reports GPT-6.1 Sol at 59.3% single-attempt pass rate and $1.55 a run, and Hy4 at 26.4% and $4.81. Proofs were graded by GPT-6 Astra, with human checks.",
+  "friendlySummary": "On 2 December, Tencent Hy published a test of 140 unsolved maths problems, and the full reasoning traces for the 52 problems its open model, Hy4, solved. On one geometry question open since 1983, Hy4 said it could not solve it in 7 of 8 separate tries, and gave a complete proof on the eighth. That proof says no: two different flat shapes can look the same in both X-ray readings. Tencent says Hy4 plus its prover then settled the question in higher dimensions. On the whole test, Tencent reports a closed model, GPT-6.1 Sol, solving 59.3% on a single try at $1.55 a run, and Hy4 solving 26.4% at $4.81. Another model graded the proofs, and people checked them too.",
+  "whyItMatters": "A lab's own bench is not an independent exam, and one successful run is not a method you can count on. Tencent also reports that 9.5% of the proofs Hy4 called complete still had errors, and that on failed runs Hy4 said the proof was incomplete 95.7% of the time. The closed models ran under Codex. The open models ran under Claude Code. All of them had web search. The closed models' reasoning is not in the post. The part an outside mathematician can read is the trajectories, not the headline pass rate.",
+  "friendlyWhyItMatters": "A lab marking its own test is not an outside exam. One successful try is not a method you can count on. Tencent also says 9.5% of the proofs Hy4 called finished still had errors, and that on failed tries Hy4 admitted the proof was unfinished 95.7% of the time. The closed models and the open models were not run in the same tool. All of them could search the web. The closed models' reasoning is not in the post. The part an outside mathematician can read is the traces, not the headline score.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}

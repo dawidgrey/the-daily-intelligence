@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-07_09_the-claim-is-one-person-s-private-bench-the-card-in-the-argument-is-24-g_59391ecc",
+  "sourceKind": "article",
+  "sourceName": "Alec Potluri",
+  "sourceUrl": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "canonicalUrl": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-06T20:08:12Z",
+  "createdAtUtc": "2026-12-06T20:08:12Z",
+  "updatedAtUtc": "2026-12-06T20:08:12Z",
+  "title": "The claim is one person's private bench. The card in the argument is 24 GB.",
+  "friendlyTitle": "The claim is one person's private test. The card in the argument is 24 GB.",
+  "summary": "Alec Potluri writes that Qwen3.8-27B was the first open-weight model that, in his own work, handled nearly every task he cares about, and that Inkling 2 Mini now clears the same private bar. Both, quantized, fit a 24 GB graphics card, take images, and can hold an 8-bit key-value cache past 200,000 tokens, he says. He has not rigorously tested Qwen4-35B-A3B, and he says early public numbers put it above that bar. The piece is on the Hacker News front page today.",
+  "friendlySummary": "Alec Potluri writes that one open model, Qwen3.8-27B, was the first that handled nearly every task he cares about, in his own work, and that a smaller American model, Inkling 2 Mini, now clears the same private bar. He says both, in compressed form, fit a 24 GB graphics card, can look at images, and can hold a long chat past 200,000 tokens. He has not carefully tested Qwen4-35B-A3B, and he says early public numbers put that model above the bar. The piece is on the Hacker News front page today.",
+  "whyItMatters": "A blog is not a leaderboard, and a 24 GB card is not a laptop. The useful part is the constraint he is willing to live with: one model at a time, queued, slower than a hosted API, as a hedge if flat subscription rates stop being a bargain. Qwen4-35B-A3B was already covered here on 5 December. This piece does not add a new measurement of it.",
+  "friendlyWhyItMatters": "A blog is not a public scoreboard, and a 24 GB card is not a laptop. The useful part is the limit he is willing to live with: one model at a time, waiting its turn, slower than a hosted service, as a backup if flat subscription prices stop being a bargain. Qwen4-35B-A3B was already in this newsletter on 5 December. This piece does not add a new measurement of it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-07"
+  }
+}
