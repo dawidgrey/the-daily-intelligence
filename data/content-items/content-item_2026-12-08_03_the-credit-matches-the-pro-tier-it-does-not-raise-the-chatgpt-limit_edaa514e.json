@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_03_the-credit-matches-the-pro-tier-it-does-not-raise-the-chatgpt-limit_edaa514e",
+  "sourceKind": "product",
+  "sourceName": "OpenAI Help Center",
+  "sourceUrl": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+  "canonicalUrl": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "The credit matches the Pro tier. It does not raise the ChatGPT limit.",
+  "friendlyTitle": "The credit matches the Pro price. It does not raise the ChatGPT limit.",
+  "summary": "OpenAI's help page says eligible ChatGPT Pro and Business subscribers can claim API credits for one linked API organisation. A Pro $100, $200 or $500 monthly plan can receive the same amount in API credits each billing period. Business is $20 per paid Standard seat and $100 per paid Premium seat, pooled, and capped at $500 a month or $6,000 for a workspace billed annually upfront. Plus, free trials, Enterprise, Edu and legacy Codex seats are not eligible. The paid plan must have been active for 7 days before a claim. The first grant is prorated. Unused credits do not roll over.",
+  "friendlySummary": "OpenAI's help page says some ChatGPT Pro and Business subscribers can claim free API credits for one linked API account. A Pro plan at $100, $200 or $500 a month can receive that same amount in API credits each billing period. Business is $20 per paid Standard seat and $100 per paid Premium seat, shared across the workspace, and capped at $500 a month. A workspace billed for a year up front is capped at $6,000. Plus, free trials, Enterprise, Edu and old Codex seats do not qualify. The paid plan must have been active for 7 days. The first grant is cut for the days already used. Unused credits do not carry over.",
+  "whyItMatters": "A credit that looks like a free API plan is not more ChatGPT. OpenAI says the grant does not increase ChatGPT use, signed-in Codex use, or the personal or Business credit balance. It also does not cover Codex usage through API keys. Unlinking the organisation immediately drops any unused promotional credits. One subscription links to one API organisation, and credits already granted cannot be moved.",
+  "friendlyWhyItMatters": "A credit that looks like a free API plan is not more ChatGPT. OpenAI says it does not increase ChatGPT use, signed-in Codex use, or the personal or Business credit balance. It also does not pay for Codex when you use an API key. If you unlink the API account, you immediately lose any unused promotional credits. One subscription links to one API account, and credits already granted cannot be moved.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

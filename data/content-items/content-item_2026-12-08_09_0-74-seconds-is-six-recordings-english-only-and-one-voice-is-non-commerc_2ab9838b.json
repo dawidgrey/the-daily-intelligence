@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_09_0-74-seconds-is-six-recordings-english-only-and-one-voice-is-non-commerc_2ab9838b",
+  "sourceKind": "product",
+  "sourceName": "Speakrail",
+  "sourceUrl": "https://github.com/speakrail/speakrail",
+  "canonicalUrl": "https://github.com/speakrail/speakrail",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "0.74 seconds is six recordings. English only, and one voice is non-commercial.",
+  "friendlyTitle": "0.74 seconds is six recordings. English only, and one voice is not for commercial use.",
+  "summary": "Speakrail is a local full-duplex voice assistant that listens while it talks. The project says it runs on one NVIDIA GPU with 12 GB or more, or on an Apple Silicon Mac with 16 GB or more, and that a coding agent can run beside it on the same GPU. Its own conversational-dynamics score, using the Artificial Analysis formula on Full-Duplex-Bench, is 93.4 for the 12B setup and 88.0 for the 4B. Median time from the last word to the reply reaching the ear, on an RTX 4090, is 0.74 seconds for the 24 GB setup and 0.54 seconds for the 16 GB setup.",
+  "friendlySummary": "Speakrail is a local voice assistant that can listen while it talks. The project says it runs on one NVIDIA graphics card with 12 GB or more, or on an Apple Silicon Mac with 16 GB or more, and that a coding agent can run beside it on the same card. Its own score for conversation flow is 93.4 for the larger setup and 88.0 for the smaller one. The median wait from your last word to the reply, on an RTX 4090, is 0.74 seconds for the 24 GB setup and 0.54 seconds for the 16 GB setup.",
+  "whyItMatters": "Those latency figures are not a lab of hundreds of calls. The 0.74-second number is six recordings and 66 replies. The 0.54-second number is two recordings and 12 replies. English only. One conversation at a time. The 24 GB voice, Breeze TTS 2, is for research and non-commercial use. The other setups use Pocket TTS. A local voice loop is useful if the audio cannot leave the machine. The score to trust is the one you measure on your own microphone, not the chart in the README.",
+  "friendlyWhyItMatters": "Those wait times are not a large test. The 0.74-second number is six recordings and 66 replies. The 0.54-second number is two recordings and 12 replies. English only. One conversation at a time. The 24 GB voice, Breeze TTS 2, is for research and non-commercial use. The other setups use a different voice. A local voice loop is useful if the audio cannot leave the machine. The score to trust is the one you measure on your own microphone, not the chart in the project page.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

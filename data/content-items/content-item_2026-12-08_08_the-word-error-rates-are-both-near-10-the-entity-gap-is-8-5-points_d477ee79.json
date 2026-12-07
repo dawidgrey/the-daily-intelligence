@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_08_the-word-error-rates-are-both-near-10-the-entity-gap-is-8-5-points_d477ee79",
+  "sourceKind": "research",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/voice-code-bench",
+  "canonicalUrl": "https://huggingface.co/blog/voice-code-bench",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "The word-error rates are both near 10%. The entity gap is 8.5 points.",
+  "friendlyTitle": "The word-error rates are both near 10%. The gap on the important values is 8.5 points.",
+  "summary": "On 2 December, Hugging Face said Voice Code Bench is now in the English short-form results on the Open ASR Leaderboard. The set is 300 human-recorded English workplace clips with 1,482 marked values: emails, commands, account IDs, URLs, dates, file paths, dollar amounts, product codes and measurements. A value counts if it can be recovered from the transcript, judged by a pinned Qwen3.8-27B checkpoint. On that set, Whisper large-v3 and NVIDIA Parakeet TDT 0.6B v3 both landed near 10% word error. Their entity-match scores were 87.31% and 78.81%.",
+  "friendlySummary": "On 2 December, Hugging Face said a new test, Voice Code Bench, is now on its public speech leaderboard. The set is 300 human-recorded English workplace clips with 1,482 marked values, including emails, commands, account numbers, web addresses, dates, file paths and dollar amounts. A value counts if it can be recovered from the transcript. Another model is the judge. On that set, Whisper large-v3 and NVIDIA Parakeet TDT 0.6B v3 both had about a 10% word error rate. Their scores for keeping the exact values were 87.31% and 78.81%.",
+  "whyItMatters": "A transcript that looks equally good can still drop the one token a workflow has to get right. An 8.5-point gap on the same recordings is the difference between an email address that survives and one that does not. The judge is a model, and the set is 300 clips, so this is a public comparison, not a guarantee for your audio. If a voice agent books, pays, or files, sort models by the exact values, not by average word error.",
+  "friendlyWhyItMatters": "A transcript that looks equally good can still drop the one detail a workflow has to get right. An 8.5-point gap on the same recordings is the difference between an email address that survives and one that does not. The judge is a model, and the set is 300 clips, so this is a public comparison, not a promise for your audio. If a voice agent books, pays, or files, compare models on the exact values, not on the average word error.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

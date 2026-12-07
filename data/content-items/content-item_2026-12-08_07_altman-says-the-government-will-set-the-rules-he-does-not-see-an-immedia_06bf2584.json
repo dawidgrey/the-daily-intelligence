@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_07_altman-says-the-government-will-set-the-rules-he-does-not-see-an-immedia_06bf2584",
+  "sourceKind": "article",
+  "sourceName": "BBC News",
+  "sourceUrl": "https://www.bbc.com/news/articles/c60mdjxzvrero",
+  "canonicalUrl": "https://www.bbc.com/news/articles/c60mdjxzvrero",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "Altman says the government will set the rules. He does not see an immediate crisis.",
+  "friendlyTitle": "Altman says the government will set the rules. He does not see an immediate crisis.",
+  "summary": "The BBC reported that Sam Altman, on an episode of The a16z Show released Sunday, said the US government wants to oversee AI companies' work on cryptography and that the work will require \"a new level of closeness\" between government and companies. He said it was a decision \"the government correctly has decided they get to make\", and that the government will set the plan and the rules of engagement. He also said he does not know of an impending immediate crisis. The BBC says the NSA has stressed there is no immediate and widespread threat, and that Reuters reported the NSA is weighing restrictions that could include security clearances for sensitive cryptography work in the AI industry.",
+  "friendlySummary": "The BBC reported that Sam Altman, on a podcast released Sunday, said the US government wants to oversee AI companies' work on cryptography, the maths used to keep data secure. He said the work will require \"a new level of closeness\" between government and companies, and that the government will set the plan and the rules. He also said he does not know of an immediate crisis. The BBC says the US National Security Agency has stressed there is no immediate and widespread threat, and that Reuters reported the agency is weighing restrictions that could include security clearances for sensitive cryptography work in the AI industry.",
+  "whyItMatters": "The new fact is not another weakness. It is who Altman says will run the response. If clearances or closer government oversight become the rule for cryptography research inside AI labs, the public timeline for moving systems to post-quantum encryption will be set in that channel, not in a blog post. Altman's own line is that he does not know of a reason for the world to panic today. The BBC's report of the NSA is the same: no immediate and widespread threat.",
+  "friendlyWhyItMatters": "The new fact is not another weakness. It is who Altman says will run the response. If clearances or closer government oversight become the rule for this research inside AI labs, the public timeline for moving systems to newer encryption will be set in that channel, not in a blog post. Altman's own line is that he does not know of a reason to panic today. The BBC's report of the NSA is the same: no immediate and widespread threat.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

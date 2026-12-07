@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-06T20:08:12Z",
+  "generatedAtUtc": "2026-12-07T20:08:47Z",
   "items": [
     {
-      "id": "content-item_2026-12-07_01_the-complete-proof-was-1-of-8-runs-the-59-3-is-tencent-s-judge_f2d94bea",
-      "sourceKind": "research",
-      "sourceName": "Tencent Hy",
-      "title": "The complete proof was 1 of 8 runs. The 59.3% is Tencent's judge.",
-      "sourceUrl": "https://hy.tencent.ai/research/hymath?langVersion=en"
-    },
-    {
-      "id": "content-item_2026-12-07_02_plain-ci-accepted-85-8-of-the-repairs-that-kept-the-bug_015c1951",
-      "sourceKind": "research",
-      "sourceName": "arXiv",
-      "title": "Plain CI accepted 85.8% of the repairs that kept the bug.",
-      "sourceUrl": "https://arxiv.org/abs/2612.02421"
-    },
-    {
-      "id": "content-item_2026-12-07_03_the-ceo-s-caveat-is-mixed-text-a-100-human-score-is-his-claim-not-a-tria_e6b718ed",
-      "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "The CEO's caveat is mixed text. A 100% human score is his claim, not a trial.",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-    },
-    {
-      "id": "content-item_2026-12-07_04_the-new-instruction-keeps-the-cache-it-is-a-preview-and-only-on-gemini-4_cc1f9018",
+      "id": "content-item_2026-12-08_01_the-editor-turns-off-on-11-december-hosting-ends-on-4-january_f10e64f8",
       "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "The new instruction keeps the cache. It is a preview, and only on Gemini 4.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "sourceName": "Anything",
+      "title": "The editor turns off on 11 December. Hosting ends on 4 January.",
+      "sourceUrl": "https://www.anything.com/docs/closure"
     },
     {
-      "id": "content-item_2026-12-07_05_the-price-is-0-10-an-hour-the-4-5-is-microsoft-s-fleurs-number_a7a4aabf",
+      "id": "content-item_2026-12-08_02_the-4-39-is-cohere-s-english-number-nano-is-450-million-parameters_a309e17e",
       "sourceKind": "product",
-      "sourceName": "Microsoft AI",
-      "title": "The price is $0.10 an hour. The 4.5% is Microsoft's FLEURS number.",
-      "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/"
+      "sourceName": "Cohere",
+      "title": "The 4.39% is Cohere's English number. Nano is 450 million parameters.",
+      "sourceUrl": "https://cohere.com/blog/transcribe-2"
     },
     {
-      "id": "content-item_2026-12-07_06_the-tie-is-81-9-the-bill-is-0-29-against-1-03_aadd84cc",
-      "sourceKind": "research",
-      "sourceName": "HubSpot Engineering",
-      "title": "The tie is 81.9%. The bill is $0.29 against $1.03.",
-      "sourceUrl": "https://hubspot.engineering/blog/evaluating-llms-in-a-live-crm/"
+      "id": "content-item_2026-12-08_03_the-credit-matches-the-pro-tier-it-does-not-raise-the-chatgpt-limit_edaa514e",
+      "sourceKind": "product",
+      "sourceName": "OpenAI Help Center",
+      "title": "The credit matches the Pro tier. It does not raise the ChatGPT limit.",
+      "sourceUrl": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions"
     },
     {
-      "id": "content-item_2026-12-07_07_the-85-7-is-search-over-the-raw-log-it-is-hatchery-s-bench_25ccf90f",
-      "sourceKind": "research",
-      "sourceName": "Hatchery",
-      "title": "The 85.7% is search over the raw log. It is Hatchery's bench.",
-      "sourceUrl": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-    },
-    {
-      "id": "content-item_2026-12-07_08_the-edits-got-better-the-editor-did-not-consistently_020f6bce",
-      "sourceKind": "research",
-      "sourceName": "arXiv",
-      "title": "The edits got better. The editor did not, consistently.",
-      "sourceUrl": "https://arxiv.org/abs/2612.06167"
-    },
-    {
-      "id": "content-item_2026-12-07_09_the-claim-is-one-person-s-private-bench-the-card-in-the-argument-is-24-g_59391ecc",
+      "id": "content-item_2026-12-08_04_the-letter-names-four-companies-it-does-not-move-your-chat-history_83bee3ae",
       "sourceKind": "article",
-      "sourceName": "Alec Potluri",
-      "title": "The claim is one person's private bench. The card in the argument is 24 GB.",
-      "sourceUrl": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+      "sourceName": "Interoperable Context",
+      "title": "The letter names four companies. It does not move your chat history.",
+      "sourceUrl": "https://interoperable-context.org/letter"
     },
     {
-      "id": "content-item_2026-12-07_10_the-checklist-is-a-gist-a-purple-gradient-is-not-a-finding_ee15c5b8",
+      "id": "content-item_2026-12-08_05_about-two-million-seeded-prompts-a-privacy-flag-did-not-stop-a-breach_5cc0b3bf",
+      "sourceKind": "research",
+      "sourceName": "Dragos",
+      "title": "About two million seeded prompts. A privacy flag did not stop a breach.",
+      "sourceUrl": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+    },
+    {
+      "id": "content-item_2026-12-08_06_a-pause-only-if-china-joins-amodei-says-those-chances-are-very-low_1fa12a05",
       "sourceKind": "article",
-      "sourceName": "GitHub Gist",
-      "title": "The checklist is a gist. A purple gradient is not a finding.",
-      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      "sourceName": "Reuters",
+      "title": "A pause only if China joins. Amodei says those chances are very low.",
+      "sourceUrl": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"
     },
     {
-      "id": "content-item_2026-12-07_11_2-810-stars-today-the-last-commit-is-24-october-a-folder-is-not-a-tested_2a1e3dad",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "2,810 stars today. The last commit is 24 October. A folder is not a tested hire.",
-      "sourceUrl": "https://github.com/RinDig/icm-architect"
+      "id": "content-item_2026-12-08_07_altman-says-the-government-will-set-the-rules-he-does-not-see-an-immedia_06bf2584",
+      "sourceKind": "article",
+      "sourceName": "BBC News",
+      "title": "Altman says the government will set the rules. He does not see an immediate crisis.",
+      "sourceUrl": "https://www.bbc.com/news/articles/c60mdjxzvrero"
     },
     {
-      "id": "content-item_2026-12-07_12_1-171-stars-today-0-2-28-is-out-the-qwen4-dialect-is-not-wired-in_bca476fd",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "1,171 stars today. 0.2.28 is out. The Qwen4 dialect is not wired in.",
-      "sourceUrl": "https://github.com/Niko1221/Strata"
+      "id": "content-item_2026-12-08_08_the-word-error-rates-are-both-near-10-the-entity-gap-is-8-5-points_d477ee79",
+      "sourceKind": "research",
+      "sourceName": "Hugging Face",
+      "title": "The word-error rates are both near 10%. The entity gap is 8.5 points.",
+      "sourceUrl": "https://huggingface.co/blog/voice-code-bench"
     },
     {
-      "id": "content-item_2026-12-07_13_284-stars-today-the-gpl-tree-stops-at-the-29-october-preview_3532aa8e",
+      "id": "content-item_2026-12-08_09_0-74-seconds-is-six-recordings-english-only-and-one-voice-is-non-commerc_2ab9838b",
+      "sourceKind": "product",
+      "sourceName": "Speakrail",
+      "title": "0.74 seconds is six recordings. English only, and one voice is non-commercial.",
+      "sourceUrl": "https://github.com/speakrail/speakrail"
+    },
+    {
+      "id": "content-item_2026-12-08_10_the-ban-starts-on-1-january-the-office-could-not-name-a-use-it-stops_7b866971",
+      "sourceKind": "regulation",
+      "sourceName": "Governing",
+      "title": "The ban starts on 1 January. The office could not name a use it stops.",
+      "sourceUrl": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own"
+    },
+    {
+      "id": "content-item_2026-12-08_11_langbot-gained-371-stars-today-the-bot-sits-in-the-chat-app-you-already_27841687",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "284 stars today. The GPL tree stops at the 29 October preview.",
-      "sourceUrl": "https://github.com/Hao0321/Editkin"
+      "title": "LangBot gained 371 stars today. The bot sits in the chat app you already use.",
+      "sourceUrl": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "id": "content-item_2026-12-08_12_opencli-gained-217-stars-today-a-command-runs-with-your-login_bcd40df6",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "OpenCLI gained 217 stars today. A command runs with your login.",
+      "sourceUrl": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "id": "content-item_2026-12-08_13_kev-27b-is-0-851-against-jev-s-0-857-that-is-the-author-s-development-se_7f309519",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Kev-27B is 0.851 against Jev's 0.857. That is the author's development set.",
+      "sourceUrl": "https://github.com/jaredpalmer/kev"
     }
   ]
 }

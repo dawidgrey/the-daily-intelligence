@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_10_the-ban-starts-on-1-january-the-office-could-not-name-a-use-it-stops_7b866971",
+  "sourceKind": "regulation",
+  "sourceName": "Governing",
+  "sourceUrl": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own",
+  "canonicalUrl": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "The ban starts on 1 January. The office could not name a use it stops.",
+  "friendlyTitle": "The ban starts on 1 January. The office could not name a use it stops.",
+  "summary": "Governing reported on 13 October that California's Assembly Bill 1979, signed by Governor Gavin Newsom, takes effect on 1 January. It bars hospitals and doctors' offices from using AI to independently perform tasks that require a professional licence, such as prescribing medication or ordering tests. Clinicians may still use the tools to inform a decision. Facilities must take reasonable steps so a licensed professional can exercise independent judgment. Documentation and some automated messages to patients remain allowed. A spokesperson for the bill's author, and a spokesperson for the California Nurses Association, did not give an example of a current use the law prohibits.",
+  "friendlySummary": "Governing reported on 13 October that a new California law, Assembly Bill 1979, takes effect on 1 January. It bars hospitals and doctors' offices from using AI on its own to do work that needs a professional licence, such as prescribing medicine or ordering tests. Clinicians may still use the tools to inform a decision. Facilities must take reasonable steps so a licensed professional can use their own judgment. Notes and some automated messages to patients are still allowed. A spokesperson for the bill's author, and a spokesperson for the California Nurses Association, did not give an example of a current use the law bans.",
+  "whyItMatters": "A law that takes effect in three weeks is not the same as a list of banned products. Kaiser told Governing that its clinicians, not its tools, make care decisions. The hospital association and the medical association were neutral after earlier, broader language was narrowed. A San Francisco healthcare lawyer told Governing he expects more malpractice claims where a doctor over-relies on an AI suggestion and care goes wrong. That is his expectation, not a filed case under this statute. If a clinic uses an AI note or a decision aid, the person who signs the decision is still the person the law names.",
+  "friendlyWhyItMatters": "A law that starts in three weeks is not the same as a list of banned products. Kaiser told Governing that its clinicians, not its tools, make care decisions. The hospital association and the doctors' association were neutral after earlier, broader wording was narrowed. A San Francisco healthcare lawyer told Governing he expects more malpractice claims where a doctor leans too hard on an AI suggestion and care goes wrong. That is his expectation, not a case already filed under this law. If a clinic uses an AI note or a decision aid, the person who signs the decision is still the person the law names.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

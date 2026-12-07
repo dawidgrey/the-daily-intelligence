@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_13_kev-27b-is-0-851-against-jev-s-0-857-that-is-the-author-s-development-se_7f309519",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/jaredpalmer/kev",
+  "canonicalUrl": "https://github.com/jaredpalmer/kev",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "Kev-27B is 0.851 against Jev's 0.857. That is the author's development set.",
+  "friendlyTitle": "Kev-27B is 0.851 against Jev's 0.857. That is the author's own development set.",
+  "summary": "jaredpalmer/kev was among the most-starred AI repositories on GitHub Trending today, with 143 stars in the daily window and about 10,500 in total. Kev is a family of small decision models on Qwen3.5 and Qwen3.8 that answer yes/no, multiple-choice and rating questions and return probabilities. The README says Kev-27B scores 0.851 accuracy on new sources in the development split, against 0.857 for the hosted Jev model on the same development sets. Kev-4B is the suggested start. It is listed as running on an L40S or H100, or a 32 GB Mac. Kev 1.0 was tagged on 1 October.",
+  "friendlySummary": "jaredpalmer/kev was among the most-starred AI repositories on GitHub Trending today, with 143 stars in the daily window and about 10,500 in total. Kev is a family of small decision models, built on Qwen, that answer yes/no, multiple-choice and rating questions and return probabilities. The project page says the largest model, Kev-27B, scores 0.851 accuracy on new sources in the development split, against 0.857 for the hosted Jev model on the same development sets. Kev-4B is the suggested start. It is listed as running on a larger NVIDIA card, or a 32 GB Mac. Kev 1.0 was tagged on 1 October.",
+  "whyItMatters": "Use it when a workflow needs a probability, not a chat paragraph: which team gets this ticket, and how sure is the model. The README says the Jev comparison is not controlled, because the author does not know what Jev was trained on, and Jev was only run on the development sets. Route the confident cases. Send the rest to a person. Do not install the PyPI package named kev. That is a different project.",
+  "friendlyWhyItMatters": "Use it when a workflow needs a probability, not a chat paragraph: which team gets this ticket, and how sure is the model. The project page says the comparison with Jev is not a fair head-to-head, because the author does not know what Jev was trained on, and Jev was only run on the development sets. Send the confident cases on. Send the rest to a person. Do not install the PyPI package named kev. That is a different project.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

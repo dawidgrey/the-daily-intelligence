@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_02_the-4-39-is-cohere-s-english-number-nano-is-450-million-parameters_a309e17e",
+  "sourceKind": "product",
+  "sourceName": "Cohere",
+  "sourceUrl": "https://cohere.com/blog/transcribe-2",
+  "canonicalUrl": "https://cohere.com/blog/transcribe-2",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "The 4.39% is Cohere's English number. Nano is 450 million parameters.",
+  "friendlyTitle": "The 4.39% is Cohere's English score. The small model has 450 million parameters.",
+  "summary": "On 7 December, Cohere released Transcribe 2, a 2-billion-parameter open-weight speech model, and Transcribe 2 Nano at 450 million parameters. Cohere says Transcribe 2 is the highest-ranked open-weight model on the Hugging Face Open ASR Leaderboard, with a 4.39% word error rate on seven public English datasets. That is 1.87 points below its March model and 3.45 points below Whisper large-v3, on Cohere's table. Nano scores 5.22% on that English average. Both add word-level timestamps, automatic language detection, and a verbatim or clean transcript. Weights are Apache 2.0.",
+  "friendlySummary": "On 7 December, Cohere released Transcribe 2, an open speech-to-text model with 2 billion parameters, and a smaller Nano version with 450 million. Cohere says Transcribe 2 ranks first among open models on a public speech test, with a 4.39% word error rate on seven English datasets. That is 1.87 points better than its March model and 3.45 points better than Whisper large-v3, on Cohere's own table. Nano scores 5.22% on that English average. Both can mark each word's time, detect the language, and return a word-for-word or a cleaned transcript. The weights are free to use under Apache 2.0.",
+  "whyItMatters": "A meeting note you can run on your own machine is a different tool from a demo. The leaderboard numbers are Cohere's evaluation, not an outside audit. Nano is the practical one for a laptop: Cohere says it matches the accuracy of the original Transcribe at a quarter of the size, and that it beats ElevenLabs Scribe v3 and Mistral's Voxtral Mini Transcribe 3 on English. Arabic is still hard. Cohere's own Arabic average is 19.96% for Transcribe 2 and 22.29% for Nano.",
+  "friendlyWhyItMatters": "A meeting note you can run on your own computer is a different tool from a demo. The scores are Cohere's test, not an outside audit. Nano is the practical one for a laptop. Cohere says it matches the older model's accuracy at a quarter of the size, and that it beats ElevenLabs Scribe v3 and Mistral's Voxtral Mini Transcribe 3 on English. Arabic is still hard. Cohere's own Arabic average is 19.96% for Transcribe 2 and 22.29% for Nano.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

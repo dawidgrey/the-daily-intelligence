@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_01_the-editor-turns-off-on-11-december-hosting-ends-on-4-january_f10e64f8",
+  "sourceKind": "product",
+  "sourceName": "Anything",
+  "sourceUrl": "https://www.anything.com/docs/closure",
+  "canonicalUrl": "https://www.anything.com/docs/closure",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "The editor turns off on 11 December. Hosting ends on 4 January.",
+  "friendlyTitle": "The editor turns off on 11 December. Hosting ends on 4 January.",
+  "summary": "Anything is winding down its AI app builder. New signups are already closed. The editor turns off on 11 December, so existing apps can no longer be updated. Hosting ends on 4 January 2027, and published apps go offline. Projects, databases, assets and secrets that have not been exported or moved are permanently deleted on 4 March. The company points users to a Replit import or a zip export at anything.com/migrate.",
+  "friendlySummary": "Anything is closing its AI app builder. New signups are already closed. The editor turns off on 11 December, so you can no longer change existing apps. Hosting ends on 4 January 2027, and published apps go offline. Projects, databases, files and secrets that have not been exported or moved are permanently deleted on 4 March. The company tells users to move a project to Replit or download a zip at anything.com/migrate.",
+  "whyItMatters": "A vibe-coded app is not a file you own until you export it. TechCrunch reported that Anything raised $11 million at a $100 million valuation and claims 1.5 million builders; the founders did not answer its questions. The dates that matter are on Anything's own notice. If a domain was bought through Anything, a transfer out has to start by 28 December, and a free move to a name.com account has to be requested by 11 December.",
+  "friendlyWhyItMatters": "An app built in a hosted tool is not a file you own until you export it. TechCrunch reported that Anything raised $11 million at a $100 million valuation and claims 1.5 million builders. The founders did not answer those questions. The dates that matter are on Anything's own notice. If you bought a domain through Anything, start a transfer out by 28 December. A free move to your own name.com account has to be requested by 11 December.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

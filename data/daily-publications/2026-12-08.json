@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-08",
+  "slug": "2026-12-08",
+  "status": "published",
+  "publicationDateUtc": "2026-12-07T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The editor turns off on 11 December. The 4.39% is Cohere's number. The credit does not raise your ChatGPT limit.",
+  "friendlyHeader": "The editor turns off on 11 December. The 4.39% is Cohere's own score. The free API credit does not raise your ChatGPT limit.",
+  "summary": "Today's brief is for people who already use AI and need the date, the limit, and whose number it is. Anything's app editor turns off on 11 December. Cohere's new open transcription model posts 4.39% word error on its own English leaderboard run. OpenAI's API credit for eligible ChatGPT plans does not increase ChatGPT or Codex use.",
+  "friendlySummary": "This issue is for people who already use AI and need the date, the limit, and whose number it is. Anything's app editor turns off on 11 December. Cohere's new open speech-to-text model posts a 4.39% word error rate on its own English test. OpenAI's free API credit for some ChatGPT plans does not give you more ChatGPT or Codex use.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-08_01_the-editor-turns-off-on-11-december-hosting-ends-on-4-january_f10e64f8",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_02_the-4-39-is-cohere-s-english-number-nano-is-450-million-parameters_a309e17e",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_03_the-credit-matches-the-pro-tier-it-does-not-raise-the-chatgpt-limit_edaa514e",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_04_the-letter-names-four-companies-it-does-not-move-your-chat-history_83bee3ae",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_05_about-two-million-seeded-prompts-a-privacy-flag-did-not-stop-a-breach_5cc0b3bf",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_06_a-pause-only-if-china-joins-amodei-says-those-chances-are-very-low_1fa12a05",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_07_altman-says-the-government-will-set-the-rules-he-does-not-see-an-immedia_06bf2584",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_08_the-word-error-rates-are-both-near-10-the-entity-gap-is-8-5-points_d477ee79",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_09_0-74-seconds-is-six-recordings-english-only-and-one-voice-is-non-commerc_2ab9838b",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_10_the-ban-starts-on-1-january-the-office-could-not-name-a-use-it-stops_7b866971",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_11_langbot-gained-371-stars-today-the-bot-sits-in-the-chat-app-you-already_27841687",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_12_opencli-gained-217-stars-today-a-command-runs-with-your-login_bcd40df6",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-08_13_kev-27b-is-0-851-against-jev-s-0-857-that-is-the-author-s-development-se_7f309519",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-08.json",
+    "itemCount": 13
+  }
+}

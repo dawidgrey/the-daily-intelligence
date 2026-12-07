@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-08_12_opencli-gained-217-stars-today-a-command-runs-with-your-login_bcd40df6",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/jackwener/OpenCLI",
+  "canonicalUrl": "https://github.com/jackwener/OpenCLI",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-07T20:08:47Z",
+  "createdAtUtc": "2026-12-07T20:08:47Z",
+  "updatedAtUtc": "2026-12-07T20:08:47Z",
+  "title": "OpenCLI gained 217 stars today. A command runs with your login.",
+  "friendlyTitle": "OpenCLI gained 217 stars today. A command runs with your login.",
+  "summary": "jackwener/OpenCLI was among the most-starred AI-related repositories on GitHub Trending today, with 217 stars in the daily window and about 32,000 in total. It turns websites into command-line tools and lets an AI agent use a browser you are already logged into. The latest tagged release is v2.0.3, from 7 November. The project is Apache 2.0.",
+  "friendlySummary": "jackwener/OpenCLI was among the most-starred AI-related repositories on GitHub Trending today, with 217 stars in the daily window and about 32,000 in total. It turns websites into command-line tools and lets an AI agent use a browser you are already logged into. The latest tagged release is v2.0.3, from 7 November. The project is Apache 2.0.",
+  "whyItMatters": "Use it when a site you already use has no API, and a command is easier for an agent than a click-path. It acts with your login, so a bad command can do what you can do in that browser. Treat it like handing a signed-in session to a colleague, not like a read-only search.",
+  "friendlyWhyItMatters": "Use it when a site you already use has no API, and a command is easier for an agent than clicking through pages. It acts with your login, so a bad command can do what you can do in that browser. Treat it like handing a signed-in session to a colleague, not like a read-only search.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-08"
+  }
+}

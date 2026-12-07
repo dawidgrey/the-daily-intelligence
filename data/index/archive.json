@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-06T20:08:14Z",
+  "generatedAtUtc": "2026-12-07T20:08:49Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-12-08",
+      "slug": "2026-12-08",
+      "status": "published",
+      "publicationDateUtc": "2026-12-07T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The editor turns off on 11 December. The 4.39% is Cohere's number. The credit does not raise your ChatGPT limit.",
+      "friendlyHeader": "The editor turns off on 11 December. The 4.39% is Cohere's own score. The free API credit does not raise your ChatGPT limit.",
+      "summary": "Today's brief is for people who already use AI and need the date, the limit, and whose number it is. Anything's app editor turns off on 11 December. Cohere's new open transcription model posts 4.39% word error on its own English leaderboard run. OpenAI's API credit for eligible ChatGPT plans does not increase ChatGPT or Codex use.",
+      "friendlySummary": "This issue is for people who already use AI and need the date, the limit, and whose number it is. Anything's app editor turns off on 11 December. Cohere's new open speech-to-text model posts a 4.39% word error rate on its own English test. OpenAI's free API credit for some ChatGPT plans does not give you more ChatGPT or Codex use.",
+      "itemCount": 13,
+      "href": "issues/2026-12-08.html",
+      "dataUrl": "data/daily-publications/2026-12-08.json"
+    },
     {
       "id": "daily-publication_2026-12-07",
       "slug": "2026-12-07",
