@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-09_03_the-host-key-changes-at-8pm-https-is-not-affected_58b934a4",
+  "sourceKind": "product",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+  "canonicalUrl": "https://huggingface.co/blog/ssh-post-quantum",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-08T20:08:11Z",
+  "createdAtUtc": "2026-12-08T20:08:11Z",
+  "updatedAtUtc": "2026-12-08T20:08:11Z",
+  "title": "The host key changes at 8pm. HTTPS is not affected.",
+  "friendlyTitle": "The login key changes at 8pm. A normal web login is not affected.",
+  "summary": "Hugging Face will rotate the SSH host keys for hf.co, ssh.hf.space, and ssh.hf.jobs on 9 December at 09:00 UTC, which is 8pm in Sydney. Each new set includes a post-quantum host key. After the change, the next git pull or push over SSH, or the next SSH session to a Space or a Job, stops with a warning that the remote host identification has changed. HTTPS remotes and access tokens are not affected. The servers already offer the hybrid key exchange mlkem768x25519-sha256, and since 7 December accounts can add an ssh-mldsa44-ed25519 key.",
+  "friendlySummary": "Hugging Face will change the SSH host keys for hf.co, ssh.hf.space, and ssh.hf.jobs on 9 December at 09:00 UTC, which is 8pm in Sydney. Each new set includes a post-quantum host key. After the change, the next git pull or push over SSH, or the next SSH session to a Space or a Job, stops and warns that the server's identity has changed. Web addresses that start with https, and access tokens, are not affected. The servers already offer a hybrid post-quantum key exchange, and since 7 December you can add a post-quantum key to your account.",
+  "whyItMatters": "If your remote starts with git@hf.co, pin the new known_hosts lines from the post before 8pm, or the next push will fail the host check. If it starts with https://huggingface.co, nothing changes. RSA keys still work on current OpenSSH, which signs them with SHA-2. The servers will refuse old SHA-1 RSA signatures, and DSA keys are no longer accepted. Do not fill known_hosts with ssh-keyscan. Compare the SHA256 fingerprint in the post, and stop if it does not match.",
+  "friendlyWhyItMatters": "If your git address starts with git@hf.co, add the new known_hosts lines from the post before 8pm, or the next push will fail the identity check. If it starts with https://huggingface.co, nothing changes. Ordinary RSA keys still work on a current OpenSSH, which signs them with SHA-2. The servers will refuse old SHA-1 RSA signatures, and old DSA keys are no longer accepted. Do not fill known_hosts with ssh-keyscan. Compare the SHA256 fingerprint in the post, and stop if it does not match.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-09"
+  }
+}

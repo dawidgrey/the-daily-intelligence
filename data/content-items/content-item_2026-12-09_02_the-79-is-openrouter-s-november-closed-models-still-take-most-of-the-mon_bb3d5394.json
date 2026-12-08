@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-09_02_the-79-is-openrouter-s-november-closed-models-still-take-most-of-the-mon_bb3d5394",
+  "sourceKind": "research",
+  "sourceName": "OpenRouter",
+  "sourceUrl": "https://openrouter.ai/state-of-ai/2026",
+  "canonicalUrl": "https://openrouter.ai/state-of-ai/2026",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-08T20:08:11Z",
+  "createdAtUtc": "2026-12-08T20:08:11Z",
+  "updatedAtUtc": "2026-12-08T20:08:11Z",
+  "title": "The 79% is OpenRouter's November. Closed models still take most of the money.",
+  "friendlyTitle": "The 79% is OpenRouter's November. Closed models still take most of the money.",
+  "summary": "OpenRouter's State of AI 2026 covers 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. It says agentic API keys sent 79% of tokens in November, up from 19% in December 2025, and 54% of spend, while making 21% of requests. In October, the average agentic request carried 86,200 tokens, against about 3,500 for keys it classifies as human. Open-weight models handled 73% of tokens in the week of 9 November. Closed-weight models still took nearly three-quarters of every dollar.",
+  "friendlySummary": "OpenRouter's 2026 report covers 3.13 quadrillion tokens and 209 billion requests, from December 2025 through November 2026. It says automated agent accounts sent 79% of tokens in November, up from 19% in December 2025. Those accounts made 54% of the money spent, but only 21% of the requests. In October, the average agent request carried 86,200 tokens. A request OpenRouter calls human carried about 3,500. Open models handled 73% of tokens in the week of 9 November. Closed models still took nearly three-quarters of every dollar.",
+  "whyItMatters": "A token chart is not the whole market, and OpenRouter says so. The 79% describes how an API key behaves, not who is sitting behind it. From early January to late November, paid tokens grew 52 times and paid spend grew 8.4 times, while the average price per token fell 84%. The practical split is cost, not hype: OpenRouter says a cached input token costs the user nearly 8 times less than an uncached one, and an output token costs about 28 times more.",
+  "friendlyWhyItMatters": "This chart is not the whole market, and OpenRouter says so. The 79% describes how an account behaves, not who is sitting behind it. From early January to late November, paid tokens grew 52 times and paid spending grew 8.4 times, while the average price per token fell 84%. The practical split is cost. OpenRouter says a saved, reused input token costs the user nearly 8 times less than a fresh one, and an output token costs about 28 times more.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-09"
+  }
+}

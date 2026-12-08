@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-09_06_the-90-is-canva-s-cost-claim-cora-rolls-out-this-week_fe45116b",
+  "sourceKind": "product",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-08T20:08:11Z",
+  "createdAtUtc": "2026-12-08T20:08:11Z",
+  "updatedAtUtc": "2026-12-08T20:08:11Z",
+  "title": "The 90% is Canva's cost claim. Cora rolls out this week.",
+  "friendlyTitle": "The 90% is Canva's own cost claim. Cora rolls out this week.",
+  "summary": "TechCrunch reported on 8 December that Canva released Cora, an assistant that can build posters, websites, spreadsheets, presentations, and charts across the product. Canva says Cora runs on its own image, editing, and design models, and that this will cut AI costs by 90% compared with using other companies' frontier models. It is rolling out this week to free and paid plans, with Standard, Premium, and Ultra tiers for model selection. Canva also says more than 80 million people, including two in three paid users, have used its AI features.",
+  "friendlySummary": "TechCrunch reported on 8 December that Canva released Cora, an assistant that can build posters, websites, spreadsheets, presentations, and charts across the product. Canva says Cora runs on Canva's own image, editing, and design models, and that this will cut AI costs by 90% compared with other companies' most advanced models. It is rolling out this week to free and paid plans. Standard, Premium, and Ultra are the model choices. Canva also says more than 80 million people, including two in three paid users, have used its AI features.",
+  "whyItMatters": "A cheaper design assistant is only cheaper if the 90% holds on your own jobs. That figure is Canva's claim, reported by TechCrunch, not an outside audit. The same report notes that an April assistant drove usage up and costs high enough that Canva paused some AI features. The practical test this week is whether Cora stays inside a brand guide, not whether the prompt box is new.",
+  "friendlyWhyItMatters": "A cheaper design assistant is only cheaper if the 90% holds on your own jobs. That figure is Canva's claim, reported by TechCrunch, not an outside check. The same report notes that an April assistant drove usage up and costs high enough that Canva paused some AI features. The practical test this week is whether Cora stays inside your brand rules, not whether the prompt box is new.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-09"
+  }
+}

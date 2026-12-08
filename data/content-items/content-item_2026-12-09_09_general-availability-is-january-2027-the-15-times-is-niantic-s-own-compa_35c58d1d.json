@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-09_09_general-availability-is-january-2027-the-15-times-is-niantic-s-own-compa_35c58d1d",
+  "sourceKind": "product",
+  "sourceName": "Niantic Spatial",
+  "sourceUrl": "https://www.nianticspatial.com/blog/vega",
+  "canonicalUrl": "https://www.nianticspatial.com/blog/vega",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-08T20:08:11Z",
+  "createdAtUtc": "2026-12-08T20:08:11Z",
+  "updatedAtUtc": "2026-12-08T20:08:11Z",
+  "title": "General availability is January 2027. The 15 times is Niantic's own comparison.",
+  "friendlyTitle": "Everyone else waits until January 2027. The 15-times figure is Niantic's own comparison.",
+  "summary": "Niantic Spatial introduced Vega, a model that turns photos and sensor data into metric-scale 3D maps of real places. It says Vega reconstructs spaces 15 times faster than its previous pipeline, on average, for standard inputs: a minute of 360-degree video in one minute, and a 25-acre drone survey in under two minutes. It also says a 15-billion-Gaussian map of San Francisco was built in a weekend, more than 500 times faster than before at city scale. Vega is available now through custom integrations. General availability is planned for January 2027.",
+  "friendlySummary": "Niantic Spatial introduced Vega, a model that turns photos and sensor data into measured 3D maps of real places. It says Vega rebuilds spaces 15 times faster than its previous method, on average, for ordinary inputs. A minute of 360-degree video takes one minute. A 25-acre drone survey takes under two minutes. It also says a very large 3D map of San Francisco was built in a weekend, more than 500 times faster than before at city scale. Vega is available now through custom setups. The general release is planned for January 2027.",
+  "whyItMatters": "A faster map of a real site is useful for a robot, an inspection, or a place where GPS fails. It is not an app you download today. The speed figures are Niantic's comparison with its own previous method, not an independent benchmark. Early access is a sales conversation. The date that matters for everyone else is January 2027.",
+  "friendlyWhyItMatters": "A faster map of a real site is useful for a robot, an inspection, or a place where GPS fails. It is not an app you download today. The speed figures are Niantic's comparison with its own previous method, not an outside test. Early access means talking to their sales team. The date that matters for everyone else is January 2027.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-09"
+  }
+}

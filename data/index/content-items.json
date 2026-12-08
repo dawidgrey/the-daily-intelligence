@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-07T20:08:47Z",
+  "generatedAtUtc": "2026-12-08T20:08:12Z",
   "items": [
     {
-      "id": "content-item_2026-12-08_01_the-editor-turns-off-on-11-december-hosting-ends-on-4-january_f10e64f8",
+      "id": "content-item_2026-12-09_01_the-layers-are-in-the-gemini-app-the-8k-is-an-upscale-not-the-native-fil_e57e32f7",
       "sourceKind": "product",
-      "sourceName": "Anything",
-      "title": "The editor turns off on 11 December. Hosting ends on 4 January.",
-      "sourceUrl": "https://www.anything.com/docs/closure"
+      "sourceName": "Google",
+      "title": "The layers are in the Gemini app. The 8K is an upscale, not the native file.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     },
     {
-      "id": "content-item_2026-12-08_02_the-4-39-is-cohere-s-english-number-nano-is-450-million-parameters_a309e17e",
-      "sourceKind": "product",
-      "sourceName": "Cohere",
-      "title": "The 4.39% is Cohere's English number. Nano is 450 million parameters.",
-      "sourceUrl": "https://cohere.com/blog/transcribe-2"
-    },
-    {
-      "id": "content-item_2026-12-08_03_the-credit-matches-the-pro-tier-it-does-not-raise-the-chatgpt-limit_edaa514e",
-      "sourceKind": "product",
-      "sourceName": "OpenAI Help Center",
-      "title": "The credit matches the Pro tier. It does not raise the ChatGPT limit.",
-      "sourceUrl": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions"
-    },
-    {
-      "id": "content-item_2026-12-08_04_the-letter-names-four-companies-it-does-not-move-your-chat-history_83bee3ae",
-      "sourceKind": "article",
-      "sourceName": "Interoperable Context",
-      "title": "The letter names four companies. It does not move your chat history.",
-      "sourceUrl": "https://interoperable-context.org/letter"
-    },
-    {
-      "id": "content-item_2026-12-08_05_about-two-million-seeded-prompts-a-privacy-flag-did-not-stop-a-breach_5cc0b3bf",
+      "id": "content-item_2026-12-09_02_the-79-is-openrouter-s-november-closed-models-still-take-most-of-the-mon_bb3d5394",
       "sourceKind": "research",
-      "sourceName": "Dragos",
-      "title": "About two million seeded prompts. A privacy flag did not stop a breach.",
-      "sourceUrl": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      "sourceName": "OpenRouter",
+      "title": "The 79% is OpenRouter's November. Closed models still take most of the money.",
+      "sourceUrl": "https://openrouter.ai/state-of-ai/2026"
     },
     {
-      "id": "content-item_2026-12-08_06_a-pause-only-if-china-joins-amodei-says-those-chances-are-very-low_1fa12a05",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "A pause only if China joins. Amodei says those chances are very low.",
-      "sourceUrl": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"
-    },
-    {
-      "id": "content-item_2026-12-08_07_altman-says-the-government-will-set-the-rules-he-does-not-see-an-immedia_06bf2584",
-      "sourceKind": "article",
-      "sourceName": "BBC News",
-      "title": "Altman says the government will set the rules. He does not see an immediate crisis.",
-      "sourceUrl": "https://www.bbc.com/news/articles/c60mdjxzvrero"
-    },
-    {
-      "id": "content-item_2026-12-08_08_the-word-error-rates-are-both-near-10-the-entity-gap-is-8-5-points_d477ee79",
-      "sourceKind": "research",
+      "id": "content-item_2026-12-09_03_the-host-key-changes-at-8pm-https-is-not-affected_58b934a4",
+      "sourceKind": "product",
       "sourceName": "Hugging Face",
-      "title": "The word-error rates are both near 10%. The entity gap is 8.5 points.",
-      "sourceUrl": "https://huggingface.co/blog/voice-code-bench"
+      "title": "The host key changes at 8pm. HTTPS is not affected.",
+      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum"
     },
     {
-      "id": "content-item_2026-12-08_09_0-74-seconds-is-six-recordings-english-only-and-one-voice-is-non-commerc_2ab9838b",
+      "id": "content-item_2026-12-09_04_the-block-is-on-breaking-widely-used-cryptography-fixing-a-weak-seed-is_9e5d683e",
       "sourceKind": "product",
-      "sourceName": "Speakrail",
-      "title": "0.74 seconds is six recordings. English only, and one voice is non-commercial.",
-      "sourceUrl": "https://github.com/speakrail/speakrail"
+      "sourceName": "Anthropic",
+      "title": "The block is on breaking widely used cryptography. Fixing a weak seed is still allowed.",
+      "sourceUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
     },
     {
-      "id": "content-item_2026-12-08_10_the-ban-starts-on-1-january-the-office-could-not-name-a-use-it-stops_7b866971",
-      "sourceKind": "regulation",
-      "sourceName": "Governing",
-      "title": "The ban starts on 1 January. The office could not name a use it stops.",
-      "sourceUrl": "https://www.governing.com/artificial-intelligence/california-bans-ai-from-making-medical-decisions-on-its-own"
+      "id": "content-item_2026-12-09_05_the-first-place-score-is-artificial-analysis-as-of-4-december-the-discou_0d5f0719",
+      "sourceKind": "product",
+      "sourceName": "GitHub Blog",
+      "title": "The first-place score is Artificial Analysis, as of 4 December. The discount ends on 31 December.",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
     },
     {
-      "id": "content-item_2026-12-08_11_langbot-gained-371-stars-today-the-bot-sits-in-the-chat-app-you-already_27841687",
+      "id": "content-item_2026-12-09_06_the-90-is-canva-s-cost-claim-cora-rolls-out-this-week_fe45116b",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "The 90% is Canva's cost claim. Cora rolls out this week.",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    },
+    {
+      "id": "content-item_2026-12-09_07_hub-owners-get-supernori-today-app-only-users-wait-until-next-month_330596fd",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "Hub owners get SuperNori today. App-only users wait until next month.",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    },
+    {
+      "id": "content-item_2026-12-09_08_the-earbuds-are-199-the-meeting-features-are-a-separate-subscription_168f06d5",
+      "sourceKind": "product",
+      "sourceName": "The Verge",
+      "title": "The earbuds are $199. The meeting features are a separate subscription.",
+      "sourceUrl": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+    },
+    {
+      "id": "content-item_2026-12-09_09_general-availability-is-january-2027-the-15-times-is-niantic-s-own-compa_35c58d1d",
+      "sourceKind": "product",
+      "sourceName": "Niantic Spatial",
+      "title": "General availability is January 2027. The 15 times is Niantic's own comparison.",
+      "sourceUrl": "https://www.nianticspatial.com/blog/vega"
+    },
+    {
+      "id": "content-item_2026-12-09_10_the-prototype-is-days-the-long-pole-is-access-experts-and-sign-off_411c5993",
+      "sourceKind": "article",
+      "sourceName": "Anthropic",
+      "title": "The prototype is days. The long pole is access, experts, and sign-off.",
+      "sourceUrl": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+    },
+    {
+      "id": "content-item_2026-12-09_11_basalt-gained-616-stars-today-it-is-a-blackwell-engine-not-a-laptop-app_81954b06",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "LangBot gained 371 stars today. The bot sits in the chat app you already use.",
-      "sourceUrl": "https://github.com/langbot-app/LangBot"
+      "title": "Basalt gained 616 stars today. It is a Blackwell engine, not a laptop app.",
+      "sourceUrl": "https://github.com/jesdga95/basalt"
     },
     {
-      "id": "content-item_2026-12-08_12_opencli-gained-217-stars-today-a-command-runs-with-your-login_bcd40df6",
+      "id": "content-item_2026-12-09_12_open-inspect-gained-122-stars-today-it-is-single-tenant-there-is-no-rele_cdb85327",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "OpenCLI gained 217 stars today. A command runs with your login.",
-      "sourceUrl": "https://github.com/jackwener/OpenCLI"
+      "title": "Open-Inspect gained 122 stars today. It is single-tenant. There is no release tag.",
+      "sourceUrl": "https://github.com/open-inspect/background-agents"
     },
     {
-      "id": "content-item_2026-12-08_13_kev-27b-is-0-851-against-jev-s-0-857-that-is-the-author-s-development-se_7f309519",
+      "id": "content-item_2026-12-09_13_agentic-awesome-skills-gained-114-stars-today-npm-publishing-is-paused_909786c7",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Kev-27B is 0.851 against Jev's 0.857. That is the author's development set.",
-      "sourceUrl": "https://github.com/jaredpalmer/kev"
+      "title": "Agentic Awesome Skills gained 114 stars today. npm publishing is paused.",
+      "sourceUrl": "https://github.com/sickn33/agentic-awesome-skills"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-09_12_open-inspect-gained-122-stars-today-it-is-single-tenant-there-is-no-rele_cdb85327",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/open-inspect/background-agents",
+  "canonicalUrl": "https://github.com/open-inspect/background-agents",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-08T20:08:11Z",
+  "createdAtUtc": "2026-12-08T20:08:11Z",
+  "updatedAtUtc": "2026-12-08T20:08:11Z",
+  "title": "Open-Inspect gained 122 stars today. It is single-tenant. There is no release tag.",
+  "friendlyTitle": "Open-Inspect gained 122 stars today. It is for one trusted team. There is no release tag.",
+  "summary": "Open-Inspect, listed on GitHub Trending today as ColeMurray/background-agents, gained 122 stars in the daily window. The repository now resolves to open-inspect/background-agents and shows about 3,600 stars. The README describes a hosted background coding agent that can work while you do something else, open a pull request, and connect from a web UI, Slack, GitHub, or Linear. It can use Claude, Codex, Grok, or OpenCode Zen. The license is MIT. GitHub lists no releases. The latest commit was about three hours before this issue was assembled.",
+  "friendlySummary": "Open-Inspect, listed on GitHub Trending today as ColeMurray/background-agents, gained 122 stars in the daily window. The repository now resolves to open-inspect/background-agents and shows about 3,600 stars. The README describes a hosted coding agent that can keep working while you do something else, open a pull request, and connect from a web page, Slack, GitHub, or Linear. It can use Claude, Codex, Grok, or OpenCode Zen. The license is MIT. GitHub lists no releases. The latest commit was about three hours before this issue was assembled.",
+  "whyItMatters": "Use it if a trusted team wants a self-hosted queue for coding tasks, not a public multi-tenant service. The README says it is single-tenant only: every user is a trusted member of the same organization. There is no tenant isolation. A star count and a missing release tag are not a production checklist.",
+  "friendlyWhyItMatters": "Use it if a trusted team wants to host its own queue for coding tasks, not a public service for many companies. The README says it is for one organization only. Every user is a trusted member of that organization. There is no wall between tenants. A star count and a missing release tag are not a production checklist.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-09"
+  }
+}

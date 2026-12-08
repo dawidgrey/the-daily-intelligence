@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-09_04_the-block-is-on-breaking-widely-used-cryptography-fixing-a-weak-seed-is_9e5d683e",
+  "sourceKind": "product",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "canonicalUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-08T20:08:11Z",
+  "createdAtUtc": "2026-12-08T20:08:11Z",
+  "updatedAtUtc": "2026-12-08T20:08:11Z",
+  "title": "The block is on breaking widely used cryptography. Fixing a weak seed is still allowed.",
+  "friendlyTitle": "The block is on breaking widely used encryption. Fixing a weak random seed is still allowed.",
+  "summary": "On 8 December, Anthropic updated its Usage Policy and expanded cyber safeguards on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The policy now prohibits using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems that security relies on. The safeguards cover attacks on today's standard algorithms, their post-quantum replacements, and the design of secure communication protocols. Anthropic says they apply to every customer, including the Cyber Verification Program, and are expected to affect less than 0.006% of sessions on Opus.",
+  "friendlySummary": "On 8 December, Anthropic changed its usage rules and added new safety checks on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The rules now ban using Claude to invent new or better ways to break widely used encryption, or to solve the math that security depends on. The checks cover attacks on today's standard algorithms, their post-quantum replacements, and the design of secure communication methods. Anthropic says they apply to every customer, including its verified security program, and are expected to affect less than 0.006% of sessions on Opus.",
+  "whyItMatters": "A block on cryptanalysis is not a block on ordinary security work. Anthropic says the change is not meant to stop you adding encryption to an app, fixing an outdated cipher suite, or replacing a weak random seed. It may still block the design of new cryptography, and math research that overlaps with it, including number theory and computational complexity. A false positive can be reported with /feedback in Claude Code.",
+  "friendlyWhyItMatters": "A block on breaking encryption is not a block on ordinary security work. Anthropic says the change is not meant to stop you adding encryption to an app, fixing an old cipher, or replacing a weak random seed. It may still block the design of new encryption, and math research that overlaps with it, including number theory and computational complexity. If a safe request is blocked by mistake, report it with /feedback in Claude Code.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-09"
+  }
+}
