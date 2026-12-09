@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_02_a-written-rule-got-the-urgent-fixes-to-100-a-dollar-a-call-stayed-at-20_95676892",
+  "sourceKind": "research",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/research/multi-agent-governance",
+  "canonicalUrl": "https://www.anthropic.com/research/multi-agent-governance",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "A written rule got the urgent fixes to 100%. A dollar a call stayed at 20%.",
+  "friendlyTitle": "A written rule got the urgent fixes to 100%. A dollar a call stayed at 20%.",
+  "summary": "Anthropic's 9 December research post describes five ways groups of agents fail together. On one day in August 2026, internal agents hit a shared GitHub hourly limit in 23 of 24 hours. The limit was used up for 31% of that day. The fastest hour ran out after 29 minutes, the median after 38, and the slowest after 57. In a smaller test, 50 Opus 5.5 agents with no guidance merged 20% of urgent fixes within 10 simulated minutes and reviewed 33% of pull requests on the current copy.",
+  "friendlySummary": "Anthropic's 9 December research post describes five ways groups of agents fail together. On one day in August 2026, Anthropic's own agents hit a shared GitHub hourly limit in 23 of 24 hours. The limit was used up for 31% of that day. The fastest hour ran out after 29 minutes, the middle hour after 38, and the slowest after 57. In a smaller test, 50 Opus 5.5 agents with no guidance finished 20% of urgent fixes within 10 simulated minutes. They reviewed 33% of code changes on the current copy.",
+  "whyItMatters": "The useful result is which fix worked. A written instruction, not enforced by code, lifted urgent merges to 100% and correct reviews to 80%, matching a non-agent script. Charging each team $1.00 a call left urgent merges at 20%. Individual quotas and free messaging each reached 81% of urgent merges. Anthropic also checked 50,000 external Claude Code sessions from 12 to 25 October and found agents exhausting a shared limit or overwriting one another's files. No researcher read individual customer sessions. The data is on GitHub. A price is not a rule.",
+  "friendlyWhyItMatters": "The useful result is which fix worked. A written instruction, which the software did not enforce, lifted urgent fixes to 100% and correct reviews to 80%. That matched a plain script. Charging each team $1.00 a call left urgent fixes at 20%. Giving each agent its own small quota, or letting agents message each other, each reached 81% of urgent fixes. Anthropic also checked 50,000 outside Claude Code sessions from 12 to 25 October and found agents using up a shared limit or overwriting one another's files. No researcher read an individual customer's session. The data is on GitHub. A price is not a rule.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_01_the-team-mini-starts-with-zero-files-claude-is-an-admin-opt-in-openai-is_7a5f8e3f",
+  "sourceKind": "product",
+  "sourceName": "Google Cloud",
+  "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+  "canonicalUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "The team mini starts with zero files. Claude is an admin opt-in. OpenAI is next week.",
+  "friendlyTitle": "The shared helper starts with no private files. Claude is a switch an admin turns on. OpenAI is next week.",
+  "summary": "On 9 December, Google began a global rollout of the Gemini agent for Workspace, with specialized agents it calls minis. A team mini gets its own Workspace account and an address such as name@agents.yourcompany.com, and it starts with zero access to private email, chat, or files. Administrators can opt in to Claude Opus 5.5 and Claude Sonnet 5.5 today. OpenAI models inside the agent are a preview next week. Google says both personal and team minis are in preview and will roll out over the next 10 days.",
+  "friendlySummary": "On 9 December, Google started rolling out its Gemini work agent, plus smaller helpers it calls minis. A team mini gets its own work account and an email address such as name@agents.yourcompany.com. It starts with no access to private email, chat, or files. An administrator can turn on Claude Opus 5.5 and Claude Sonnet 5.5 today. OpenAI models inside the agent are a preview next week. Google says both personal and team minis are in preview and will arrive over the next 10 days.",
+  "whyItMatters": "A new agent in Gmail is not the same as a seat you can use this morning. The Workspace post says new Business Standard and Business Plus customers get the agent inside the apps, while Business Starter gets the standalone agent only. Existing customers phase in over the coming weeks, unless they join the beta. Education, Enterprise Starter, and personal Google One accounts are out of this first rollout. External mail still stops for your approval. Google's own benchmarks say agents grounded in its Knowledge Catalog are nearly 4 times more accurate, with up to 33% lower latency and up to 75% fewer tokens. That is Google's bench, not yours.",
+  "friendlyWhyItMatters": "A new helper in Gmail is not the same as a seat you can use this morning. New Business Standard and Business Plus customers get the agent inside the apps. Business Starter gets only the separate agent window. Existing customers get it over the coming weeks, unless they join the early program. Education, Enterprise Starter, and personal Google One accounts are not in this first rollout. Mail to people outside the company still waits for you to approve it. Google's own tests say agents that use its Knowledge Catalog are nearly 4 times more accurate, up to 33% faster, and use up to 75% fewer tokens. That is Google's test, not yours.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_04_the-exchange-test-needed-no-login-the-sharepoint-test-needed-an-editor-m_32a73805",
+  "sourceKind": "article",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+  "canonicalUrl": "https://openai.com/index/vulnerability-response-with-ai",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "The Exchange test needed no login. The SharePoint test needed an editor. Microsoft has a patch.",
+  "friendlyTitle": "The email-server test needed no login. The SharePoint test needed an editor. Microsoft has a patch.",
+  "summary": "OpenAI says Adam Kues of Searchlight Cyber found a serious flaw in .NET on Windows, named NemesIIS, using Codex and Daybreak. The flaw is a chain of logic errors in software shared by Microsoft Exchange Server and SharePoint Server. On the Exchange server OpenAI tested, an attacker could run code without signing in. On the SharePoint server it tested, the same step needed an account allowed to add or edit site content. OpenAI and Searchlight reported the findings to Microsoft and notified CISA.",
+  "friendlySummary": "OpenAI says Adam Kues of Searchlight Cyber found a serious flaw in .NET on Windows, named NemesIIS, using Codex and Daybreak. The flaw is a chain of logic errors in software shared by Microsoft Exchange Server and SharePoint Server. On the Exchange server OpenAI tested, an attacker could run code without signing in. On the SharePoint server it tested, the same step needed an account allowed to add or edit site content. OpenAI and Searchlight reported the findings to Microsoft and notified the US cyber agency.",
+  "whyItMatters": "The practical step is the patch, not the chain. Microsoft's update, CVE-2026-142748, says the flaw reaches beyond Exchange and SharePoint. OpenAI's note tells organizations to check where affected versions of .NET Framework are installed on Windows, apply the updates, and read Microsoft's guidance. A finding on one product does not tell you the risk on the other, which is why the login difference matters for what you patch first.",
+  "friendlyWhyItMatters": "The practical step is the patch, not the chain of errors. Microsoft's update, CVE-2026-142748, says the flaw reaches beyond Exchange and SharePoint. OpenAI's note tells organizations to check where affected versions of .NET Framework are installed on Windows, apply the updates, and read Microsoft's guidance. A finding on one product does not tell you the risk on the other. That is why the login difference matters for what you patch first.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

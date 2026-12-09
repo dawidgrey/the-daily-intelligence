@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_08_the-demo-only-reads-github-a-check-with-no-change-does-not-call-a-model_ea9365aa",
+  "sourceKind": "article",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "canonicalUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "The demo only reads GitHub. A check with no change does not call a model.",
+  "friendlyTitle": "The demo only reads GitHub. A check with no change does not call a model.",
+  "summary": "IBM Research posted on 9 December a CUGA setup that starts from a clock, a webhook, or a poll, then reports in Discord. In the example, a daily report posts at 09:00, a GitHub star posts about a minute after the webhook, and a 30-minute poll stays silent unless something changed. A no-change check in the example took 1.5 seconds and did not call a model. The demo uses one person's read-only GitHub token. It does not comment, label, or merge.",
+  "friendlySummary": "IBM Research posted on 9 December a CUGA setup that starts from a clock, a webhook, or a regular check, then reports in Discord. In the example, a daily report posts at 09:00, a GitHub star posts about a minute after the webhook, and a 30-minute check stays silent unless something changed. A check with no change in the example took 1.5 seconds and did not call a model. The demo uses one person's read-only GitHub token. It does not comment, label, or merge.",
+  "whyItMatters": "An agent that speaks first is useful only if it cannot also act. IBM says the same pattern can post to Slack, WhatsApp, or Telegram by changing one line of YAML, and that users cannot start a team automation from chat. The enterprise version in the post would use a GitHub App with one-hour tokens, not a personal token that dies when it expires. The authors say some answers are slow and some tool calls fail. Install is `pip install cuga`. The leaderboard claims in the post are IBM's.",
+  "friendlyWhyItMatters": "An agent that speaks first is useful only if it cannot also act. IBM says the same pattern can post to Slack, WhatsApp, or Telegram by changing one line of a settings file, and that users cannot start a team automation from chat. The company version in the post would use a GitHub App with one-hour tokens, not a personal token that dies when it expires. The authors say some answers are slow and some tool calls fail. Install is `pip install cuga`. The ranking claims in the post are IBM's.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_05_the-87-is-found-in-the-first-8-hits-funes-was-tuned-on-this-set_26005cd2",
+  "sourceKind": "research",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/recall-eval",
+  "canonicalUrl": "https://huggingface.co/blog/recall-eval",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "The 87 is found in the first 8 hits. Funes was tuned on this set.",
+  "friendlyTitle": "The 87 means the answer was in the first 8 results. Funes was tuned on this test.",
+  "summary": "Hugging Face published recall-eval on 9 December, a set of 676 questions over real coding-agent transcripts in English, Chinese, and Portuguese. It scores whether a memory tool surfaces a message that holds the answer, and it reports reply size so a tool cannot win by dumping the whole transcript. On one English set of 100 questions, funes 1.14.0 scored 38 at the first hit, 79 in the first 5, and 87 in the first 8, with a median reply of 15,656 characters. A keyword search's top 30 missed the answer for 19% to 33% of questions on the coding-agent sets.",
+  "friendlySummary": "Hugging Face published recall-eval on 9 December. It has 676 questions over real coding-agent transcripts in English, Chinese, and Portuguese. It scores whether a memory tool shows a message that holds the answer. It also reports how long the reply is, so a tool cannot win by pasting the whole transcript. On one English set of 100 questions, funes 1.14.0 scored 38 on the first result, 79 in the first 5, and 87 in the first 8. The middle reply was 15,656 characters. A keyword search's top 30 missed the answer for 19% to 33% of questions on the coding-agent sets.",
+  "whyItMatters": "A memory tool that cannot find the message is not a memory. The post says funes was tuned on this dataset, so it is playing at home. Chat transcripts were easy for keyword search. Coding sessions were not, because the answer often sits many tool results away from the words in the question. Version 1.14.0 also runs on Windows, and the install notes list Claude Code, Codex, pi, Google Antigravity, and Hermes. The score is a retrieval test, not a claim that the agent then used the passage correctly.",
+  "friendlyWhyItMatters": "A memory tool that cannot find the message is not a memory. The post says funes was tuned on this dataset, so it is playing at home. Ordinary chat transcripts were easy for keyword search. Coding sessions were not, because the answer often sits many tool results away from the words in the question. Version 1.14.0 also runs on Windows. The install notes list Claude Code, Codex, pi, Google Antigravity, and Hermes. The score tests whether the tool finds the passage. It does not prove the agent then used that passage correctly.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

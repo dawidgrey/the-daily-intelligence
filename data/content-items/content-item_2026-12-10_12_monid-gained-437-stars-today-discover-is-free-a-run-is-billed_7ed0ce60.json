@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_12_monid-gained-437-stars-today-discover-is-free-a-run-is-billed_7ed0ce60",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/monid-ai/monid",
+  "canonicalUrl": "https://github.com/monid-ai/monid",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "Monid gained 437 stars today. Discover is free. A run is billed.",
+  "friendlyTitle": "Monid gained 437 stars today. Looking up a tool is free. Using it is billed.",
+  "summary": "Monid is an MIT-licensed connector layer the README calls \"OpenRouter for agent tools.\" GitHub's TypeScript daily trending list shows 437 stars today and 6,852 in total. The README says one base URL and one key can reach 2,000-plus tools across 72-plus providers. That catalog size is the project's claim. Discover and inspect are free. A run is billed from the raw response, and a vendor error settles at zero.",
+  "friendlySummary": "Monid is an open-source connector layer, under the MIT license. The README calls it \"OpenRouter for agent tools.\" GitHub's TypeScript daily trending list shows 437 stars today and 6,852 in total. The README says one web address and one key can reach more than 2,000 tools across more than 72 providers. That catalog size is the project's claim. Looking up and inspecting a tool are free. A real run is billed from the raw response, and a vendor error costs zero.",
+  "whyItMatters": "If you already pay several tool vendors, this is a way to pick an endpoint at call time by price, health, and latency instead of hard-coding one vendor. Local runs use your own vendor key. The hosted path injects credentials outside the engine. Adding a provider is a pull request in Deno, and the README says the test suite is 188 replay tests with no network. A connector that describes an API is not a guarantee the vendor will answer.",
+  "friendlyWhyItMatters": "If you already pay several tool vendors, this is a way to pick an endpoint at call time by price, health, and speed instead of locking in one vendor in code. A local run uses your own vendor key. The hosted path inserts the key outside the engine. Adding a provider is a pull request, and the README says the test suite is 188 replay tests with no network. A connector that describes an API is not a guarantee the vendor will answer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

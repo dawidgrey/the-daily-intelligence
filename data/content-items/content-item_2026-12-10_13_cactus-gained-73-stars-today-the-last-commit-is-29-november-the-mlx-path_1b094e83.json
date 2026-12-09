@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_13_cactus-gained-73-stars-today-the-last-commit-is-29-november-the-mlx-path_1b094e83",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/cactus-compute/cactus",
+  "canonicalUrl": "https://github.com/cactus-compute/cactus",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "Cactus gained 73 stars today. The last commit is 29 November. The MLX path needs macOS 26.",
+  "friendlyTitle": "Cactus gained 73 stars today. The last code change is 29 November. The Mac path needs macOS 26.",
+  "summary": "Cactus is an Apache-2.0 package for running text, speech, and vision models locally. GitHub's Python daily trending list shows 73 stars today and 15,319 in total. The repo description says the runtime is under 50 MB. The README's install is `pip install -U cactus-compute` on Python 3.9 or later. Needle calls tools, Whistle transcribes speech in seven languages, and Mirage describes images. The last commit on the default branch is 29 November.",
+  "friendlySummary": "Cactus is an open-source package for running text, speech, and vision models on your own machine. The license is Apache 2.0. GitHub's Python daily trending list shows 73 stars today and 15,319 in total. The repo description says the runtime is under 50 MB. Install is `pip install -U cactus-compute` on Python 3.9 or later. Needle calls tools, Whistle turns speech into text in seven languages, and Mirage describes images. The last code change on the main branch is 29 November.",
+  "whyItMatters": "The ordinary path downloads the engine and weights on first use and does not need a cloud key for inference. The separate MLX command is narrower: Apple silicon, macOS 26 or newer, Python 3.12 or newer, the `[mlx]` extra, and Nemotron-H checkpoints. Anonymous usage counts can be turned off with `CACTUS_TELEMETRY=0`. A trending star count is not a new release.",
+  "friendlyWhyItMatters": "The ordinary path downloads the engine and model files on first use and does not need a cloud key to run. The separate Mac path is narrower: Apple silicon, macOS 26 or newer, Python 3.12 or newer, an extra install flag, and Nemotron-H model files. Anonymous usage counts can be turned off with `CACTUS_TELEMETRY=0`. A trending star count is not a new release.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}

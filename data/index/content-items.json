@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-08T20:08:12Z",
+  "generatedAtUtc": "2026-12-09T20:07:15Z",
   "items": [
     {
-      "id": "content-item_2026-12-09_01_the-layers-are-in-the-gemini-app-the-8k-is-an-upscale-not-the-native-fil_e57e32f7",
+      "id": "content-item_2026-12-10_01_the-team-mini-starts-with-zero-files-claude-is-an-admin-opt-in-openai-is_7a5f8e3f",
       "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "The layers are in the Gemini app. The 8K is an upscale, not the native file.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "sourceName": "Google Cloud",
+      "title": "The team mini starts with zero files. Claude is an admin opt-in. OpenAI is next week.",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
     },
     {
-      "id": "content-item_2026-12-09_02_the-79-is-openrouter-s-november-closed-models-still-take-most-of-the-mon_bb3d5394",
+      "id": "content-item_2026-12-10_02_a-written-rule-got-the-urgent-fixes-to-100-a-dollar-a-call-stayed-at-20_95676892",
       "sourceKind": "research",
-      "sourceName": "OpenRouter",
-      "title": "The 79% is OpenRouter's November. Closed models still take most of the money.",
-      "sourceUrl": "https://openrouter.ai/state-of-ai/2026"
-    },
-    {
-      "id": "content-item_2026-12-09_03_the-host-key-changes-at-8pm-https-is-not-affected_58b934a4",
-      "sourceKind": "product",
-      "sourceName": "Hugging Face",
-      "title": "The host key changes at 8pm. HTTPS is not affected.",
-      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum"
-    },
-    {
-      "id": "content-item_2026-12-09_04_the-block-is-on-breaking-widely-used-cryptography-fixing-a-weak-seed-is_9e5d683e",
-      "sourceKind": "product",
       "sourceName": "Anthropic",
-      "title": "The block is on breaking widely used cryptography. Fixing a weak seed is still allowed.",
-      "sourceUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      "title": "A written rule got the urgent fixes to 100%. A dollar a call stayed at 20%.",
+      "sourceUrl": "https://www.anthropic.com/research/multi-agent-governance"
     },
     {
-      "id": "content-item_2026-12-09_05_the-first-place-score-is-artificial-analysis-as-of-4-december-the-discou_0d5f0719",
-      "sourceKind": "product",
-      "sourceName": "GitHub Blog",
-      "title": "The first-place score is Artificial Analysis, as of 4 December. The discount ends on 31 December.",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      "id": "content-item_2026-12-10_03_the-12-8-is-the-nose-the-whole-car-then-got-worse_cb517d00",
+      "sourceKind": "research",
+      "sourceName": "OpenAI",
+      "title": "The 12.8% is the nose. The whole car then got worse.",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra"
     },
     {
-      "id": "content-item_2026-12-09_06_the-90-is-canva-s-cost-claim-cora-rolls-out-this-week_fe45116b",
-      "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "The 90% is Canva's cost claim. Cora rolls out this week.",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
-    },
-    {
-      "id": "content-item_2026-12-09_07_hub-owners-get-supernori-today-app-only-users-wait-until-next-month_330596fd",
-      "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "Hub owners get SuperNori today. App-only users wait until next month.",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
-    },
-    {
-      "id": "content-item_2026-12-09_08_the-earbuds-are-199-the-meeting-features-are-a-separate-subscription_168f06d5",
-      "sourceKind": "product",
-      "sourceName": "The Verge",
-      "title": "The earbuds are $199. The meeting features are a separate subscription.",
-      "sourceUrl": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-    },
-    {
-      "id": "content-item_2026-12-09_09_general-availability-is-january-2027-the-15-times-is-niantic-s-own-compa_35c58d1d",
-      "sourceKind": "product",
-      "sourceName": "Niantic Spatial",
-      "title": "General availability is January 2027. The 15 times is Niantic's own comparison.",
-      "sourceUrl": "https://www.nianticspatial.com/blog/vega"
-    },
-    {
-      "id": "content-item_2026-12-09_10_the-prototype-is-days-the-long-pole-is-access-experts-and-sign-off_411c5993",
+      "id": "content-item_2026-12-10_04_the-exchange-test-needed-no-login-the-sharepoint-test-needed-an-editor-m_32a73805",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "The prototype is days. The long pole is access, experts, and sign-off.",
-      "sourceUrl": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      "sourceName": "OpenAI",
+      "title": "The Exchange test needed no login. The SharePoint test needed an editor. Microsoft has a patch.",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
-      "id": "content-item_2026-12-09_11_basalt-gained-616-stars-today-it-is-a-blackwell-engine-not-a-laptop-app_81954b06",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Basalt gained 616 stars today. It is a Blackwell engine, not a laptop app.",
-      "sourceUrl": "https://github.com/jesdga95/basalt"
+      "id": "content-item_2026-12-10_05_the-87-is-found-in-the-first-8-hits-funes-was-tuned-on-this-set_26005cd2",
+      "sourceKind": "research",
+      "sourceName": "Hugging Face",
+      "title": "The 87 is found in the first 8 hits. Funes was tuned on this set.",
+      "sourceUrl": "https://huggingface.co/blog/recall-eval"
     },
     {
-      "id": "content-item_2026-12-09_12_open-inspect-gained-122-stars-today-it-is-single-tenant-there-is-no-rele_cdb85327",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Open-Inspect gained 122 stars today. It is single-tenant. There is no release tag.",
-      "sourceUrl": "https://github.com/open-inspect/background-agents"
+      "id": "content-item_2026-12-10_06_the-explore-page-is-in-beta-it-is-not-in-the-eu-or-the-uk_827b8056",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "The Explore page is in beta. It is not in the EU or the UK.",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
     },
     {
-      "id": "content-item_2026-12-09_13_agentic-awesome-skills-gained-114-stars-today-npm-publishing-is-paused_909786c7",
+      "id": "content-item_2026-12-10_07_the-million-a-day-is-the-founders-count-about-a-quarter-of-the-7-500-pay_dce2acad",
+      "sourceKind": "product",
+      "sourceName": "TechCrunch",
+      "title": "The million a day is the founders' count. About a quarter of the 7,500 pay.",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+    },
+    {
+      "id": "content-item_2026-12-10_08_the-demo-only-reads-github-a-check-with-no-change-does-not-call-a-model_ea9365aa",
+      "sourceKind": "article",
+      "sourceName": "Hugging Face",
+      "title": "The demo only reads GitHub. A check with no change does not call a model.",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+    },
+    {
+      "id": "content-item_2026-12-10_09_the-41-million-is-the-round-the-20-is-the-founder-told-to-techcrunch_ad7824c4",
+      "sourceKind": "article",
+      "sourceName": "TechCrunch",
+      "title": "The $41 million is the round. The 20% is the founder, told to TechCrunch.",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+      "id": "content-item_2026-12-10_10_the-capabilities-column-is-mostly-yes-the-stock-market-line-is-no_b098f669",
+      "sourceKind": "article",
+      "sourceName": "MIT Technology Review",
+      "title": "The capabilities column is mostly yes. The stock-market line is no.",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+      "id": "content-item_2026-12-10_11_hindsight-gained-1-563-stars-today-the-longmemeval-line-is-january-2026_26124ff4",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Agentic Awesome Skills gained 114 stars today. npm publishing is paused.",
-      "sourceUrl": "https://github.com/sickn33/agentic-awesome-skills"
+      "title": "Hindsight gained 1,563 stars today. The LongMemEval line is January 2026.",
+      "sourceUrl": "https://github.com/hindsightai/hindsight"
+    },
+    {
+      "id": "content-item_2026-12-10_12_monid-gained-437-stars-today-discover-is-free-a-run-is-billed_7ed0ce60",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Monid gained 437 stars today. Discover is free. A run is billed.",
+      "sourceUrl": "https://github.com/monid-ai/monid"
+    },
+    {
+      "id": "content-item_2026-12-10_13_cactus-gained-73-stars-today-the-last-commit-is-29-november-the-mlx-path_1b094e83",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Cactus gained 73 stars today. The last commit is 29 November. The MLX path needs macOS 26.",
+      "sourceUrl": "https://github.com/cactus-compute/cactus"
     }
   ]
 }

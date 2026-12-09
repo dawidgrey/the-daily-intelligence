@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-08T20:08:12Z",
+  "generatedAtUtc": "2026-12-09T20:07:17Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-12-10",
+      "slug": "2026-12-10",
+      "status": "published",
+      "publicationDateUtc": "2026-12-09T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "The team mini starts with zero files. The 12.8% is the nose, not the car. A written rule beat a dollar a call.",
+      "friendlyHeader": "The shared helper starts with no private files. The 12.8% is the front of the car, not the whole car. A written rule beat a dollar a call.",
+      "summary": "Today's brief is for people who already use AI at work and need the access rule, whose number it is, and what is still a simulation. Google is rolling the Gemini agent into Workspace, and a team mini starts with no private files. Mazda's nose panel improved in simulation, then the whole car got worse. In Anthropic's shared rate-limit test, a written rule beat charging a dollar a call.",
+      "friendlySummary": "This issue is for people who already use AI at work and need the access rule, whose number it is, and what is still only a computer test. Google is putting its work agent into Workspace, and a shared helper starts with none of your private files. A panel on the front of a Mazda improved in a simulation, then the whole car got worse. In Anthropic's test of a shared limit, a written rule beat charging a dollar a call.",
+      "itemCount": 13,
+      "href": "issues/2026-12-10.html",
+      "dataUrl": "data/daily-publications/2026-12-10.json"
+    },
     {
       "id": "daily-publication_2026-12-09",
       "slug": "2026-12-09",

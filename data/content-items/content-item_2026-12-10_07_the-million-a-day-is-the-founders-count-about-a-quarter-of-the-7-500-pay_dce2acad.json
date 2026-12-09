@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-10_07_the-million-a-day-is-the-founders-count-about-a-quarter-of-the-7-500-pay_dce2acad",
+  "sourceKind": "product",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-09T20:07:14Z",
+  "createdAtUtc": "2026-12-09T20:07:14Z",
+  "updatedAtUtc": "2026-12-09T20:07:14Z",
+  "title": "The million a day is the founders' count. About a quarter of the 7,500 pay.",
+  "friendlyTitle": "The million a day is the founders' count. About a quarter of the 7,500 pay.",
+  "summary": "TechCrunch reported on 9 December that AgentPhone raised $4.5 million in seed funding so developers can give agents phone numbers and reach people by SMS, RCS, iMessage, WhatsApp, and voice. The founders, Manav and Meet Modi, say agents now make more than a million calls and texts a day, and that revenue has at least doubled every month for six months. The company says it has 7,500 customers, about 25% of them paid, in the US, Canada, and the UK. Investors include Robinhood Ventures, Swift Ventures, Y Combinator, Pioneer Fund, and Rebel Fund.",
+  "friendlySummary": "TechCrunch reported on 9 December that AgentPhone raised $4.5 million so developers can give agents phone numbers and reach people by text, RCS, iMessage, WhatsApp, and voice. The founders, Manav and Meet Modi, say agents now make more than a million calls and texts a day, and that revenue has at least doubled every month for six months. The company says it has 7,500 customers, about 25% of them paid, in the US, Canada, and the UK. Investors include Robinhood Ventures, Swift Ventures, Y Combinator, Pioneer Fund, and Rebel Fund.",
+  "whyItMatters": "A phone number for an agent is a compliance problem before it is a feature. TechCrunch says the founders spent more than half a year getting carrier approvals, and that an agent can sign itself up from a pasted prompt. Billing is per message and per minute, with a few subscription products that drop the per-message charge. The volume and revenue figures are the company's, told to TechCrunch, not an outside audit. The service is not global.",
+  "friendlyWhyItMatters": "A phone number for an agent is a rules problem before it is a feature. TechCrunch says the founders spent more than half a year getting phone-company approvals, and that an agent can sign itself up from a pasted prompt. You pay per message and per minute. A few subscription products drop the per-message charge. The volume and revenue figures are the company's, told to TechCrunch, not an outside check. The service is not global.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-10"
+  }
+}
