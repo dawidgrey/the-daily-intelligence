@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-09T20:07:17Z",
+  "generatedAtUtc": "2026-12-10T20:08:10Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-12-11",
+      "slug": "2026-12-11",
+      "status": "published",
+      "publicationDateUtc": "2026-12-10T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "gpt-5 stops taking calls today. A skill can apply itself. The typical query is 15 seconds of television.",
+      "friendlyHeader": "gpt-5 stops taking calls today. A saved instruction can apply itself. A typical question uses about 15 seconds of television power.",
+      "summary": "Today's brief is for people who already use AI and need the cutoff, the switch, and the number that was left out. Twelve OpenAI model IDs stop accepting API calls today. A saved Gemini skill in Chrome can now apply itself, and sending the email still waits for you. OpenAI's July sample puts a typical ChatGPT or Codex query at 0.33 watt-hours. Training is not in that figure.",
+      "friendlySummary": "This issue is for people who already use AI and need the cutoff, the switch, and the number that was left out. Twelve OpenAI model names stop accepting API calls today. A saved Gemini instruction in Chrome can now apply itself, and sending the email still waits for you. OpenAI's July sample puts a typical ChatGPT or Codex question at 0.33 watt-hours. Training the model is not in that figure.",
+      "itemCount": 13,
+      "href": "issues/2026-12-11.html",
+      "dataUrl": "data/daily-publications/2026-12-11.json"
+    },
     {
       "id": "daily-publication_2026-12-10",
       "slug": "2026-12-10",

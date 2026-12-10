@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_05_the-appeal-was-about-importing-the-model-the-reproduction-claim-was-alre_5e6fac30",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/",
+  "canonicalUrl": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "The appeal was about importing the model. The reproduction claim was already dropped.",
+  "friendlyTitle": "The appeal was about bringing the model into the UK. The claim that it copied the pictures was already dropped.",
+  "summary": "Reuters reported on 10 December that Getty Images lost its appeal in London against Stability AI. The Court of Appeal dismissed Getty's challenge to a High Court decision that had rejected the claim Stability imported an AI model into the UK in breach of copyright. Getty had first sued on the ground that Stable Diffusion reproduced its images. In June 2025 it dropped that part of the case, because the system was trained outside the UK.",
+  "friendlySummary": "Reuters reported on 10 December that Getty Images lost its appeal in London against Stability AI. The Court of Appeal dismissed Getty's challenge to a High Court decision. That earlier decision had rejected the claim that Stability brought an AI model into the UK in breach of copyright. Getty had first sued on the ground that Stable Diffusion reproduced its images. In June 2025 it dropped that part of the case, because the system was trained outside the UK.",
+  "whyItMatters": "This ruling does not say training on copyrighted images is lawful. It says the remaining UK claim, that bringing the trained model into the country was itself an infringing copy, failed on appeal. Stability's general counsel, Christian Dowell, said the ruling resolves the copyright concerns that were the core issue. Getty said the case shows why governments should require more transparency about how works are used, so creators are not left with a long lawsuit. If you use an image generator, the practical line is still the output and the licence, not this appeal.",
+  "friendlyWhyItMatters": "This ruling does not say training on copyrighted images is legal. It says the remaining UK claim failed on appeal. That claim was that bringing the trained model into the country was itself an illegal copy. Stability's general counsel, Christian Dowell, said the ruling resolves the copyright concerns that were the core issue. Getty said the case shows why governments should require more openness about how works are used, so creators are not left with a long lawsuit. If you use an image generator, the practical line is still the picture it makes and the licence, not this appeal.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

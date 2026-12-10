@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_07_the-3-is-last-year-s-figure-the-dispute-comes-back-as-a-generated-report_7b6145c0",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/us/senator-blumenthal-questions-hertzs-use-ai-scanners-inspect-rental-cars-2026-12-10/",
+  "canonicalUrl": "https://www.reuters.com/world/us/senator-blumenthal-questions-hertzs-use-ai-scanners-inspect-rental-cars-2026-12-10/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "The 3% is last year's figure. The dispute comes back as a generated report.",
+  "friendlyTitle": "The 3% is last year's figure. The dispute comes back as a generated report.",
+  "summary": "Reuters reported on 10 December that Senator Richard Blumenthal wrote to Hertz about its AI scanners for returned rental cars. He cited consumer complaints of charges for extremely minor damage not visible to the eye, high administrative fees, and no route to a supervisor. Customers were sent AI-generated reports instead. Hertz began deploying the scanners in 2024. It did not immediately comment to Reuters.",
+  "friendlySummary": "Reuters reported on 10 December that Senator Richard Blumenthal wrote to Hertz about its AI scanners for returned rental cars. He cited customer complaints of charges for extremely minor damage that a person could not see, high admin fees, and no way to speak to a supervisor. Customers were sent AI-generated reports instead. Hertz began deploying the scanners in 2024. It did not immediately comment to Reuters.",
+  "whyItMatters": "The number to keep separate from the complaint is the one Hertz has already used. On last month's earnings call, Hertz said the vast majority of returned vehicles are undamaged, and that it incurs $200 million in unrecovered damage expense. Blumenthal said Hertz last year had the scanners at 11 airport locations and planned 45 more through 2026. He also said Hertz had previously cited a false-positive rate of about 3%, and he asked whether that rate still holds. A scan that bills you is not the same as an employee who can look at the panel with you. If you return a car at one of these sites, photograph the car yourself before you leave the lot.",
+  "friendlyWhyItMatters": "The number to keep separate from the complaint is the one Hertz has already used. On last month's earnings call, Hertz said the vast majority of returned vehicles are undamaged, and that it is left with $200 million in damage costs it does not recover. Blumenthal said Hertz last year had the scanners at 11 airport locations and planned 45 more through 2026. He also said Hertz had previously cited a false-alarm rate of about 3%, and he asked whether that rate still holds. A scan that bills you is not the same as an employee who can look at the panel with you. If you return a car at one of these sites, photograph the car yourself before you leave the lot.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

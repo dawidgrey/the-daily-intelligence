@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_02_the-skill-can-apply-itself-sending-the-email-still-waits-for-you_e44053f2",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "canonicalUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "The skill can apply itself. Sending the email still waits for you.",
+  "friendlyTitle": "The saved instruction can apply itself. Sending the email still waits for you.",
+  "summary": "On 10 December, Google added three updates to skills in Gemini in Chrome. A skill can now carry reference files, such as a style guide or a checklist. You can build one by chatting with Gemini, which asks clarifying questions, or import and download skills in the open SKILL.md format. Gemini can also apply a saved skill on its own when it matches the page and the task. Google says people have created millions of skills since the feature launched.",
+  "friendlySummary": "On 10 December, Google added three updates to skills in Gemini in Chrome. A skill is a saved set of instructions. It can now include reference files, such as a style guide or a checklist. You can build one by chatting with Gemini, which asks follow-up questions, or import and download skills in the open SKILL.md format. Gemini can also apply a saved skill on its own when it matches the page and the task. Google says people have created millions of skills since the feature launched.",
+  "whyItMatters": "Automatic is a switch, not a new permission. You can turn automatic use off for each skill, and you can still run one yourself with a slash or the plus button. Before a skill is saved, Google says it is scanned by VirusTotal for prompt injection and for links to known malware, malicious domains, or phishing sites. Gemini still asks before sensitive actions, including sending an email or adding a calendar event. The rollout is Chrome desktop, in the regions and languages where Gemini in Chrome is already available.",
+  "friendlyWhyItMatters": "Automatic is a switch, not a new permission. You can turn automatic use off for each skill, and you can still run one yourself with a slash or the plus button. Before a skill is saved, Google says it is scanned by VirusTotal for hidden instructions and for links to known malware, bad domains, or phishing sites. Gemini still asks before sensitive actions, including sending an email or adding a calendar event. The rollout is Chrome on a computer, in the regions and languages where Gemini in Chrome is already available.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

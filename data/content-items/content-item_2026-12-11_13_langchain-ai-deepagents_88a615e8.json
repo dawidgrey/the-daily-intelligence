@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_13_langchain-ai-deepagents_88a615e8",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/langchain-ai/deepagents",
+  "canonicalUrl": "https://github.com/langchain-ai/deepagents",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "langchain-ai/deepagents",
+  "friendlyTitle": "Deep Agents is a ready-made harness for long agent jobs",
+  "summary": "LangChain's deepagents repository added 39 stars on today's Python trending list and sits at about 31,900 stars. It is an opinionated agent harness on top of LangGraph: planning, a filesystem, sub-agents, skills, and context management in one package. It is model-agnostic for any tool-calling model, including a local one. The README's security note says the agent can do anything its tools allow.",
+  "friendlySummary": "LangChain's deepagents repository added 39 stars on today's Python trending list and sits at about 31,900 stars. It is an opinionated agent harness on top of LangGraph: planning, a filesystem, sub-agents, skills, and context management in one package. It works with any model that can call tools, including a local one. The README's security note says the agent can do anything its tools allow.",
+  "whyItMatters": "Use it when you want the harness without assembling filesystem, delegation, and summarization yourself. Human approval can sit in front of a tool call: approve, edit, or reject before it runs. A separate terminal coding agent, Deep Agents Code, installs with one command if you want that surface instead of the library. Put the boundary on the sandbox and the tools, not on a hope that the model will refuse. The JavaScript package is deepagentsjs.",
+  "friendlyWhyItMatters": "Use it when you want the harness without assembling filesystem, delegation, and summarization yourself. A person can sit in front of a tool call and approve, edit, or reject it before it runs. A separate terminal coding agent, Deep Agents Code, installs with one command if you want that surface instead of the library. Put the limit on the sandbox and the tools, not on a hope that the model will refuse. The JavaScript package is deepagentsjs.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

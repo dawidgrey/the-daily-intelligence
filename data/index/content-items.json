@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-09T20:07:15Z",
+  "generatedAtUtc": "2026-12-10T20:08:09Z",
   "items": [
     {
-      "id": "content-item_2026-12-10_01_the-team-mini-starts-with-zero-files-claude-is-an-admin-opt-in-openai-is_7a5f8e3f",
+      "id": "content-item_2026-12-11_01_gpt-5-and-o3-stop-taking-api-calls-today-the-replacement-is-not-only-a-n_66192c63",
       "sourceKind": "product",
-      "sourceName": "Google Cloud",
-      "title": "The team mini starts with zero files. Claude is an admin opt-in. OpenAI is next week.",
-      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      "sourceName": "OpenAI",
+      "title": "gpt-5 and o3 stop taking API calls today. The replacement is not only a new name.",
+      "sourceUrl": "https://platform.openai.com/docs/deprecations"
     },
     {
-      "id": "content-item_2026-12-10_02_a-written-rule-got-the-urgent-fixes-to-100-a-dollar-a-call-stayed-at-20_95676892",
+      "id": "content-item_2026-12-11_02_the-skill-can-apply-itself-sending-the-email-still-waits-for-you_e44053f2",
+      "sourceKind": "product",
+      "sourceName": "Google",
+      "title": "The skill can apply itself. Sending the email still waits for you.",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    },
+    {
+      "id": "content-item_2026-12-11_03_safer-ai-was-32-cheaper-access-was-27-they-are-not-the-same-ask_fc28d828",
       "sourceKind": "research",
-      "sourceName": "Anthropic",
-      "title": "A written rule got the urgent fixes to 100%. A dollar a call stayed at 20%.",
-      "sourceUrl": "https://www.anthropic.com/research/multi-agent-governance"
+      "sourceName": "Anthropic Institute",
+      "title": "Safer AI was 32%. Cheaper access was 27%. They are not the same ask.",
+      "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
     },
     {
-      "id": "content-item_2026-12-10_03_the-12-8-is-the-nose-the-whole-car-then-got-worse_cb517d00",
+      "id": "content-item_2026-12-11_04_the-typical-query-is-0-33-watt-hours-training-is-not-in-that-number_e7643182",
       "sourceKind": "research",
       "sourceName": "OpenAI",
-      "title": "The 12.8% is the nose. The whole car then got worse.",
-      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      "title": "The typical query is 0.33 watt-hours. Training is not in that number.",
+      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
     },
     {
-      "id": "content-item_2026-12-10_04_the-exchange-test-needed-no-login-the-sharepoint-test-needed-an-editor-m_32a73805",
+      "id": "content-item_2026-12-11_05_the-appeal-was-about-importing-the-model-the-reproduction-claim-was-alre_5e6fac30",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "The appeal was about importing the model. The reproduction claim was already dropped.",
+      "sourceUrl": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/"
+    },
+    {
+      "id": "content-item_2026-12-11_06_three-drafts-none-of-them-is-a-rule-yet_8c788fa8",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Three drafts. None of them is a rule yet.",
+      "sourceUrl": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
+    },
+    {
+      "id": "content-item_2026-12-11_07_the-3-is-last-year-s-figure-the-dispute-comes-back-as-a-generated-report_7b6145c0",
       "sourceKind": "article",
-      "sourceName": "OpenAI",
-      "title": "The Exchange test needed no login. The SharePoint test needed an editor. Microsoft has a patch.",
-      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
+      "sourceName": "Reuters",
+      "title": "The 3% is last year's figure. The dispute comes back as a generated report.",
+      "sourceUrl": "https://www.reuters.com/world/us/senator-blumenthal-questions-hertzs-use-ai-scanners-inspect-rental-cars-2026-12-10/"
     },
     {
-      "id": "content-item_2026-12-10_05_the-87-is-found-in-the-first-8-hits-funes-was-tuned-on-this-set_26005cd2",
+      "id": "content-item_2026-12-11_08_financing-for-the-anthropic-campus-is-not-closed-work-pauses-until-it-is_7a1ebe56",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Financing for the Anthropic campus is not closed. Work pauses until it is.",
+      "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+    },
+    {
+      "id": "content-item_2026-12-11_09_the-draft-merge-request-is-the-limit-it-does-not-merge-itself_13272561",
+      "sourceKind": "product",
+      "sourceName": "Proton",
+      "title": "The draft merge request is the limit. It does not merge itself.",
+      "sourceUrl": "https://proton.me/lumo/code"
+    },
+    {
+      "id": "content-item_2026-12-11_10_sixteen-of-the-tests-now-show-their-setup-a-score-without-the-setup-is-n_3b535143",
       "sourceKind": "research",
       "sourceName": "Hugging Face",
-      "title": "The 87 is found in the first 8 hits. Funes was tuned on this set.",
-      "sourceUrl": "https://huggingface.co/blog/recall-eval"
+      "title": "Sixteen of the tests now show their setup. A score without the setup is not reusable.",
+      "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office"
     },
     {
-      "id": "content-item_2026-12-10_06_the-explore-page-is-in-beta-it-is-not-in-the-eu-or-the-uk_827b8056",
-      "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "The Explore page is in beta. It is not in the EU or the UK.",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-    },
-    {
-      "id": "content-item_2026-12-10_07_the-million-a-day-is-the-founders-count-about-a-quarter-of-the-7-500-pay_dce2acad",
-      "sourceKind": "product",
-      "sourceName": "TechCrunch",
-      "title": "The million a day is the founders' count. About a quarter of the 7,500 pay.",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-    },
-    {
-      "id": "content-item_2026-12-10_08_the-demo-only-reads-github-a-check-with-no-change-does-not-call-a-model_ea9365aa",
-      "sourceKind": "article",
-      "sourceName": "Hugging Face",
-      "title": "The demo only reads GitHub. A check with no change does not call a model.",
-      "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
-    },
-    {
-      "id": "content-item_2026-12-10_09_the-41-million-is-the-round-the-20-is-the-founder-told-to-techcrunch_ad7824c4",
-      "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "The $41 million is the round. The 20% is the founder, told to TechCrunch.",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-    },
-    {
-      "id": "content-item_2026-12-10_10_the-capabilities-column-is-mostly-yes-the-stock-market-line-is-no_b098f669",
-      "sourceKind": "article",
-      "sourceName": "MIT Technology Review",
-      "title": "The capabilities column is mostly yes. The stock-market line is no.",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-    },
-    {
-      "id": "content-item_2026-12-10_11_hindsight-gained-1-563-stars-today-the-longmemeval-line-is-january-2026_26124ff4",
+      "id": "content-item_2026-12-11_11_minimax-ai-minimax-code_0110eaac",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Hindsight gained 1,563 stars today. The LongMemEval line is January 2026.",
-      "sourceUrl": "https://github.com/hindsightai/hindsight"
+      "title": "MiniMax-AI/minimax-code",
+      "sourceUrl": "https://github.com/MiniMax-AI/minimax-code"
     },
     {
-      "id": "content-item_2026-12-10_12_monid-gained-437-stars-today-discover-is-free-a-run-is-billed_7ed0ce60",
+      "id": "content-item_2026-12-11_12_majidmanzarpour-threejs-game-skills_8b6ea46b",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Monid gained 437 stars today. Discover is free. A run is billed.",
-      "sourceUrl": "https://github.com/monid-ai/monid"
+      "title": "majidmanzarpour/threejs-game-skills",
+      "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills"
     },
     {
-      "id": "content-item_2026-12-10_13_cactus-gained-73-stars-today-the-last-commit-is-29-november-the-mlx-path_1b094e83",
+      "id": "content-item_2026-12-11_13_langchain-ai-deepagents_88a615e8",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Cactus gained 73 stars today. The last commit is 29 November. The MLX path needs macOS 26.",
-      "sourceUrl": "https://github.com/cactus-compute/cactus"
+      "title": "langchain-ai/deepagents",
+      "sourceUrl": "https://github.com/langchain-ai/deepagents"
     }
   ]
 }

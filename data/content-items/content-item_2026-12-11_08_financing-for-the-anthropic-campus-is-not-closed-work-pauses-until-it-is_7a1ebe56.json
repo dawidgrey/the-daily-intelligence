@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_08_financing-for-the-anthropic-campus-is-not-closed-work-pauses-until-it-is_7a1ebe56",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+  "canonicalUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "Financing for the Anthropic campus is not closed. Work pauses until it is.",
+  "friendlyTitle": "The money for the Anthropic data center is not finished. Work stops until it is.",
+  "summary": "Reuters reported that Nvidia-backed Nscale is pausing construction at its West Virginia Monarch Compute Campus, a site meant to supply computing power to Anthropic. Nscale said late Wednesday that full financing is not yet secured and that current market conditions are stretching the close. It expects work to resume once financing closes, in the first quarter of 2027. The campus is part of a planned capital program of more than $69 billion and sits inside Nscale's $45 billion computing deal with Anthropic.",
+  "friendlySummary": "Reuters reported that Nvidia-backed Nscale is pausing construction at its West Virginia Monarch Compute Campus, a site meant to supply computing power to Anthropic. Nscale said late Wednesday that full financing is not yet secured and that current market conditions are stretching the close. It expects work to resume once financing closes, in the first quarter of 2027. The campus is part of a planned capital program of more than $69 billion and sits inside Nscale's $45 billion computing deal with Anthropic.",
+  "whyItMatters": "A signed computing deal is not a switched-on data center. Nscale said the wind-down will happen in stages. On Wednesday it also scrapped a $1.65 billion deal to buy Anyscale, after delaying a US listing earlier this year. Shares of CoreWeave, Nebius, and Iren fell 3% to 4% on Thursday. Nvidia's delayed quarterly filing warned that funding constraints, construction delays, and power shortages among these cloud providers could slow rollouts and weigh on Nvidia's future revenue. If your plan assumes that Anthropic capacity from this campus arrives on the old date, the date to use is the financing close, which Nscale now puts in the first quarter of 2027.",
+  "friendlyWhyItMatters": "A signed computing deal is not a switched-on data center. Nscale said the wind-down will happen in stages. On Wednesday it also scrapped a $1.65 billion deal to buy Anyscale, after delaying a US listing earlier this year. Shares of CoreWeave, Nebius, and Iren fell 3% to 4% on Thursday. Nvidia's delayed quarterly filing warned that funding limits, construction delays, and power shortages among these cloud providers could slow rollouts and weigh on Nvidia's future revenue. If your plan assumes that Anthropic capacity from this campus arrives on the old date, the date to use is the financing close, which Nscale now puts in the first quarter of 2027.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

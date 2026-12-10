@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_09_the-draft-merge-request-is-the-limit-it-does-not-merge-itself_13272561",
+  "sourceKind": "product",
+  "sourceName": "Proton",
+  "sourceUrl": "https://proton.me/lumo/code",
+  "canonicalUrl": "https://proton.me/lumo/code",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "The draft merge request is the limit. It does not merge itself.",
+  "friendlyTitle": "The draft code change is the limit. It does not merge itself.",
+  "summary": "Proton's product page describes Lumo Code, an open-source coding agent that runs in the terminal. You describe a task, it reads the project, and you review changes with Ctrl+R. Plan mode explores without editing. Ask mode requests permission before changes or commands. A signed session record can be checked with lumo verify. Hunting mode can watch connected sources for errors, prepare a patch, and open a draft merge request. The page says it never merges without your approval.",
+  "friendlySummary": "Proton's product page describes Lumo Code, an open-source coding agent that runs in the terminal. You describe a task, it reads the project, and you review changes with Ctrl+R. Plan mode explores without editing files. Ask mode requests permission before changes or commands. A signed session record can be checked with lumo verify. Hunting mode can watch connected sources for errors, prepare a patch, and open a draft merge request. The page says it never merges without your approval.",
+  "whyItMatters": "Private is a setting, and it has edges. Requests to Lumo's own servers are encrypted in transit, are not kept in server logs, and are not used to train models, Proton says. Saved sessions use zero-access encryption. Privacy mode can replace sensitive terms with placeholders on your computer before a request goes out. Lumo Code is included in paid Lumo plans and still needs an API key. Lumo Ultra includes $50 a month in API credits, shared with your own projects. A local model through Ollama or LM Studio stays on your machine. A key for another provider follows that provider's pricing and privacy policy. The source is at github.com/ProtonLumo/lumo-code.",
+  "friendlyWhyItMatters": "Private is a setting, and it has edges. Requests to Lumo's own servers are encrypted on the way, are not kept in server logs, and are not used to train models, Proton says. Saved sessions use zero-access encryption, which means Proton says it cannot read them. Privacy mode can replace sensitive words with placeholders on your computer before a request goes out. Lumo Code is included in paid Lumo plans and still needs an API key. Lumo Ultra includes $50 a month in API credits, shared with your own projects. A local model through Ollama or LM Studio stays on your machine. A key for another provider follows that provider's price and privacy rules. The source is at github.com/ProtonLumo/lumo-code.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

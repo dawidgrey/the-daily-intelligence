@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_11_minimax-ai-minimax-code_0110eaac",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/MiniMax-AI/minimax-code",
+  "canonicalUrl": "https://github.com/MiniMax-AI/minimax-code",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "MiniMax-AI/minimax-code",
+  "friendlyTitle": "MiniMax Code is an open coding agent you can run with your own key",
+  "summary": "MiniMax Code was the top fresh AI repository on today's TypeScript trending list, with 200 stars today and about 2,900 overall. Version 0.8.5 is an open-source coding harness: a terminal interface, a headless runner, TypeScript and Python SDKs, and an Agent Client Protocol server. The README cites arXiv:2612.13801, added in a commit on 10 December. The paper says the same M4 checkpoint, run across eight harnesses on 230 tasks, showed top scores converging while token cost varied nearly threefold.",
+  "friendlySummary": "MiniMax Code was the top fresh AI repository on today's TypeScript trending list, with 200 stars today and about 2,900 overall. Version 0.8.5 is an open-source coding harness: a terminal interface, a headless runner, TypeScript and Python SDKs, and an Agent Client Protocol server. The README cites a paper, arXiv:2612.13801, added in a commit on 10 December. The paper says the same M4 checkpoint, run across eight harnesses on 230 tasks, showed top scores coming together while token cost varied nearly threefold.",
+  "whyItMatters": "Use it with a MiniMax account or your own key on OpenAI, Anthropic, or Gemini protocols. The default path batches tool calls inside a QuickJS sandbox instead of sending one tool result per turn. Pass --no-ptc if you want direct tool calls. The paper's claim, which is theirs, is that MiniMax Code matched Claude Code's quality on that 230-task set with 57% fewer tokens, and that no harness in the comparison scored higher on fewer tokens. That is one checkpoint and one task set, not a receipt for your repository. Background shell commands can run up to 24 hours. A draft review is mcode exec review, not an automatic merge.",
+  "friendlyWhyItMatters": "Use it with a MiniMax account or your own key on OpenAI, Anthropic, or Gemini protocols. The default path batches tool calls inside a QuickJS sandbox instead of sending one tool result per turn. Pass --no-ptc if you want direct tool calls. The paper's claim, which is theirs, is that MiniMax Code matched Claude Code's quality on that 230-task set with 57% fewer tokens, and that no harness in the comparison scored higher on fewer tokens. That is one checkpoint and one task set, not a receipt for your repository. Background shell commands can run up to 24 hours. A draft review is mcode exec review, not an automatic merge.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

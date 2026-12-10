@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-11",
+  "slug": "2026-12-11",
+  "status": "published",
+  "publicationDateUtc": "2026-12-10T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "gpt-5 stops taking calls today. A skill can apply itself. The typical query is 15 seconds of television.",
+  "friendlyHeader": "gpt-5 stops taking calls today. A saved instruction can apply itself. A typical question uses about 15 seconds of television power.",
+  "summary": "Today's brief is for people who already use AI and need the cutoff, the switch, and the number that was left out. Twelve OpenAI model IDs stop accepting API calls today. A saved Gemini skill in Chrome can now apply itself, and sending the email still waits for you. OpenAI's July sample puts a typical ChatGPT or Codex query at 0.33 watt-hours. Training is not in that figure.",
+  "friendlySummary": "This issue is for people who already use AI and need the cutoff, the switch, and the number that was left out. Twelve OpenAI model names stop accepting API calls today. A saved Gemini instruction in Chrome can now apply itself, and sending the email still waits for you. OpenAI's July sample puts a typical ChatGPT or Codex question at 0.33 watt-hours. Training the model is not in that figure.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-11_01_gpt-5-and-o3-stop-taking-api-calls-today-the-replacement-is-not-only-a-n_66192c63",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_02_the-skill-can-apply-itself-sending-the-email-still-waits-for-you_e44053f2",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_03_safer-ai-was-32-cheaper-access-was-27-they-are-not-the-same-ask_fc28d828",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_04_the-typical-query-is-0-33-watt-hours-training-is-not-in-that-number_e7643182",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_05_the-appeal-was-about-importing-the-model-the-reproduction-claim-was-alre_5e6fac30",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_06_three-drafts-none-of-them-is-a-rule-yet_8c788fa8",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_07_the-3-is-last-year-s-figure-the-dispute-comes-back-as-a-generated-report_7b6145c0",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_08_financing-for-the-anthropic-campus-is-not-closed-work-pauses-until-it-is_7a1ebe56",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_09_the-draft-merge-request-is-the-limit-it-does-not-merge-itself_13272561",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_10_sixteen-of-the-tests-now-show-their-setup-a-score-without-the-setup-is-n_3b535143",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_11_minimax-ai-minimax-code_0110eaac",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_12_majidmanzarpour-threejs-game-skills_8b6ea46b",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-11_13_langchain-ai-deepagents_88a615e8",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-11.json",
+    "itemCount": 13
+  }
+}

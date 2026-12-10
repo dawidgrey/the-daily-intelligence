@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_06_three-drafts-none-of-them-is-a-rule-yet_8c788fa8",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/",
+  "canonicalUrl": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "Three drafts. None of them is a rule yet.",
+  "friendlyTitle": "Three drafts. None of them is a rule yet.",
+  "summary": "Reuters reported on 10 December that Britain's AI Security Institute published the first drafts of voluntary standards for the most advanced AI systems. The three documents cover knowing when a system goes wrong and being able to step in, transparency about how fast development is moving, and checking and documenting risks. The institute says the drafts are meant to give governments and the public a clearer view of how such systems are built.",
+  "friendlySummary": "Reuters reported on 10 December that Britain's AI Security Institute published the first drafts of voluntary standards for the most advanced AI systems. The three documents cover knowing when a system goes wrong and being able to step in, being open about how fast development is moving, and checking and writing down risks. The institute says the drafts are meant to give governments and the public a clearer view of how such systems are built.",
+  "whyItMatters": "A draft is not a compliance deadline. Reuters says the publication is meant to support Prime Minister Andy Burnham at next week's G20 meeting in Miami, with a hoped-for agreement at the leaders' summit in Manchester next year. The standards are voluntary. Britain may have a hard sell with the United States and China. The practical read, for anyone shipping a frontier model or buying one, is the three tests the drafts name: can a person intervene, can an outsider see the pace, and is the risk check written down.",
+  "friendlyWhyItMatters": "A draft is not a deadline you have to meet. Reuters says the publication is meant to support Prime Minister Andy Burnham at next week's G20 meeting in Miami, with a hoped-for agreement at the leaders' summit in Manchester next year. The standards are voluntary. Britain may have a hard sell with the United States and China. The practical read, for anyone shipping an advanced model or buying one, is the three tests the drafts name: can a person step in, can an outsider see the pace, and is the risk check written down.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

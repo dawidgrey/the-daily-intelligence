@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_01_gpt-5-and-o3-stop-taking-api-calls-today-the-replacement-is-not-only-a-n_66192c63",
+  "sourceKind": "product",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://platform.openai.com/docs/deprecations",
+  "canonicalUrl": "https://platform.openai.com/docs/deprecations",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "gpt-5 and o3 stop taking API calls today. The replacement is not only a new name.",
+  "friendlyTitle": "gpt-5 and o3 stop taking API calls today. The replacement is not only a new name.",
+  "summary": "OpenAI's deprecations page lists a shutdown today, 11 December 2026, for gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, and o3-pro, including the dated snapshots. The recommended replacements are gpt-6.2-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, and gpt-6-luna for gpt-5-nano. gpt-5-pro and o3-pro move to gpt-6.2-sol with reasoning.mode set to pro in the Responses API. Notice went out on 11 June. Fine-tuned copies follow the same shutdown as their base model.",
+  "friendlySummary": "OpenAI's retirement page lists a shutdown today, 11 December 2026, for gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, and o3-pro, including the dated copies of those names. The suggested replacements are gpt-6.2-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, and gpt-6-luna for gpt-5-nano. gpt-5-pro and o3-pro move to gpt-6.2-sol with reasoning mode set to pro in the Responses API. Notice went out on 11 June. Fine-tuned copies follow the same shutdown as their base model.",
+  "whyItMatters": "A call that still names gpt-5 or o3 fails after the shutdown, even if the app around it has not changed. The pro replacements are not a straight rename: they need the Responses API and a reasoning mode. On 15 December, OpenAI also stops accepting new self-serve fine-tuning jobs, earlier than the previous 6 January date. Existing fine-tuned models can still be used for inference until their base model shuts down. Check the model ID in the config, not the product name on the website.",
+  "friendlyWhyItMatters": "A call that still names gpt-5 or o3 fails after the shutdown, even if the app around it has not changed. The pro replacements are not a straight rename. They need the Responses API and a reasoning mode. On 15 December, OpenAI also stops taking new self-serve fine-tuning jobs, earlier than the old 6 January date. Existing fine-tuned models can still answer until their base model shuts down. Check the model name in the settings file, not the product name on the website.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

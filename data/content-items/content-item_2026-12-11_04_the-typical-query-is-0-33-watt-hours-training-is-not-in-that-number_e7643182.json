@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_04_the-typical-query-is-0-33-watt-hours-training-is-not-in-that-number_e7643182",
+  "sourceKind": "research",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "canonicalUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "The typical query is 0.33 watt-hours. Training is not in that number.",
+  "friendlyTitle": "A typical question uses 0.33 watt-hours. Training the model is not in that number.",
+  "summary": "OpenAI's 9 December report estimates the water and electricity used to answer ChatGPT and Codex queries in July 2026, from real requests at the data centers that served them. A query is one request and everything required to answer it, including cooling and spare equipment. Median electricity was 0.33 watt-hours, about 15 seconds of television. The average was 2.9 watt-hours. Median water consumed at the data center was 0.002 milliliters. The average was 0.97 milliliters. For U.S. sites, water used to generate the electricity had a median of 0.91 milliliters and an average of 11.",
+  "friendlySummary": "OpenAI's 9 December report estimates the water and electricity used to answer ChatGPT and Codex questions in July 2026, from real requests at the data centers that served them. A question here means one request and everything required to answer it, including cooling and spare equipment. The middle electricity use was 0.33 watt-hours, about 15 seconds of television. The average was 2.9 watt-hours. The middle amount of water used at the data center was 0.002 milliliters. The average was 0.97 milliliters. For U.S. sites, water used to make the electricity had a middle value of 0.91 milliliters and an average of 11.",
+  "whyItMatters": "The median and the average are not the same query, and they should not be added. A small share of long jobs, such as a Codex run over lab data, pulls the average up. In this sample the average electricity, 2.9 watt-hours, sits above the 90th percentile, 2.7. The study covers just over a quarter of OpenAI's inference capacity. It does not include training, API traffic, building data centers, or making chips. For one recent flagship model, pretraining so far works out to about 2.43 watt-hours per query, a figure that falls as the model serves more queries. From March to July, average electricity per query fell 27% and average onsite water fell 49%, even as the average query used more tokens. A bottle of water is about 250,000 median onsite-water queries, or 500 at the 90th percentile. That comparison is volume at the data center, not the power plant.",
+  "friendlyWhyItMatters": "The middle value and the average are not the same question, and they should not be added. A small share of long jobs, such as a Codex run over lab data, pulls the average up. In this sample the average electricity, 2.9 watt-hours, sits above the 90th percentile, 2.7. The study covers just over a quarter of OpenAI's answering capacity. It does not include training, API traffic, building data centers, or making chips. For one recent flagship model, pretraining so far works out to about 2.43 watt-hours per question, a figure that falls as the model answers more questions. From March to July, average electricity per question fell 27% and average water at the data center fell 49%, even as the average question used more tokens. A bottle of water is about 250,000 middle onsite-water questions, or 500 at the 90th percentile. That comparison is water at the data center, not at the power plant.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}

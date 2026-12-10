@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-11_10_sixteen-of-the-tests-now-show-their-setup-a-score-without-the-setup-is-n_3b535143",
+  "sourceKind": "research",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "canonicalUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-10T20:08:08Z",
+  "createdAtUtc": "2026-12-10T20:08:08Z",
+  "updatedAtUtc": "2026-12-10T20:08:08Z",
+  "title": "Sixteen of the tests now show their setup. A score without the setup is not reusable.",
+  "friendlyTitle": "Sixteen of the tests now show their setup. A score without the setup is not reusable.",
+  "summary": "On 10 December, Hugging Face and the EvalEval coalition published standardized records for an initial 16 of the evaluations in the European Commission's 9 December report on harmful manipulation. The Commission report covers 19 benchmarks across 10 scenarios, from mental-health harms to fraud and agent manipulation. The public cards were run in Inspect AI. The authors primarily tested GPT-6 Luna, Claude Sonnet 5.5, and Gemini 3.8 Flash through developer APIs, with generation settings matched to free-tier defaults.",
+  "friendlySummary": "On 10 December, Hugging Face and the EvalEval coalition published standardized records for an initial 16 of the evaluations in the European Commission's 9 December report on harmful manipulation. The Commission report covers 19 benchmarks across 10 scenarios, from mental-health harms to fraud and agent manipulation. The public cards were run in Inspect AI. The authors primarily tested GPT-6 Luna, Claude Sonnet 5.5, and Gemini 3.8 Flash through developer APIs, with generation settings matched to free-tier defaults.",
+  "whyItMatters": "A leaderboard number is not the test. Most of these runs used minimal system prompts and no consumer chat tools such as web search or memory. That is a different product from the chatbot a person opens. The cards are meant to show which tasks were selected, whether prompts were repeated, and which models acted as simulated users or judges. Hugging Face says the post is an independent write-up of public results, not an official Commission statement. If you are comparing models on manipulation risk, start with the card, not the headline score.",
+  "friendlyWhyItMatters": "A leaderboard number is not the test. Most of these runs used minimal system prompts and no consumer chat tools such as web search or memory. That is a different product from the chatbot a person opens. The cards are meant to show which tasks were selected, whether prompts were repeated, and which models acted as simulated users or judges. Hugging Face says the post is an independent write-up of public results, not an official Commission statement. If you are comparing models on manipulation risk, start with the card, not the headline score.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-11"
+  }
+}
