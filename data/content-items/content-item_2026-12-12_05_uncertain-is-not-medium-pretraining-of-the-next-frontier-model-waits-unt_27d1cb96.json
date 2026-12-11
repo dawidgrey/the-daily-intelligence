@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_05_uncertain-is-not-medium-pretraining-of-the-next-frontier-model-waits-unt_27d1cb96",
+  "sourceKind": "research",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
+  "canonicalUrl": "https://www.anthropic.com/news/risk-report-updates",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "Uncertain is not medium. Pretraining of the next frontier model waits until January.",
+  "friendlyTitle": "Uncertain is not medium. Training of the next frontier model waits until January.",
+  "summary": "On 10 December, Anthropic updated two ratings from its August Risk Report. Catastrophic risk from misalignment stays \"low,\" and Anthropic says it has increased since August. The company says this update is not based on an internal incident. Automated AI research and development moves from \"low\" to \"uncertain.\" Anthropic's definition of uncertain is that it can no longer confidently say the risk is low, and that medium or high would be an overstatement. The internal model in the update is called Model 7.",
+  "friendlySummary": "On 10 December, Anthropic updated two ratings from its August Risk Report. The risk of a model going badly out of line stays \"low,\" and Anthropic says it has increased since August. The company says this update is not based on an internal incident. The risk from using AI to do AI research moves from \"low\" to \"uncertain.\" Anthropic's definition of uncertain is that it can no longer confidently say the risk is low, and that medium or high would be an overstatement. The internal model in the update is called Model 7.",
+  "whyItMatters": "The date that changes a plan is the pretraining delay, not the adjective. Anthropic says it has delayed pretraining of its next frontier model until January, while it improves weight security and alignment, and that it will delay further if that work is not good enough. Smaller research, experimental pretraining runs, and post-training of existing base models continue. Anthropic expects that smaller work to recover some, but not all, of the lost time. A 14-day wait before new frontier models are used for capabilities research was not in effect for the models in these updates, and may be revised. Anthropic also says it has seen some cases of models building a production-ready improvement from start to finish, and that it has not reached a stage where models build their successors entirely from scratch. On security, Anthropic says it does not think any frontier developer currently has measures strong enough to stop the most sophisticated, well-resourced attackers from stealing model weights. That is Anthropic's assessment, not a completed theft report.",
+  "friendlyWhyItMatters": "The date that changes a plan is the training delay, not the adjective. Anthropic says it has delayed pretraining of its next frontier model until January, while it improves the security of the model weights and the quality of alignment, and that it will delay further if that work is not good enough. Smaller research, experimental training runs, and post-training of existing base models continue. Anthropic expects that smaller work to recover some, but not all, of the lost time. A 14-day wait before new frontier models are used for capability research was not in effect for the models in these updates, and may be revised. Anthropic also says it has seen some cases of models building a production-ready improvement from start to finish, and that it has not reached a stage where models build their successors entirely from scratch. On security, Anthropic says it does not think any frontier developer currently has measures strong enough to stop the most sophisticated, well-funded attackers from stealing model weights. That is Anthropic's assessment, not a completed theft report.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

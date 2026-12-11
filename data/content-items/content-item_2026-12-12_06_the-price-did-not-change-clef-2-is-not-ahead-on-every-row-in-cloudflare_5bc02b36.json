@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_06_the-price-did-not-change-clef-2-is-not-ahead-on-every-row-in-cloudflare_5bc02b36",
+  "sourceKind": "product",
+  "sourceName": "Cloudflare",
+  "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+  "canonicalUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The price did not change. Clef 2 is not ahead on every row in Cloudflare's table.",
+  "friendlyTitle": "The price did not change. Clef 2 is not ahead on every row in Cloudflare's table.",
+  "summary": "On 11 December, Cloudflare released Clef 2 on Workers AI as @cf/cloudflare/clef-2. It is a decision model that reads text, JSON, and images and answers a set of questions in one pass. The open weights are on Hugging Face under Apache 2.0. Cloudflare says a typical request is about 100 milliseconds, and that Clef 2 is up to 2.7 times faster than Clef on the longest inputs in its table. It accepts up to 32 images per request, up from 4. The API and the price are unchanged: $0.24 per million input tokens, and no charge for output tokens.",
+  "friendlySummary": "On 11 December, Cloudflare released Clef 2 on Workers AI as @cf/cloudflare/clef-2. It is a decision model that reads text, JSON, and images and answers a set of questions in one pass. The open weights are on Hugging Face under the Apache 2.0 license. Cloudflare says a typical request is about 100 milliseconds, and that Clef 2 is up to 2.7 times faster than Clef on the longest inputs in its table. It accepts up to 32 images per request, up from 4. The API and the price are unchanged: $0.24 per million input tokens, and no charge for output tokens.",
+  "whyItMatters": "Same price is the part you can budget. The accuracy claim needs the table. Cloudflare's own rows are not a sweep. On ToolRet, Clef 2 scores 65.3 against Clef at 69.1. On the home-appliances row, Clef 2 is 87.5, behind Clef-flash at 97.7 and Baseten Bison 1 at 100. On TypeSafe's customer-service workflow, Clef 2 is 74.5 and Jev 1.14 is 78.3. Cloudflare says it measured Clef 2 on each public test set, and that other models' scores are publicly reported results, except Jev on the workflow evals, which Cloudflare ran. Question types, the 64-question limit, and the response format are unchanged. Clef 2 does not take audio or video. To move an existing call, change the model ID to @cf/cloudflare/clef-2 and set the model selector to clef-2.",
+  "friendlyWhyItMatters": "Same price is the part you can budget. The accuracy claim needs the table. Cloudflare's own rows are not a clean sweep. On ToolRet, Clef 2 scores 65.3 against Clef at 69.1. On the home-appliances row, Clef 2 is 87.5, behind Clef-flash at 97.7 and Baseten Bison 1 at 100. On a customer-service workflow test, Clef 2 is 74.5 and Jev 1.14 is 78.3. Cloudflare says it measured Clef 2 on each public test set, and that other models' scores are publicly reported results, except Jev on the workflow tests, which Cloudflare ran. Question types, the 64-question limit, and the response format are unchanged. Clef 2 does not take audio or video. To move an existing call, change the model ID to @cf/cloudflare/clef-2 and set the model selector to clef-2.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

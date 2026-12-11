@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-10T20:08:09Z",
+  "generatedAtUtc": "2026-12-11T20:08:36Z",
   "items": [
     {
-      "id": "content-item_2026-12-11_01_gpt-5-and-o3-stop-taking-api-calls-today-the-replacement-is-not-only-a-n_66192c63",
+      "id": "content-item_2026-12-12_01_the-api-price-did-not-change-the-model-is-more-likely-to-continue-past-a_a0beaac7",
       "sourceKind": "product",
       "sourceName": "OpenAI",
-      "title": "gpt-5 and o3 stop taking API calls today. The replacement is not only a new name.",
-      "sourceUrl": "https://platform.openai.com/docs/deprecations"
+      "title": "The API price did not change. The model is more likely to continue past a warning.",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "id": "content-item_2026-12-11_02_the-skill-can-apply-itself-sending-the-email-still-waits-for-you_e44053f2",
-      "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "The skill can apply itself. Sending the email still waits for you.",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
-    },
-    {
-      "id": "content-item_2026-12-11_03_safer-ai-was-32-cheaper-access-was-27-they-are-not-the-same-ask_fc28d828",
-      "sourceKind": "research",
-      "sourceName": "Anthropic Institute",
-      "title": "Safer AI was 32%. Cheaper access was 27%. They are not the same ask.",
-      "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
-    },
-    {
-      "id": "content-item_2026-12-11_04_the-typical-query-is-0-33-watt-hours-training-is-not-in-that-number_e7643182",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "The typical query is 0.33 watt-hours. Training is not in that number.",
-      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    },
-    {
-      "id": "content-item_2026-12-11_05_the-appeal-was-about-importing-the-model-the-reproduction-claim-was-alre_5e6fac30",
+      "id": "content-item_2026-12-12_02_the-trace-act-is-a-draft-the-size-line-is-not-set-a-quantization-still-c_3dc0f9b2",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "The appeal was about importing the model. The reproduction claim was already dropped.",
-      "sourceUrl": "https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/"
+      "sourceName": "U.S. House of Representatives",
+      "title": "The TRACE Act is a draft. The size line is not set. A quantization still counts.",
+      "sourceUrl": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf"
     },
     {
-      "id": "content-item_2026-12-11_06_three-drafts-none-of-them-is-a-rule-yet_8c788fa8",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Three drafts. None of them is a rule yet.",
-      "sourceUrl": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
-    },
-    {
-      "id": "content-item_2026-12-11_07_the-3-is-last-year-s-figure-the-dispute-comes-back-as-a-generated-report_7b6145c0",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "The 3% is last year's figure. The dispute comes back as a generated report.",
-      "sourceUrl": "https://www.reuters.com/world/us/senator-blumenthal-questions-hertzs-use-ai-scanners-inspect-rental-cars-2026-12-10/"
-    },
-    {
-      "id": "content-item_2026-12-11_08_financing-for-the-anthropic-campus-is-not-closed-work-pauses-until-it-is_7a1ebe56",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Financing for the Anthropic campus is not closed. Work pauses until it is.",
-      "sourceUrl": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
-    },
-    {
-      "id": "content-item_2026-12-11_09_the-draft-merge-request-is-the-limit-it-does-not-merge-itself_13272561",
+      "id": "content-item_2026-12-12_03_the-25-is-the-cache-write-on-12-january-a-one-off-prompt-can-opt-out_fcab1ad3",
       "sourceKind": "product",
-      "sourceName": "Proton",
-      "title": "The draft merge request is the limit. It does not merge itself.",
-      "sourceUrl": "https://proton.me/lumo/code"
+      "sourceName": "Google AI Studio",
+      "title": "The 25% is the cache write, on 12 January. A one-off prompt can opt out.",
+      "sourceUrl": "https://aistudio.google.com/docs/caching"
     },
     {
-      "id": "content-item_2026-12-11_10_sixteen-of-the-tests-now-show-their-setup-a-score-without-the-setup-is-n_3b535143",
+      "id": "content-item_2026-12-12_04_the-waitlist-is-gone-the-eea-the-uk-and-switzerland-are-not-in-this-roll_84b41e3b",
+      "sourceKind": "product",
+      "sourceName": "Anthropic",
+      "title": "The waitlist is gone. The EEA, the UK, and Switzerland are not in this rollout.",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "id": "content-item_2026-12-12_05_uncertain-is-not-medium-pretraining-of-the-next-frontier-model-waits-unt_27d1cb96",
       "sourceKind": "research",
+      "sourceName": "Anthropic",
+      "title": "Uncertain is not medium. Pretraining of the next frontier model waits until January.",
+      "sourceUrl": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "id": "content-item_2026-12-12_06_the-price-did-not-change-clef-2-is-not-ahead-on-every-row-in-cloudflare_5bc02b36",
+      "sourceKind": "product",
+      "sourceName": "Cloudflare",
+      "title": "The price did not change. Clef 2 is not ahead on every row in Cloudflare's table.",
+      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+    },
+    {
+      "id": "content-item_2026-12-12_07_the-copy-does-not-go-through-your-laptop-the-check-is-size-not-a-checksu_347d71f1",
+      "sourceKind": "product",
       "sourceName": "Hugging Face",
-      "title": "Sixteen of the tests now show their setup. A score without the setup is not reusable.",
-      "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office"
+      "title": "The copy does not go through your laptop. The check is size, not a checksum.",
+      "sourceUrl": "https://huggingface.co/blog/hf-s3ream"
     },
     {
-      "id": "content-item_2026-12-11_11_minimax-ai-minimax-code_0110eaac",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "MiniMax-AI/minimax-code",
-      "sourceUrl": "https://github.com/MiniMax-AI/minimax-code"
+      "id": "content-item_2026-12-12_08_the-31-is-a-simulation-it-is-not-a-control-room-deployment_34019ad7",
+      "sourceKind": "research",
+      "sourceName": "Google DeepMind",
+      "title": "The 31% is a simulation. It is not a control-room deployment.",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
     },
     {
-      "id": "content-item_2026-12-11_12_majidmanzarpour-threejs-game-skills_8b6ea46b",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "majidmanzarpour/threejs-game-skills",
-      "sourceUrl": "https://github.com/majidmanzarpour/threejs-game-skills"
+      "id": "content-item_2026-12-12_09_the-three-hours-is-a-re-run-the-chip-is-not-fabricated-a-person-still-de_c2eb9e17",
+      "sourceKind": "research",
+      "sourceName": "Eindhoven University of Technology",
+      "title": "The three hours is a re-run. The chip is not fabricated. A person still decides.",
+      "sourceUrl": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer"
     },
     {
-      "id": "content-item_2026-12-11_13_langchain-ai-deepagents_88a615e8",
+      "id": "content-item_2026-12-12_10_the-1-4-is-tokens-per-turkish-word-on-t-bi-tak-s-page-the-43-93-is-not-a_25330933",
+      "sourceKind": "product",
+      "sourceName": "TÜBİTAK",
+      "title": "The 1.4 is tokens per Turkish word, on TÜBİTAK's page. The 43.93 is not a win by itself.",
+      "sourceUrl": "https://www.bilge.gov.tr/home/"
+    },
+    {
+      "id": "content-item_2026-12-12_11_usemoss-moss_22e683f7",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "langchain-ai/deepagents",
-      "sourceUrl": "https://github.com/langchain-ai/deepagents"
+      "title": "usemoss/moss",
+      "sourceUrl": "https://github.com/usemoss/moss"
+    },
+    {
+      "id": "content-item_2026-12-12_12_google-research-harness2_a6f637d1",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "google-research/harness2",
+      "sourceUrl": "https://github.com/google-research/harness2"
+    },
+    {
+      "id": "content-item_2026-12-12_13_forcedotcom-sf-skills_8805de85",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "forcedotcom/sf-skills",
+      "sourceUrl": "https://github.com/forcedotcom/sf-skills"
     }
   ]
 }

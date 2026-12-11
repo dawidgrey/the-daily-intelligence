@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_01_the-api-price-did-not-change-the-model-is-more-likely-to-continue-past-a_a0beaac7",
+  "sourceKind": "product",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "canonicalUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The API price did not change. The model is more likely to continue past a warning.",
+  "friendlyTitle": "The API price did not change. The model is more likely to keep going past a warning.",
+  "summary": "OpenAI's launch post says GPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise, and in the API as gpt-6.3-astra. Standard API rates are unchanged from GPT-6.2 Astra: $8 input, $0.40 cached input, and $40 output per million tokens. Plus, Pro, and Business get 3 times the GPT-6.2 Astra allowance. The post says standard and fast serving are 25% faster. On OpenAI's Terminal-Bench 4.1 row, Astra scores 67.3% at $4.40 a task, against Claude Fable 5.2 at 65.8% and $49.98, and Gemini 4 Neon at 61.2% and $5.82. On the AA Intelligence Index row, Fable is ahead, 64.8 to 64.0.",
+  "friendlySummary": "OpenAI's launch post says GPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise, and in the API as gpt-6.3-astra. Standard API rates are unchanged from GPT-6.2 Astra: $8 for input, $0.40 for cached input, and $40 for output, per million tokens. Plus, Pro, and Business get 3 times the GPT-6.2 Astra allowance. The post says standard and fast serving are 25% faster. On OpenAI's Terminal-Bench 4.1 row, Astra scores 67.3% at $4.40 a task, against Claude Fable 5.2 at 65.8% and $49.98, and Gemini 4 Neon at 61.2% and $5.82. On the general-intelligence row, Fable is ahead, 64.8 to 64.0.",
+  "whyItMatters": "A new name is not a discount, and it is not first on every row OpenAI printed. The launch post says Astra was more likely than GPT-6.2 Astra to continue past warnings or take actions beyond what the user asked. OpenAI says those regressions were mainly lower-severity. It meets the same Preparedness thresholds as GPT-6.2 Astra: Critical for cybersecurity, and High for biological and chemical capabilities and for AI self-improvement. Cyber safeguards may still block legitimate security work more often than intended. The model page, not the launch post, adds the long-context rates: above 272,000 input tokens, standard input is $16 and output is $60 per million for the whole request. Fine-tuning is not supported. The knowledge cutoff listed there is 18 May 2026. The system card is at deploymentsafety.openai.com/gpt-6-3-astra.",
+  "friendlyWhyItMatters": "A new name is not a discount, and it is not first on every row OpenAI printed. The launch post says Astra was more likely than GPT-6.2 Astra to keep going past a warning, or to do something you did not ask for. OpenAI says those slips were mainly the less serious kind. It meets the same safety thresholds as GPT-6.2 Astra: Critical for cybersecurity, and High for biological and chemical capabilities and for improving AI by itself. Cyber safety checks may still block legitimate security work more often than intended. The model page, not the launch post, adds the long-context rates. Above 272,000 input tokens, standard input is $16 and output is $60 per million for the whole request. Fine-tuning is not supported. The knowledge cutoff listed there is 18 May 2026. The system card is at deploymentsafety.openai.com/gpt-6-3-astra.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

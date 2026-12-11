@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-12",
+  "slug": "2026-12-12",
+  "status": "published",
+  "publicationDateUtc": "2026-12-11T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The flagship price did not change. The cache write does, on 12 January. The registration bill is a draft.",
+  "friendlyHeader": "The top model's price did not change. The save-for-reuse charge does, on 12 January. The registration bill is a draft.",
+  "summary": "Today's brief is for people who already use AI and need the price, the switch, and the line that is not a law yet. GPT-6.3 Astra is rolling out at the same standard API rates as GPT-6.2 Astra. Gemini 4 cache writes become 1.25 times the base input rate on 12 January 2027, not today, and not on every token. The TRACE Act was introduced on 9 December. The published draft is not a ban, and the size line is not set.",
+  "friendlySummary": "Today's brief is for people who already use AI and need the price, the switch, and the line that is not a law yet. GPT-6.3 Astra is rolling out at the same standard API rates as GPT-6.2 Astra. On 12 January 2027, Gemini 4 starts charging extra when it saves a repeated prompt for reuse. That charge is not in effect today, and it is not on every token. The TRACE Act was introduced on 9 December. The published draft is not a ban, and the size line is not set.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-12_01_the-api-price-did-not-change-the-model-is-more-likely-to-continue-past-a_a0beaac7",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_02_the-trace-act-is-a-draft-the-size-line-is-not-set-a-quantization-still-c_3dc0f9b2",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_03_the-25-is-the-cache-write-on-12-january-a-one-off-prompt-can-opt-out_fcab1ad3",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_04_the-waitlist-is-gone-the-eea-the-uk-and-switzerland-are-not-in-this-roll_84b41e3b",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_05_uncertain-is-not-medium-pretraining-of-the-next-frontier-model-waits-unt_27d1cb96",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_06_the-price-did-not-change-clef-2-is-not-ahead-on-every-row-in-cloudflare_5bc02b36",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_07_the-copy-does-not-go-through-your-laptop-the-check-is-size-not-a-checksu_347d71f1",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_08_the-31-is-a-simulation-it-is-not-a-control-room-deployment_34019ad7",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_09_the-three-hours-is-a-re-run-the-chip-is-not-fabricated-a-person-still-de_c2eb9e17",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_10_the-1-4-is-tokens-per-turkish-word-on-t-bi-tak-s-page-the-43-93-is-not-a_25330933",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_11_usemoss-moss_22e683f7",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_12_google-research-harness2_a6f637d1",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-12_13_forcedotcom-sf-skills_8805de85",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-12.json",
+    "itemCount": 13
+  }
+}

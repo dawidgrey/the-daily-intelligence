@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_11_usemoss-moss_22e683f7",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/usemoss/moss",
+  "canonicalUrl": "https://github.com/usemoss/moss",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "usemoss/moss",
+  "friendlyTitle": "Moss is a hosted voice-and-agent API. The call needs a key.",
+  "summary": "Moss was the top fresh AI repository on today's Python trending list, with 516 stars today and about 4,560 overall. It is a hosted inference API with built-in retrieval, plus Python, TypeScript, and an OpenAI-compatible client. JavaScript and Python SDKs at 1.29.0 were released on 11 December. The README's license badge is BSD-2-Clause plus PolyForm Shield. A call needs a Moss project id and key, and it is billed to that project's credits.",
+  "friendlySummary": "Moss was the top fresh AI repository on today's Python trending list, with 516 stars today and about 4,560 overall. It is a hosted inference API with built-in search, plus Python, TypeScript, and an OpenAI-compatible client. JavaScript and Python SDKs at 1.29.0 were released on 11 December. The README's license badge is BSD-2-Clause plus PolyForm Shield. A call needs a Moss project id and key, and it is billed to that project's credits.",
+  "whyItMatters": "Use it when you want an OpenAI-shaped client and a named index searched before the model answers. The README's default model is moss/fastlane-1. Its CALLM table, copied from Bluejay's leaderboard for runs on 1 December 2026, puts fastlane-1 first of 31 models on pass^5 at 64.5% and pass@1 at 78.1%, with a 242 millisecond median time to first token. That latency is the lowest of the three rows shown, not a claim about all 31. Tell-1 is second at 53.9% pass^5. The methodology page, which the README links, is the place to read the limits. A local laptop does not run this model. The key does.",
+  "friendlyWhyItMatters": "Use it when you want an OpenAI-shaped client and a named index searched before the model answers. The README's default model is moss/fastlane-1. Its CALLM table, copied from Bluejay's leaderboard for runs on 1 December 2026, puts fastlane-1 first of 31 models on pass^5 at 64.5% and pass@1 at 78.1%, with a 242 millisecond median time to the first token. That latency is the lowest of the three rows shown, not a claim about all 31. Tell-1 is second at 53.9% pass^5. The methodology page, which the README links, is the place to read the limits. A local laptop does not run this model. The key does.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

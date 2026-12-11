@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_04_the-waitlist-is-gone-the-eea-the-uk-and-switzerland-are-not-in-this-roll_84b41e3b",
+  "sourceKind": "product",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "canonicalUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The waitlist is gone. The EEA, the UK, and Switzerland are not in this rollout.",
+  "friendlyTitle": "The waitlist is gone. The EEA, the UK, and Switzerland are not in this rollout.",
+  "summary": "Anthropic's 10 December post says Claude Duet is out of research preview, with no waitlist, in more than 150 countries. It is a standalone app on iOS, Android, Mac, and the web, for Pro, Max, Ultra, and Team plans. It is not yet available in the European Economic Area, the UK, or Switzerland. Enterprise can request a private beta. The default model is Claude Opus 5.5. Duet has its own computer and browser in the cloud, and it can start from connected email and calendar rather than waiting to be asked.",
+  "friendlySummary": "Anthropic's 10 December post says Claude Duet is out of research preview, with no waitlist, in more than 150 countries. It is a separate app on iOS, Android, Mac, and the web, for Pro, Max, Ultra, and Team plans. It is not yet available in the European Economic Area, the UK, or Switzerland. Enterprise can request a private beta. The default model is Claude Opus 5.5. Duet has its own computer and browser in the cloud, and it can start from connected email and calendar rather than waiting to be asked.",
+  "whyItMatters": "Available is not unsupervised. Anthropic says it now asks about a third less often before email, calendar, and document work, and that it still asks before higher-risk actions such as payments and deletions. A separate classifier checks important actions against what you asked. The cloud browser is designed not to see your credentials. You can watch it and take over. Duet uses the same usage limits as Claude and Claude Code. Anthropic says a demanding task, such as building a financial model, can use more of that budget than a regular chat. A webinar with the team is listed for Thursday 17 December at 11 AM Pacific.",
+  "friendlyWhyItMatters": "Available is not unsupervised. Anthropic says it now asks about a third less often before email, calendar, and document work, and that it still asks before higher-risk actions such as payments and deletions. A separate checker looks at important actions and compares them with what you asked. The cloud browser is designed not to see your passwords. You can watch it and take over. Duet uses the same usage limits as Claude and Claude Code. Anthropic says a demanding task, such as building a financial model, can use more of that budget than a regular chat. A webinar with the team is listed for Thursday 17 December at 11 AM Pacific.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

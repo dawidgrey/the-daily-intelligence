@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_13_forcedotcom-sf-skills_8805de85",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/forcedotcom/sf-skills",
+  "canonicalUrl": "https://github.com/forcedotcom/sf-skills",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "forcedotcom/sf-skills",
+  "friendlyTitle": "Salesforce skills are a pack of instructions for building Salesforce apps",
+  "summary": "sf-skills was the next fresh AI repository on today's Python trending list, with 213 stars today and about 1,500 overall. It is Salesforce's library of agent skills and builder plugins for Apex, Flow, Lightning, SOQL, objects, and related platform work. A commit 9 hours before this issue, tagged 1.75.0, says the release contains 155 skills: 17 new, 137 updated, and 1 removed. The license is Apache-2.0.",
+  "friendlySummary": "sf-skills was the next fresh AI repository on today's Python trending list, with 213 stars today and about 1,500 overall. It is Salesforce's library of agent skills and builder plugins for Apex, Flow, Lightning, SOQL, objects, and related platform work. A commit 9 hours before this issue, tagged 1.75.0, says the release contains 155 skills: 17 new, 137 updated, and 1 removed. The license is Apache-2.0.",
+  "whyItMatters": "Use it when the agent is building a Salesforce app and you want Salesforce's own skill files rather than a generic prompt. Agentforce Vibes installs and updates the skills on its own. Claude Code and other clients follow Salesforce's install guide for that tool. The skills can run in any agent that reads the skill format. They do not deploy the app by themselves. The README's demos were recorded with Salesforce Development 2.5.0, and the account data in them is fictional.",
+  "friendlyWhyItMatters": "Use it when the agent is building a Salesforce app and you want Salesforce's own instruction files rather than a generic prompt. Agentforce Vibes installs and updates the skills on its own. Claude Code and other clients follow Salesforce's install guide for that tool. The skills can run in any agent that reads the skill format. They do not deploy the app by themselves. The README's demos were recorded with Salesforce Development 2.5.0, and the account data in them is fictional.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

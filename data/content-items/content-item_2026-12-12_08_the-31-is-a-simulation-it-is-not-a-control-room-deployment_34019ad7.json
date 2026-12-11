@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_08_the-31-is-a-simulation-it-is-not-a-control-room-deployment_34019ad7",
+  "sourceKind": "research",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "canonicalUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The 31% is a simulation. It is not a control-room deployment.",
+  "friendlyTitle": "The 31% is a simulation. It is not a control-room deployment.",
+  "summary": "On 11 December, Google DeepMind introduced two research models, CANOS-PST and CANOS-Switch, for relieving power-grid congestion by rerouting electricity instead of changing generation. On a synthetic network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer and running two to three orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cut overloads by 21%, against 10% for a fast approximate solver and 20% for a slower accurate optimizer. DeepMind cites U.S. congestion costs above $17 billion in 2025 and European congestion management of about €8.9 billion in 2024. Those cost figures are from the papers it links, not from these models.",
+  "friendlySummary": "On 11 December, Google DeepMind introduced two research models, CANOS-PST and CANOS-Switch, for easing power-grid congestion by sending electricity a different way instead of changing how much power plants produce. On a synthetic network with more than a thousand substations and 29 phase-shifting transformers, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer and running two to three orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cut overloads by 21%, against 10% for a fast approximate solver and 20% for a slower accurate optimizer. DeepMind cites U.S. congestion costs above $17 billion in 2025 and European congestion management of about €8.9 billion in 2024. Those cost figures are from the papers it links, not from these models.",
+  "whyItMatters": "A faster simulation is not a switch in a control room. DeepMind says the tests used synthetic networks modeled on realistic U.S. transmission data and the ARPA-E Grid Optimization Competition. The two models control different hardware, and they do it separately. Real control rooms coordinate several kinds of equipment together. DeepMind says either model needs expert evaluation, offline testing, and comparison with live operations before it can be deployed. The practical claim, if that work holds, is that existing lines may have unused capacity that is too slow to find with today's optimizers. The papers are arXiv:2612.08029 and arXiv:2612.11860.",
+  "friendlyWhyItMatters": "A faster simulation is not a switch in a control room. DeepMind says the tests used synthetic networks modeled on realistic U.S. transmission data and a public grid-optimization contest. The two models control different hardware, and they do it separately. Real control rooms coordinate several kinds of equipment together. DeepMind says either model needs expert review, offline testing, and comparison with live operations before it can be deployed. The practical claim, if that work holds, is that existing lines may have unused capacity that is too slow to find with today's optimizers. The papers are arXiv:2612.08029 and arXiv:2612.11860.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

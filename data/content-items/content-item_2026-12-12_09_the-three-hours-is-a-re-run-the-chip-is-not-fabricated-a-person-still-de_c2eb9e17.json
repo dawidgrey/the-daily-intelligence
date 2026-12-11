@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_09_the-three-hours-is-a-re-run-the-chip-is-not-fabricated-a-person-still-de_c2eb9e17",
+  "sourceKind": "research",
+  "sourceName": "Eindhoven University of Technology",
+  "sourceUrl": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
+  "canonicalUrl": "https://www.tue.nl/en/news-and-events/news-overview/10-12-2026-tue-designs-a-complete-brain-inspired-chip-with-ai-agents-on-its-own-supercomputer",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The three hours is a re-run. The chip is not fabricated. A person still decides.",
+  "friendlyTitle": "The three hours is a re-run. The chip is not made yet. A person still decides.",
+  "summary": "Eindhoven University of Technology said on 10 December that AI agents helped design a complete brain-inspired chip, from the logic description through the checks that confirm it can be manufactured. After a modification, the team can re-run and verify the whole design in less than three hours. The university says a human specialist would typically need months for the same task. The agents run on Spike-1, the university's own cluster: four NVIDIA DGX B200 systems, 32 Blackwell GPUs, in a data center in Finland, in use since 2025. The models are open-weight and stay inside that environment.",
+  "friendlySummary": "Eindhoven University of Technology said on 10 December that AI agents helped design a complete brain-inspired chip, from the logic description through the checks that confirm it can be manufactured. After a change, the team can re-run and verify the whole design in less than three hours. The university says a human specialist would typically need months for the same task. The agents run on Spike-1, the university's own cluster: four NVIDIA DGX B200 systems, 32 Blackwell GPUs, in a data center in Finland, in use since 2025. The models are open-weight and stay inside that environment.",
+  "whyItMatters": "Three hours is a re-run of this design, not a claim that agents now outdesign specialists. Federico Corradi, the associate professor leading the work, says the agents help most with tedious, high-volume work, such as searching a long simulation log or trying many fixes at once. They do not yet design better chips than human experts, and a human makes every critical decision. The chip has passed design-rule and layout-versus-schematic checks. It has not been fabricated. Tape-out is planned for early 2027. It is a RISC-V system-on-chip with a 64 by 64 by 64 spiking tile, on IHP's 130 nanometre process. The university also says it still wants a controlled study of the time saved.",
+  "friendlyWhyItMatters": "Three hours is a re-run of this design, not a claim that agents now design better chips than specialists. Federico Corradi, the associate professor leading the work, says the agents help most with tedious, high-volume work, such as searching a long simulation log or trying many fixes at once. They do not yet design better chips than human experts, and a human makes every critical decision. The chip has passed the manufacturing-rule checks. It has not been made. Sending the design to the factory is planned for early 2027. It is a RISC-V system-on-chip with a 64 by 64 by 64 spiking tile, on IHP's 130 nanometre process. The university also says it still wants a controlled study of the time saved.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

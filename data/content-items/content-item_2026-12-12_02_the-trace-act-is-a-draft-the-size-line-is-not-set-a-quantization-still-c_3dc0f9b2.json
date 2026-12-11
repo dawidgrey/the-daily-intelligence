@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_02_the-trace-act-is-a-draft-the-size-line-is-not-set-a-quantization-still-c_3dc0f9b2",
+  "sourceKind": "regulation",
+  "sourceName": "U.S. House of Representatives",
+  "sourceUrl": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+  "canonicalUrl": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The TRACE Act is a draft. The size line is not set. A quantization still counts.",
+  "friendlyTitle": "The TRACE Act is a draft. The size line is not set. A smaller copy of the weights still counts.",
+  "summary": "The published draft is titled the TRACE Act. It would require a covered platform to collect registration before a user may upload or download a covered model, and to keep that record. A downloader's record is name, country, affiliation, verified email and phone, and payment information if any. An individual uploader's record includes a government ID. The sponsors' 9 December release says Rep. Josh Gottheimer and Rep. John Moolenaar introduced the bill, and names Hugging Face and GitHub as examples of platforms. The draft's committee line is blank, and the bill number is not filled in. The release is at gottheimer.house.gov.",
+  "friendlySummary": "The published draft is titled the TRACE Act. It would require a covered platform to collect registration before a user may upload or download a covered model, and to keep that record. A downloader's record is name, country, affiliation, a checked email and phone number, and payment information if any. An individual uploader's record includes a government ID. The sponsors' 9 December release says Rep. Josh Gottheimer and Rep. John Moolenaar introduced the bill, and names Hugging Face and GitHub as examples of platforms. The draft's committee line is blank, and the bill number is not filled in. The release is at gottheimer.house.gov.",
+  "whyItMatters": "Introduction is not enactment, and enactment would not switch the duty on the next morning. The draft gives the Secretary of Commerce up to one year after enactment to require the collection, and up to one year to set the parameter level that makes a foundation model covered. A covered model is a foundation model, AI agent, or tool developed or provided by a foreign entity of concern, or derived from such a foundation model. For a foundation model, it must also meet the parameter level, be designated, or be declared by the uploader as trained, tuned, or marketed for a covered use. Covered use, in the draft, means an offensive cyber operation or the development of a chemical, biological, radiological, or nuclear weapon. Derived from includes fine-tuning, distilling, merging, and quantizing. Download includes a transfer of weights or files by website, command line, or API. The draft also says it shall not be read as authorizing a denial of access to a user who complies, or as requiring registration for a model that is not covered. A platform may not use the registration data to target advertising, build an unrelated profile, or train a model. Nothing in this draft changes what you can download today.",
+  "friendlyWhyItMatters": "Introduction is not a law, and a law would not switch the duty on the next morning. The draft gives the Secretary of Commerce up to one year after it becomes law to require the collection, and up to one year to set the size line that makes a foundation model covered. A covered model is a foundation model, AI agent, or tool developed or provided by a foreign entity of concern, or derived from such a foundation model. That phrase is an existing legal category. The draft does not list countries in the sections that define it. For a foundation model, it must also meet the size line, be specially designated, or be declared by the uploader as trained, tuned, or marketed for a covered use. Covered use, in the draft, means an offensive cyber operation or the development of a chemical, biological, radiological, or nuclear weapon. Derived from includes fine-tuning, distilling, merging, and quantizing, which is making a smaller copy of the weights. Download includes a transfer of the weights or files by website, command line, or API. The draft also says it shall not be read as allowing a platform to block a user who complies, or as requiring registration for a model that is not covered. A platform may not use the registration data to target ads, build an unrelated profile, or train a model. Nothing in this draft changes what you can download today.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

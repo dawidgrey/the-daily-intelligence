@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_03_the-25-is-the-cache-write-on-12-january-a-one-off-prompt-can-opt-out_fcab1ad3",
+  "sourceKind": "product",
+  "sourceName": "Google AI Studio",
+  "sourceUrl": "https://aistudio.google.com/docs/caching",
+  "canonicalUrl": "https://aistudio.google.com/docs/caching",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The 25% is the cache write, on 12 January. A one-off prompt can opt out.",
+  "friendlyTitle": "The 25% is the charge for saving a repeated prompt, on 12 January. A one-off prompt can opt out.",
+  "summary": "Google's Gemini API caching page says that starting 12 January 2027, cache writes on all Gemini 4 models cost 1.25 times the service tier's base input rate. In exchange, a cached prefix stays eligible for the 95% read discount, 0.05 times the base rate, for a default minimum of 5 minutes. The 11 December changelog is the announcement. Today, cache writes have no surcharge. Gemini 3 and earlier models are not in this change. Batch jobs are not in it either.",
+  "friendlySummary": "Google's Gemini API caching page says that starting 12 January 2027, saving a prompt prefix for reuse on all Gemini 4 models costs 1.25 times the service tier's base input rate. In exchange, a saved prefix stays eligible for the 95% read discount, 0.05 times the base rate, for a default minimum of 5 minutes. The 11 December changelog is the announcement. Today, those saves have no extra charge. Gemini 3 and earlier models are not in this change. Batch jobs are not in it either.",
+  "whyItMatters": "A headline that says Gemini 4 prices rise 25% is the cache write, not the whole bill. Work that reuses a prefix, such as a chat or an agent loop, still gets the 95% discount on cached reads. A one-off prompt that rarely repeats will pay 1.25 times on cacheable input tokens unless you turn cache writes off. The opt-out is cache_control set to mode off. You can add it now. It takes effect on 12 January. On the Interactions API it is not stored or inherited across previous_interaction_id, so it has to be sent on every turn where you want writes off. Opting out stops new writes for that turn and still allows a read of a prefix already in the cache. Gemini 4's cache floor is 4,096 tokens, and every request recomputes at least the trailing 2,050 tokens at the standard input rate.",
+  "friendlyWhyItMatters": "A headline that says Gemini 4 prices rise 25% is the save charge, not the whole bill. Work that reuses a prefix, such as a chat or an agent loop, still gets the 95% discount on saved reads. A one-off prompt that rarely repeats will pay 1.25 times on tokens that can be saved, unless you turn those saves off. The opt-out is cache_control set to mode off. You can add it now. It takes effect on 12 January. On the Interactions API it is not stored or carried over from an earlier turn, so it has to be sent on every turn where you want saves off. Opting out stops new saves for that turn and still allows a read of a prefix already saved. Gemini 4's cache floor is 4,096 tokens, and every request recomputes at least the last 2,050 tokens at the standard input rate.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

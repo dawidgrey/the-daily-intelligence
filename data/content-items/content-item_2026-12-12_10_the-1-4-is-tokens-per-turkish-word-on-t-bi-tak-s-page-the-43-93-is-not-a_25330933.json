@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_10_the-1-4-is-tokens-per-turkish-word-on-t-bi-tak-s-page-the-43-93-is-not-a_25330933",
+  "sourceKind": "product",
+  "sourceName": "TÜBİTAK",
+  "sourceUrl": "https://www.bilge.gov.tr/home/",
+  "canonicalUrl": "https://www.bilge.gov.tr/home/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The 1.4 is tokens per Turkish word, on TÜBİTAK's page. The 43.93 is not a win by itself.",
+  "friendlyTitle": "The 1.4 is tokens per Turkish word, on TÜBİTAK's page. The 43.93 is not a win by itself.",
+  "summary": "TÜBİTAK BİLGEM's Bilge site describes a family of Turkish-first open models: Bilge-1B and Bilge-9B trained from scratch, a 27B model continued from Gemma 3, a 27B translation model, and a 1B embedding model. The site says the training pool was about 1 trillion Turkish words, with 250 billion high-quality tokens selected from it. It lists token use at 1.4 per word, against 3 for tiktoken's cl100k_base. It also lists a cultural translation score of 43.93 on a 0 to 100 scale, and says cultural translation is about 21% to 40% higher than other large language models. Those figures are TÜBİTAK's.",
+  "friendlySummary": "TÜBİTAK BİLGEM's Bilge site describes a family of Turkish-first open models. Bilge-1B and Bilge-9B were trained from scratch. A 27B model was continued from Gemma 3. There is also a 27B translation model and a 1B embedding model. The site says the training pool was about 1 trillion Turkish words, with 250 billion high-quality tokens selected from it. It lists token use at 1.4 per word, against 3 for tiktoken's cl100k_base. It also lists a cultural translation score of 43.93 on a 0 to 100 scale, and says cultural translation is about 21% to 40% higher than other large language models. Those figures are TÜBİTAK's.",
+  "whyItMatters": "The useful split is where the model runs, not the slogan that it thinks in Turkish. The 9B is described as an on-premises model, so an institution can keep the data inside its own environment. The 1B is the small model for limited hardware. The embedding model is for Turkish search and retrieval. A score of 43.93 is not, by itself, evidence of a lead. The lead claim is the 21% to 40% gap, and that gap is the publisher's. The site does not give a release-day price sheet, so \"almost half the cost\" stays a claim until you measure tokens on your own text. The model cards are at bilge.gov.tr/open-models.",
+  "friendlyWhyItMatters": "The useful split is where the model runs, not the slogan that it thinks in Turkish. The 9B is described as an on-premises model, so an institution can keep the data inside its own environment. The 1B is the small model for limited hardware. The embedding model is for Turkish search and retrieval. A score of 43.93 is not, by itself, evidence of a lead. The lead claim is the 21% to 40% gap, and that gap is the publisher's. The site does not give a release-day price sheet, so \"almost half the cost\" stays a claim until you measure tokens on your own text. The model cards are at bilge.gov.tr/open-models.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

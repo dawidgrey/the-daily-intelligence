@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_12_google-research-harness2_a6f637d1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/google-research/harness2",
+  "canonicalUrl": "https://github.com/google-research/harness2",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "google-research/harness2",
+  "friendlyTitle": "Harness² edits the wrapper around a model. The weights stay fixed.",
+  "summary": "Harness² was the next fresh AI repository on today's Python trending list, with 232 stars today and about 28,000 overall. It is a research framework for editing the harness around a model while the weights stay fixed. The README reports one step improving GLM-5 and Gemini 3.5 Flash over their base harnesses, by up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB's partial pass rate. Those figures are the project's. The last commit is 2 November 2026. The disclaimer says this is not an officially supported Google product.",
+  "friendlySummary": "Harness² was the next fresh AI repository on today's Python trending list, with 232 stars today and about 28,000 overall. It is a research framework for editing the wrapper around a model while the weights stay fixed. The README reports one step improving GLM-5 and Gemini 3.5 Flash over their base wrappers, by up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB's partial pass rate. Those figures are the project's. The last commit is 2 November 2026. The disclaimer says this is not an officially supported Google product.",
+  "whyItMatters": "Use it to test whether a better wrapper beats a better model on JobBench, LAB, or WorkBuddy-Bench. Install wants Linux, Python 3.12, and uv. Executors are OpenCode and Codex. The eight editable parts are the system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, and plugins. A star gain today is not a release today. There is no release tag. The paper is arXiv:2610.14224.",
+  "friendlyWhyItMatters": "Use it to test whether a better wrapper beats a better model on JobBench, LAB, or WorkBuddy-Bench. Install wants Linux, Python 3.12, and uv. The runners are OpenCode and Codex. The eight editable parts are the system prompt, guardrails, memory, tool guidance, sub-agents, skills, scripts, and plugins. A star gain today is not a release today. There is no release tag. The paper is arXiv:2610.14224.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-12_07_the-copy-does-not-go-through-your-laptop-the-check-is-size-not-a-checksu_347d71f1",
+  "sourceKind": "product",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+  "canonicalUrl": "https://huggingface.co/blog/hf-s3ream",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-11T20:08:35Z",
+  "createdAtUtc": "2026-12-11T20:08:35Z",
+  "updatedAtUtc": "2026-12-11T20:08:35Z",
+  "title": "The copy does not go through your laptop. The check is size, not a checksum.",
+  "friendlyTitle": "The copy does not go through your laptop. The check is size, not a checksum.",
+  "summary": "On 11 December, Hugging Face introduced hf-s3ream, a tool that copies an Amazon S3 prefix into a Hugging Face storage bucket. The copy runs as Hugging Face Jobs, billed by the minute, and the bytes do not pass through your laptop. You can start it from the hf CLI, after installing the glutamatt/hf-s3ream extension, or from a browser Space with nothing to install. Closing the terminal or the tab does not stop the copy. In Hugging Face's largest test, it copied more than 1,000 tebibytes across 11.7 million files in less than 6 hours, for less than $1 of Jobs per tebibyte.",
+  "friendlySummary": "On 11 December, Hugging Face introduced hf-s3ream, a tool that copies an Amazon S3 folder into a Hugging Face storage bucket. The copy runs as Hugging Face Jobs, billed by the minute, and the bytes do not pass through your laptop. You can start it from the hf command line, after installing the glutamatt/hf-s3ream extension, or from a browser page with nothing to install. Closing the terminal or the tab does not stop the copy. In Hugging Face's largest test, it copied more than 1,000 tebibytes across 11.7 million files in less than 6 hours, for less than $1 of Jobs per tebibyte.",
+  "whyItMatters": "That test is Hugging Face's, on a bucket large enough to need this tool. If hf sync or rclone already works, the post says keep them. hf-s3ream is for the case where the machine in the middle is the problem. Before the copy, a plan shows estimated time and cost. On a very large bucket, a two-minute listing makes that estimate a minimum. The final check compares file counts, names, and sizes. It does not compare checksums. A public source needs no AWS key. Your Hugging Face account needs a positive credit balance. If the destination bucket does not exist, the tool creates it as a private bucket.",
+  "friendlyWhyItMatters": "That test is Hugging Face's, on a bucket large enough to need this tool. If hf sync or rclone already works, the post says keep them. hf-s3ream is for the case where the machine in the middle is the problem. Before the copy, a plan shows estimated time and cost. On a very large bucket, a two-minute listing makes that estimate a minimum. The final check compares file counts, names, and sizes. It does not compare checksums. A public source needs no AWS key. Your Hugging Face account needs a positive credit balance. If the destination bucket does not exist, the tool creates it as a private bucket.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-12"
+  }
+}
