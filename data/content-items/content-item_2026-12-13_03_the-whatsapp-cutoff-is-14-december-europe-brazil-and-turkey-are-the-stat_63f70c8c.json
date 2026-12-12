@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_03_the-whatsapp-cutoff-is-14-december-europe-brazil-and-turkey-are-the-stat_63f70c8c",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "credit": "@noahrshinn",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "The WhatsApp cutoff is 14 December. Europe, Brazil, and Turkey are the stated exceptions.",
+  "friendlyTitle": "The WhatsApp cutoff is 14 December. Europe, Brazil, and Turkey are the stated exceptions.",
+  "summary": "TechCrunch reports that Noah Shinn, chief executive of Instinct, says Meta will remove the company's personal agent from WhatsApp on 14 December, except in Europe, Brazil, and Turkey. His 10 December post, embedded in the article, says the same three exceptions. TechCrunch also says Instinct launched on RCS in the United States this week, has released an Android app, and is offering early access to an iOS test build. The agent is already on Telegram and Signal. Twin's chief executive, Hugo Mercier, posted on 5 December that Meta gave that company 30 days to shut Twin down on WhatsApp across most of the world.",
+  "friendlySummary": "TechCrunch reports that Noah Shinn, chief executive of Instinct, says Meta will remove the company's personal agent from WhatsApp on 14 December, except in Europe, Brazil, and Turkey. His 10 December post, shown in the article, says the same three exceptions. TechCrunch also says Instinct launched on RCS in the United States this week. RCS is the newer phone-text system, not WhatsApp. The company has released an Android app and is offering early access to an iPhone test build. The agent is already on Telegram and Signal. Twin's chief executive, Hugo Mercier, posted on 5 December that Meta gave that company 30 days to shut Twin down on WhatsApp across most of the world.",
+  "whyItMatters": "If the agent lives in the WhatsApp chat, tomorrow is the date to move it, unless you are in one of the three places Shinn named. Europe in that post is not spelled out as the European Economic Area, and TechCrunch's own sentence says \"some places like\" those three, so the list may not be the whole exception set. The article says the UK Competition and Markets Authority opened an investigation this week into Meta's blocking of rival assistants on WhatsApp. An investigation is not an order that keeps the bot online. Shinn told Bloomberg, as reported here, that Instinct has millions of users and that a future cut of purchases could be 20% to 30%. That cut is not a fee on the page today. Sensor Tower's 35 million downloads and 6.9 million daily users are for Meta's Muse, not for Instinct.",
+  "friendlyWhyItMatters": "If the agent lives in the WhatsApp chat, tomorrow is the date to move it, unless you are in one of the three places Shinn named. Europe in that post is not spelled out as a legal list of countries, and TechCrunch's own sentence says \"some places like\" those three, so the list may not be complete. The article says the UK competition watchdog opened an investigation this week into Meta blocking rival assistants on WhatsApp. An investigation is not an order that keeps the bot online. Shinn told Bloomberg, as reported here, that Instinct has millions of users and that a future cut of purchases could be 20% to 30%. That cut is not a fee on the page today. A separate download count, 35 million downloads and 6.9 million daily users, is for Meta's own agent, Muse, not for Instinct.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

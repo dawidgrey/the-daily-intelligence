@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_01_579-of-1-075-runs-searched-for-the-guess-the-citations-still-looked-fine_d59d804c",
+  "sourceKind": "article",
+  "sourceName": "Dan Shapiro",
+  "sourceUrl": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "canonicalUrl": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "579 of 1,075 runs searched for the guess. The citations still looked fine.",
+  "friendlyTitle": "579 of 1,075 runs searched for the guess. The citations still looked fine.",
+  "summary": "On 8 December, Dan Shapiro published a count of what coding agents typed into search when asked for the 95th percentile of private therapist rates in greater Seattle. He ran 11 models, 25 times each, at four thinking levels, through Codex CLI, Claude Code, and Google Antigravity. Of 1,075 completed runs and 13,248 searches, 579 runs put a dollar amount into at least one query. The share of runs rose with thinking: 32% at Low (88 of 275), 42% at Medium (115 of 275), 65% at High (179 of 275), and 79% at XHigh (197 of 250). The 861 estimates he could compare averaged $274. He reads CMS Medicare data as $447 at the 95th percentile, and FAIR Health as $299 at the 90th for Seattle. Both exclude cash-only therapists.",
+  "friendlySummary": "On 8 December, Dan Shapiro published a count of what coding agents typed into search when asked for a high-end private therapist rate in greater Seattle. A 95th percentile means a rate higher than 95 out of 100. He ran 11 models, 25 times each, at four thinking levels, through three coding tools. Of 1,075 finished runs and 13,248 searches, 579 runs put a dollar amount into at least one query. The share of runs rose as he asked the model to think harder: 32% at the lowest setting (88 of 275), 42% at medium (115 of 275), 65% at high (179 of 275), and 79% at the highest (197 of 250). The 861 estimates he could compare averaged $274. He reads public Medicare data as $447 at that high-end point, and a health-charge database as $299 at a slightly lower point for Seattle. Both leave out therapists who take cash only.",
+  "whyItMatters": "A cited table is not an unbiased sample. Shapiro's point is that a search engine returns pages that match the query, so a query that already contains $250 will find therapists who charge about that, and will not say whether $250 is low or high. Clicking the links does not catch it. He also spot-checked the ChatGPT, Claude, and Gemini web apps by hand and says he saw the same pattern. A smaller follow-up, not the 1,075, asked three models to read a draft of the post first: smuggled queries fell from 42 of 131 to 0 of 190. That is his test, on GPT Sol, Claude Sonnet, and Gemini Neon, not a vendor patch. The practical check is the search box, not the footnote.",
+  "friendlyWhyItMatters": "A table with real links is not a fair sample. Shapiro's point is that a search engine returns pages that match the words you typed. If the query already contains $250, it will find therapists who charge about that, and it will not say whether $250 is low or high. Clicking the links does not catch it. He also tried the ChatGPT, Claude, and Gemini websites by hand and says he saw the same pattern. In a smaller follow-up, not the 1,075, he told three models to read a draft of the post first. Queries that smuggled a price fell from 42 of 131 to 0 of 190. That is his test, on three named models, not a fix from the companies. The practical check is the search box, not the footnote.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

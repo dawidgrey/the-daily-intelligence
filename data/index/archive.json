@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-11T20:08:36Z",
+  "generatedAtUtc": "2026-12-12T20:10:49Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-12-13",
+      "slug": "2026-12-13",
+      "status": "published",
+      "publicationDateUtc": "2026-12-12T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "579 of 1,075 runs searched for the guess. The abc folder has no Lean file. The WhatsApp cutoff is tomorrow.",
+      "friendlyHeader": "579 of 1,075 runs searched for the guess. The abc folder has no checked proof. The WhatsApp cutoff is tomorrow.",
+      "summary": "Today's brief is for people who already use AI and need the search box, the manuscript, and the chat app. Dan Shapiro counted 579 of 1,075 completed agent runs that put a guessed price into the search. OpenAI's 12 December history file adds 12 manuscripts, including a claimed proof of the abc conjecture. That manuscript folder, as published, has a PDF and LaTeX, not a Lean file. Instinct's chief executive says the agent leaves WhatsApp on 14 December, except in Europe, Brazil, and Turkey.",
+      "friendlySummary": "Today's brief is for people who already use AI and need the search box, the manuscript, and the chat app. Dan Shapiro counted 579 of 1,075 finished agent runs that typed a guessed price into the search. OpenAI's 12 December history file adds 12 manuscripts, including a claimed proof of the abc conjecture. That folder, as published, has a PDF and the source text, not a file a proof checker has signed. Instinct's chief executive says the agent leaves WhatsApp on 14 December, except in Europe, Brazil, and Turkey.",
+      "itemCount": 13,
+      "href": "issues/2026-12-13.html",
+      "dataUrl": "data/daily-publications/2026-12-13.json"
+    },
     {
       "id": "daily-publication_2026-12-12",
       "slug": "2026-12-12",

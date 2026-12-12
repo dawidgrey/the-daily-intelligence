@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_02_the-abc-folder-has-a-pdf-it-does-not-have-a-lean-file_0b222494",
+  "sourceKind": "research",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026",
+  "canonicalUrl": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "The abc folder has a PDF. It does not have a Lean file.",
+  "friendlyTitle": "The abc folder has a PDF. It does not have a checked proof file.",
+  "summary": "OpenAI's history file for 12 December says the repository added 12 manuscripts. One of them, dated 11 December, is titled The abc conjecture. Its folder README says that for coprime positive integers a, b, c with a + b = c, the paper gives an explicit upper bound on c divided by rad(abc) to the power 1+ε, and that a separate argument proves the conjecture by bounding how many dyadic intervals of logarithmic height contain exceptional triples. The published folder contains the PDF, a README, and a build directory. It does not contain a Lean file. The same day's history note says a companion manuscript claims the extended Riemann hypothesis for Dedekind zeta functions, and that the rational case is the Riemann hypothesis. The catalogue links a Lean note for that family. This one does not.",
+  "friendlySummary": "OpenAI's history file for 12 December says the repository added 12 manuscripts. One of them, dated 11 December, is titled The abc conjecture. Its folder note says the paper gives an explicit upper limit for a classic equation about whole numbers, and that a separate argument claims to prove the conjecture. The published folder contains the PDF, a readme, and the files used to build the PDF. It does not contain a Lean file. Lean is a proof checker: a human or a program can ask it whether each step follows. The same day's history note says a companion manuscript claims a proof of the Riemann hypothesis, a famous unsolved claim about prime numbers, and of a wider version of it. The catalogue links a Lean note for that family. This folder does not.",
+  "whyItMatters": "A PDF titled as a proof is not a checked proof. The repository README says the manuscripts are raw research data from an unnamed internal model, not polished papers, that not all results have Lean formalizations, and that some unformalized results could have issues. It also says about 42% of top-line results are formalized. The history file adds a precedence note: on 7 December, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several problems in these same families, and that they shared formal problem statements in Lean. OpenAI says it wanted to share its own approach. Nothing on this page is a journal acceptance, and nothing in the abc folder is a machine-checked proof.",
+  "friendlyWhyItMatters": "A PDF with the word proof in the abstract is not a checked proof. The repository readme says the manuscripts are raw research notes from an unnamed internal model, not finished academic papers, that not every result has a Lean check, and that some unchecked results could have mistakes. It also says about 42% of the main results are formalized, which means written so a proof checker can verify them. The history file adds a note about who got there first: on 7 December, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several problems in these same families, and that they shared formal problem statements in Lean. OpenAI says it wanted to share its own approach. Nothing on this page is a journal acceptance, and nothing in the abc folder is a machine-checked proof.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

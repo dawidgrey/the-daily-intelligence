@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_06_the-new-phonon-models-are-40-million-parameters-the-licence-is-not-comme_349bca1a",
+  "sourceKind": "product",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/phonon-15-languages",
+  "canonicalUrl": "https://huggingface.co/blog/phonon-15-languages",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "The new Phonon models are 40 million parameters. The licence is not commercial.",
+  "friendlyTitle": "The new Phonon voice models are small. The licence is not for a product you sell.",
+  "summary": "Gradium's 10 December post says Phonon now covers 15 languages. The ten new ones are Arabic, Dutch, Finnish, Hindi, Italian, Japanese, Korean, Norwegian, Polish, and Swedish, each a model of about 40 million parameters, added to the earlier English, French, German, Spanish, and Portuguese releases. The Hub count on the page is 1,033,399 downloads as of 10 December. On the Open TTS Leaderboard, which ranks intelligibility by word error rate, Phonon is first for both a fixed voice and voice cloning in nine of the ten new languages. Italian with a fixed voice is second, behind Reverb-TTS, which the post says is about seven times the size. On one core of a MacBook Pro with an M5 Pro, Gradium says speech comes out about 35 times faster than real time, with the first audio after about 5 milliseconds.",
+  "friendlySummary": "Gradium's 10 December post says Phonon now covers 15 languages. The ten new ones are Arabic, Dutch, Finnish, Hindi, Italian, Japanese, Korean, Norwegian, Polish, and Swedish. Each is a model of about 40 million parameters, small enough to run on a phone or a laptop. They join the earlier English, French, German, Spanish, and Portuguese releases. The download count on the page is 1,033,399 as of 10 December. On a public speech leaderboard, which ranks how clearly the words come out, Phonon is first for both a fixed voice and a copied voice in nine of the ten new languages. Italian with a fixed voice is second, behind a model the post says is about seven times the size. On one core of a recent MacBook Pro, Gradium says speech comes out about 35 times faster than real time, with the first sound after about 5 milliseconds.",
+  "whyItMatters": "On-device is the useful part, and the licence is the limit. All ten new models are CC BY-NC 4.0, the same as Phonon 40M: free for research and non-commercial use. A product you sell is not in that grant. Blind listening tests, which are about naturalness rather than the word-error ranking, had native listeners pick Phonon in 78% to 97% of votes in nine of the ten languages. In Norwegian, against OmniVoice, about 15 times the size, Phonon won 61%. Those are Gradium's tests, dated 10 December. The post says each model ships with a built-in voice, can clone a short recording, and works in Transformers from version 5.21. The earlier English release is a separate post. This one does not change that licence line for the new languages.",
+  "friendlyWhyItMatters": "Running on your own device is the useful part, and the licence is the limit. All ten new models use CC BY-NC 4.0, the same as the earlier small Phonon model. That means free for research and personal use, not for a product you sell. In listening tests about how natural the voice sounds, native listeners picked Phonon in 78% to 97% of votes in nine of the ten languages. In Norwegian, against a model about 15 times the size, Phonon won 61%. Those are Gradium's tests, dated 10 December. The post says each model ships with a built-in voice, can copy a short recording, and works in the Transformers library from version 5.21. The earlier English release is a separate post. This one does not change that licence line for the new languages.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

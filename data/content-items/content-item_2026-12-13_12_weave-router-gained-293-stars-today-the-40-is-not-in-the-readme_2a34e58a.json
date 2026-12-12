@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_12_weave-router-gained-293-stars-today-the-40-is-not-in-the-readme_2a34e58a",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/weave-os/router",
+  "canonicalUrl": "https://github.com/weave-os/router",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "Weave Router gained 293 stars today. The 40% is not in the README.",
+  "friendlyTitle": "Weave Router gained 293 stars today. The 40% is not in the readme.",
+  "summary": "GitHub's daily trending page listed weave-os/router at 293 stars today. The repository has about 6,200 stars. It is a proxy that picks a model for each API request and speaks the Anthropic, OpenAI, and Gemini APIs, so a coding tool or your own app can point at one endpoint. You can use the hosted router or run it yourself with your own provider keys. The hosted installer is npx @weave-os/router and needs Node 18 or later. Self-hosting, as the README writes it, needs Docker, Go 1.26 or later, a provider key, and an admin password if you want the dashboard.",
+  "friendlySummary": "GitHub's daily trending page listed weave-os/router at 293 stars today. The repository has about 6,200 stars. It is a proxy that picks a model for each request and speaks the Anthropic, OpenAI, and Gemini interfaces, so a coding tool or your own app can point at one address. You can use the hosted router or run it yourself with your own provider keys. The hosted installer is a single npx command and needs Node 18 or later. Running it yourself, as the readme writes it, needs Docker, Go 1.26 or later, a provider key, and an admin password if you want the dashboard.",
+  "whyItMatters": "The useful change is the endpoint, not a new model. The installer can point Claude Code, Codex, Copilot, OpenCode, or Pi at Weave, and npx @weave-os/router off --codex switches Codex back. The GitHub about line says routing takes under 50 milliseconds and cuts costs 40% to 70%. Those figures are not in the README text. Do not budget from the about line. The README does say FreeHand can run shell commands without confirmation, and that untrusted work should sit in a sandbox with no unrelated credentials. Apache-2.0 applies from release router-v0.2.24. Earlier releases keep the licences they shipped with. The router key is separate from your provider key.",
+  "friendlyWhyItMatters": "The useful change is the address you point the tool at, not a new model. The installer can point Claude Code, Codex, Copilot, OpenCode, or Pi at Weave, and one command switches Codex back. The short description on the GitHub page says routing takes under 50 milliseconds and cuts costs 40% to 70%. Those figures are not in the readme text. Do not budget from the short description. The readme does say one client can run shell commands without asking first, and that untrusted work should sit in a sandbox with no unrelated passwords. The Apache-2.0 licence applies from release router-v0.2.24. Earlier releases keep the licences they shipped with. The router key is separate from your provider key.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

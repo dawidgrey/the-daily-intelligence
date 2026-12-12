@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_11_khazix-skills-gained-321-stars-today-a-web-chat-box-cannot-run-the-disk_f6c93cd5",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/KKKKhazix/khazix-skills",
+  "canonicalUrl": "https://github.com/KKKKhazix/khazix-skills",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "Khazix Skills gained 321 stars today. A web chat box cannot run the disk scan.",
+  "friendlyTitle": "Khazix Skills gained 321 stars today. A website chat box cannot run the disk scan.",
+  "summary": "GitHub's Python trending page listed KKKKhazix/khazix-skills at 321 stars today. The repository has about 23,700 stars, an MIT licence, and release v1.4.3 from 9 December. The README describes seven skills the author says he uses: agent-cast to call other models already installed on the computer, leader to turn a vague line into a goal, storage-analyzer to scan a Mac, Windows, or Linux disk, aihot to fetch a daily AI briefing without an API key, neat-freak to align project docs after a task, hv-analysis to write a long research PDF, and khazix-writer for one person's WeChat style.",
+  "friendlySummary": "GitHub's Python trending page listed KKKKhazix/khazix-skills at 321 stars today. The repository has about 23,700 stars, an MIT licence, and release v1.4.3 from 9 December. The readme describes seven skills the author says he uses: one to call other models already on the computer, one to turn a vague line into a goal, one to scan a Mac, Windows, or Linux disk, one to fetch a daily AI briefing without an API key, one to tidy project notes after a task, one to write a long research PDF, and one that writes in one person's style.",
+  "whyItMatters": "Install one skill folder, not a lone SKILL.md. The README says the scripts and reference files are required, and that a disk scan, a web lookup, or a generated file needs an agent that can read and write files and use the network. A chat box in a browser cannot do that. agent-cast is meant to keep the decision with the assistant you are already using, and to call another local tool for a second draft or a review. The aihot folder is a byte-for-byte mirror of the upstream files. Do not install the plugin and also copy the folders by hand, or the list shows two of each. Third-party marketplaces can lag or drop the scripts. The release on this repository is the copy the README tells you to trust.",
+  "friendlyWhyItMatters": "Install the whole skill folder, not just the instruction file. The readme says the scripts and notes are required, and that a disk scan, a web lookup, or a saved file needs an agent that can read and write files and use the network. A chat box in a browser cannot do that. The multi-model skill is meant to keep the decision with the assistant you are already using, and to call another tool on your computer for a second draft or a review. One of the seven folders is a byte-for-byte copy of files kept elsewhere. Do not install the plugin and also copy the folders by hand, or the list shows two of each. Other download sites can be behind, or can leave out the scripts. The release on this repository is the copy the readme tells you to trust.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

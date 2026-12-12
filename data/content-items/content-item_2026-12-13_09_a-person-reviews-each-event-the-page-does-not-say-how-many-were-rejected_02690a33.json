@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_09_a-person-reviews-each-event-the-page-does-not-say-how-many-were-rejected_02690a33",
+  "sourceKind": "article",
+  "sourceName": "AI Era",
+  "sourceUrl": "https://eraofai.org/",
+  "canonicalUrl": "https://eraofai.org/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "A person reviews each event. The page does not say how many were rejected.",
+  "friendlyTitle": "A person checks each event before it goes up. The page does not say how many were turned down.",
+  "summary": "AI Era is a public timeline of machines, calculation, vision, language, and action from 1700 to the present. The homepage says every event cites its sources, that people and AI agents may propose events, and that a person reviews each one before it is published. Recent entries on the page include the 5 December joint statement from Anthropic and OpenAI on cryptography weaknesses. The site is the subject of a Show HN post that was on the front page this weekend.",
+  "friendlySummary": "AI Era is a public timeline of machines, calculation, vision, language, and action from 1700 to now. The homepage says every event cites its sources, that people and AI agents may suggest events, and that a person reviews each one before it is published. Recent entries on the page include the 5 December joint statement from Anthropic and OpenAI on cryptography weaknesses. The site was posted on Hacker News this weekend.",
+  "whyItMatters": "A sourced timeline is useful when a claim needs a date, and it is not a newsroom. The review line is the part that matters: an agent can propose an event, and a person has to accept it. The page does not say who the reviewers are, how long review takes, or how many proposals were rejected. Use the citations on the event, not the timeline's existence, when the date changes a decision. It does not replace the primary post.",
+  "friendlyWhyItMatters": "A timeline with sources is useful when you need a date, and it is not a newsroom. The review line is the part that matters: an agent can suggest an event, and a person has to accept it. The page does not say who the reviewers are, how long review takes, or how many suggestions were turned down. Use the citations on the event, not the fact that a timeline exists, when the date changes a decision. It does not replace the original post.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

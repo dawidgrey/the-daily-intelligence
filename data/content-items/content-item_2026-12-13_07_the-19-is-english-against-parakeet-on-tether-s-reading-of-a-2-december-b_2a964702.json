@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-13_07_the-19-is-english-against-parakeet-on-tether-s-reading-of-a-2-december-b_2a964702",
+  "sourceKind": "research",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "canonicalUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-12T20:10:48Z",
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "title": "The 19% is English, against Parakeet, on Tether's reading of a 2 December board.",
+  "friendlyTitle": "The 19% is English, against one Nvidia model, on Tether's reading of a 2 December board.",
+  "summary": "Tether AI Research's 10 December post releases TranscribePsy2 in two sizes. TranscribePsy2-0.6B has 627 million parameters and covers 25 European languages. The post says it makes 19% fewer errors in English and 17% fewer on the multilingual track than NVIDIA Parakeet-TDT-0.6B-v3, and that it is better on all 25 Open ASR Leaderboard test sets. On Common Voice 25.0, 24 languages, it says the average error cut is 20%. TranscribePsy2-250M-EU-sub has 254 million parameters and eight languages. Against the first generation at the same size, the post says 27% fewer English errors and 25% fewer on the multilingual track, on all 25 test sets. The comparison is the authors', against the leaderboard as of 2 December, and the post says the leaderboard submission is in progress.",
+  "friendlySummary": "Tether AI Research's 10 December post releases a speech-to-text family called TranscribePsy2 in two sizes. The larger one has 627 million parameters and covers 25 European languages. The post says it makes 19% fewer errors in English, and 17% fewer on the multilingual track, than Nvidia's Parakeet model of the same size, and that it is better on all 25 public test sets. On another set, Common Voice, 24 languages, it says the average error cut is 20%. The smaller one has 254 million parameters and eight languages. Against the previous version at the same size, the post says 27% fewer English errors and 25% fewer on the multilingual track. The comparison is the authors', against the public board as of 2 December, and the post says the official submission is still in progress.",
+  "whyItMatters": "A percentage cut is only as current as the board it was measured against. Later models are not in that 2 December snapshot. The weights are Apache 2.0, including GGUF builds from 16-bit down to 4-bit, so you can run them locally. The post also says the models are intended for researchers and education. The 0.6B model is a fine-tune of Parakeet, with training audio relabelled by two other speech models where human transcripts were not kept. A technical report is promised and is not in this post. On one NVIDIA H100, the smaller model is said to run at over 17,000 times real time in English through fast-gpu-asr. That is a data-center GPU, not a phone. The phone path is the GGUF build, and the post does not give a phone word-error rate.",
+  "friendlyWhyItMatters": "A percentage cut is only as current as the board it was measured against. Newer models are not in that 2 December snapshot. The weights use the Apache 2.0 licence, including smaller files you can run on your own machine. The post also says the models are intended for researchers and education. The larger model starts from Nvidia's Parakeet and was trained further on audio that other speech models relabelled where a human transcript was not kept. A full technical report is promised and is not in this post. On one Nvidia H100, a data-center chip, the smaller model is said to run at over 17,000 times real time in English. That is not a phone. The phone path is the smaller file format, and the post does not give a phone error rate.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-13"
+  }
+}

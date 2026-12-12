@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-13",
+  "slug": "2026-12-13",
+  "status": "published",
+  "publicationDateUtc": "2026-12-12T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "579 of 1,075 runs searched for the guess. The abc folder has no Lean file. The WhatsApp cutoff is tomorrow.",
+  "friendlyHeader": "579 of 1,075 runs searched for the guess. The abc folder has no checked proof. The WhatsApp cutoff is tomorrow.",
+  "summary": "Today's brief is for people who already use AI and need the search box, the manuscript, and the chat app. Dan Shapiro counted 579 of 1,075 completed agent runs that put a guessed price into the search. OpenAI's 12 December history file adds 12 manuscripts, including a claimed proof of the abc conjecture. That manuscript folder, as published, has a PDF and LaTeX, not a Lean file. Instinct's chief executive says the agent leaves WhatsApp on 14 December, except in Europe, Brazil, and Turkey.",
+  "friendlySummary": "Today's brief is for people who already use AI and need the search box, the manuscript, and the chat app. Dan Shapiro counted 579 of 1,075 finished agent runs that typed a guessed price into the search. OpenAI's 12 December history file adds 12 manuscripts, including a claimed proof of the abc conjecture. That folder, as published, has a PDF and the source text, not a file a proof checker has signed. Instinct's chief executive says the agent leaves WhatsApp on 14 December, except in Europe, Brazil, and Turkey.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-13_01_579-of-1-075-runs-searched-for-the-guess-the-citations-still-looked-fine_d59d804c",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_02_the-abc-folder-has-a-pdf-it-does-not-have-a-lean-file_0b222494",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_03_the-whatsapp-cutoff-is-14-december-europe-brazil-and-turkey-are-the-stat_63f70c8c",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_04_the-deadline-is-24-hours-you-cannot-also-set-the-effort_5f18782e",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_05_v9-replaces-the-2k-upscaler-the-post-has-no-score-table-v8-2-is-still-a_0952d334",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_06_the-new-phonon-models-are-40-million-parameters-the-licence-is-not-comme_349bca1a",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_07_the-19-is-english-against-parakeet-on-tether-s-reading-of-a-2-december-b_2a964702",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_08_the-300-is-a-scenario-score-the-authors-call-the-time-horizon-number-alm_4377941b",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_09_a-person-reviews-each-event-the-page-does-not-say-how-many-were-rejected_02690a33",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_10_the-640-is-a-sample-invoice-the-ad-goes-into-the-model-s-context_0c184d47",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_11_khazix-skills-gained-321-stars-today-a-web-chat-box-cannot-run-the-disk_f6c93cd5",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_12_weave-router-gained-293-stars-today-the-40-is-not-in-the-readme_2a34e58a",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-13_13_penguinharness-gained-210-stars-today-the-1-70-is-a-graphic-not-a-method_4e4b553f",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-12T20:10:48Z",
+  "updatedAtUtc": "2026-12-12T20:10:48Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-13.json",
+    "itemCount": 13
+  }
+}
