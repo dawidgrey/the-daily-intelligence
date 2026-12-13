@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-14_06_three-maps-are-within-0-1-angstrom-one-nitrite-reductase-map-is-not_f21ee4ef",
+  "sourceKind": "research",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "canonicalUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-13T20:08:46Z",
+  "createdAtUtc": "2026-12-13T20:08:46Z",
+  "updatedAtUtc": "2026-12-13T20:08:46Z",
+  "title": "Three maps are within 0.1 angstrom. One nitrite reductase map is not.",
+  "friendlyTitle": "Three maps are within 0.1 of the expert result. One is not.",
+  "summary": "OpenAI's 10 December post introduces CryoAnalysisBench, built with Ligo Biosciences: 100 tasks covering map reconstruction, atomic model building, local resolution, and the path from raw microscope movies to a model. On three standard specimens, GPT-6.2 Astra's corrected half-map resolutions were within 0.1 angstrom of the deposited maps: 1.50 against 1.54 for apoferritin, 1.76 against 1.8 for beta-galactosidase, and 2.03 against 2.1 for the 20S proteasome. The same post gives 3.09 angstroms for a 110 kDa nitrite reductase, against a deposited 2.99, and 3.17 for a 150 kDa influenza hemagglutinin trimer. In over 80% of the complexes, Astra's protein backbone closely matched the deposited structure, at a C-alpha lDDT of at least 0.85. The examples above were run in Codex with no internet and no specialized cryo-EM packages.",
+  "friendlySummary": "OpenAI's 10 December post introduces CryoAnalysisBench, built with Ligo Biosciences. It has 100 tasks. Cryo-electron microscopy is a way to see the shape of large molecules by imaging them in ice. Turning those noisy pictures into a 3D map usually takes expert judgment and can take weeks. On three standard samples, GPT-6.2 Astra's maps were within 0.1 angstrom of the maps already on file. An angstrom is a tenth of a nanometre, the unit these maps use. The three were apoferritin at 1.50 against 1.54, beta-galactosidase at 1.76 against 1.8, and the 20S proteasome at 2.03 against 2.1. The same post gives a worse result on a nitrite reductase, 3.09 against 2.99 on file, and 3.17 for an influenza protein. In over 80% of the complexes, the protein backbone closely matched the structure on file. Those examples ran with no internet and without the usual specialist programs.",
+  "whyItMatters": "A matching resolution on an easier specimen is not a new drug, and it is not a deposit in the Protein Data Bank. OpenAI says Astra has mainly shown expert-level performance on easier complexes, and that early decisions can hurt the rest of the run. On 30 map-reconstruction tasks, Astra took about half as long on average when RELION was not installed, because it wrote its own GPU code. That is a time comparison inside this benchmark, not a claim that specialist software is obsolete. The agent runs in an isolated container. If you work with cryo-EM, the useful line is which tasks were graded against an expert structure, and which maps did not beat the deposit.",
+  "friendlyWhyItMatters": "A close match on an easier sample is not a new medicine, and it is not a new entry in the public structure database. OpenAI says Astra has mainly shown expert-level results on easier complexes, and that an early wrong decision can hurt the rest of the run. On 30 map tasks, Astra took about half as long on average when a specialist program called RELION was not installed, because it wrote its own graphics-card code. That is a time comparison inside this test, not a claim that specialist software is obsolete. The agent runs in a closed container. If you work with this kind of microscopy, the useful line is which tasks were graded against an expert structure, and which maps did not beat the one already on file.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-14"
+  }
+}

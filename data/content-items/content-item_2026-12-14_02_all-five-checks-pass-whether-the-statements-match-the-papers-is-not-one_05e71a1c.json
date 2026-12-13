@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-14_02_all-five-checks-pass-whether-the-statements-match-the-papers-is-not-one_05e71a1c",
+  "sourceKind": "research",
+  "sourceName": "Andrew Sutherland, MIT",
+  "sourceUrl": "https://math.mit.edu/~drew/erh/",
+  "canonicalUrl": "https://math.mit.edu/~drew/erh/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-13T20:08:46Z",
+  "createdAtUtc": "2026-12-13T20:08:46Z",
+  "updatedAtUtc": "2026-12-13T20:08:46Z",
+  "title": "All five checks pass. Whether the statements match the papers is not one of them.",
+  "friendlyTitle": "All five checks pass. Whether the statements match the papers is not one of them.",
+  "summary": "Andrew Sutherland's page, last updated 12 December at 21:00 UTC, says every check of OpenAI's extended Riemann hypothesis family has finished, and that all of them pass. The source is openai/math at commit 0a7d702ba75d, Lean v4.34.1, and Mathlib d13f23b7. The solution modules for these challenges, and everything they import from the repository, are 1,081 modules and 199,784 lines of Lean, on top of Mathlib and nothing else. The checks ran on a 192-core AWS machine, an AMD EPYC 9R45. Every step that runs code from the proof runs in a sandbox without network access. A sandboxed build reported 0 errors and 0 panics in 210 seconds. Printing the axioms for all five theorems showed only propext, Classical.choice, and Quot.sound.",
+  "friendlySummary": "Andrew Sutherland's page, last updated 12 December at 21:00 UTC, says every check of OpenAI's extended Riemann hypothesis family has finished, and that all of them pass. The Riemann hypothesis is a famous unsolved claim about where certain numbers sit. The extended version covers a wider family of the same kind of claim. The source is a specific commit of OpenAI's math repository, Lean version 4.34.1, and a library called Mathlib. Lean is a proof checker: it accepts a step only if the step follows. The solution for these challenges is 1,081 modules and 199,784 lines, on top of Mathlib and nothing else. The checks ran on a 192-core cloud machine. Every step that runs code from the proof runs in a sandbox with no network. A sandboxed build reported 0 errors in 210 seconds. The five theorems depend only on three standard axioms, the basic assumptions Lean already uses.",
+  "whyItMatters": "A passing check is a check of the statements in OpenAI's challenge files. Sutherland writes that whether those statements say what the papers claim is a separate question, and that these checks do not settle it. The challenge file states the theorems with sorry, which is Lean's placeholder for an unproved step. The solution modules are what the kernels accept in place of that placeholder. Kernel replay accepted 2,008 of 2,008 modules, a count that also includes 927 modules of an abc proof built in the same directory. That is not a journal acceptance, and it is not a reading of the PDF. If you are using the manuscripts as a source, the page to read first is the one that says what was checked.",
+  "friendlyWhyItMatters": "A passing check is a check of the statements in OpenAI's challenge files. Sutherland writes that whether those statements say what the papers claim is a separate question, and that these checks do not settle it. The challenge file states the theorems with sorry, which is Lean's word for a step that has not been proved yet. The solution modules are what the checkers accept in place of that placeholder. A second checker accepted 2,008 of 2,008 modules. That count also includes 927 modules of a different proof, the abc proof, built in the same folder. That is not a journal acceptance, and it is not a reading of the PDF. If you are using the manuscripts as a source, the page to read first is the one that says what was checked.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-14"
+  }
+}

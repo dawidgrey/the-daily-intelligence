@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-12T20:10:48Z",
+  "generatedAtUtc": "2026-12-13T20:08:46Z",
   "items": [
     {
-      "id": "content-item_2026-12-13_01_579-of-1-075-runs-searched-for-the-guess-the-citations-still-looked-fine_d59d804c",
-      "sourceKind": "article",
-      "sourceName": "Dan Shapiro",
-      "title": "579 of 1,075 runs searched for the guess. The citations still looked fine.",
-      "sourceUrl": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      "id": "content-item_2026-12-14_01_the-15-days-is-an-estimate-the-two-methods-differ-by-about-10_d80592ee",
+      "sourceKind": "research",
+      "sourceName": "SID Research",
+      "title": "The 15 days is an estimate. The two methods differ by about 10%.",
+      "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text"
     },
     {
-      "id": "content-item_2026-12-13_02_the-abc-folder-has-a-pdf-it-does-not-have-a-lean-file_0b222494",
+      "id": "content-item_2026-12-14_02_all-five-checks-pass-whether-the-statements-match-the-papers-is-not-one_05e71a1c",
+      "sourceKind": "research",
+      "sourceName": "Andrew Sutherland, MIT",
+      "title": "All five checks pass. Whether the statements match the papers is not one of them.",
+      "sourceUrl": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "id": "content-item_2026-12-14_03_about-385-repositories-the-commit-date-is-the-old-one-the-push-time-is-n_9509cdd8",
+      "sourceKind": "article",
+      "sourceName": "AIR Security",
+      "title": "About 385 repositories. The commit date is the old one. The push time is not.",
+      "sourceUrl": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+      "id": "content-item_2026-12-14_04_146-bugs-in-about-three-weeks-the-8-times-is-the-wider-program-reported_e9e709dd",
+      "sourceKind": "product",
+      "sourceName": "OpenAI",
+      "title": "146 bugs in about three weeks. The 8 times is the wider program, reported in October.",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "id": "content-item_2026-12-14_05_the-2-2-is-the-company-s-reading-of-one-board-eight-hours-is-the-batch-l_5c32d3a9",
+      "sourceKind": "product",
+      "sourceName": "Google",
+      "title": "The 2.2% is the company's reading of one board. Eight hours is the batch limit.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "content-item_2026-12-14_06_three-maps-are-within-0-1-angstrom-one-nitrite-reductase-map-is-not_f21ee4ef",
       "sourceKind": "research",
       "sourceName": "OpenAI",
-      "title": "The abc folder has a PDF. It does not have a Lean file.",
-      "sourceUrl": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026"
+      "title": "Three maps are within 0.1 angstrom. One nitrite reductase map is not.",
+      "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     },
     {
-      "id": "content-item_2026-12-13_03_the-whatsapp-cutoff-is-14-december-europe-brazil-and-turkey-are-the-stat_63f70c8c",
+      "id": "content-item_2026-12-14_07_about-1-000-players-in-the-first-week-the-api-estimate-is-2-791-the-subs_650eeb60",
       "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "The WhatsApp cutoff is 14 December. Europe, Brazil, and Turkey are the stated exceptions.",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      "sourceName": "Quesma",
+      "title": "About 1,000 players in the first week. The API estimate is $2,791. The subscription was under $100.",
+      "sourceUrl": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
     },
     {
-      "id": "content-item_2026-12-13_04_the-deadline-is-24-hours-you-cannot-also-set-the-effort_5f18782e",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "The deadline is 24 hours. You cannot also set the effort.",
-      "sourceUrl": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
-    },
-    {
-      "id": "content-item_2026-12-13_05_v9-replaces-the-2k-upscaler-the-post-has-no-score-table-v8-2-is-still-a_0952d334",
-      "sourceKind": "product",
-      "sourceName": "Midjourney",
-      "title": "V9 replaces the 2K upscaler. The post has no score table. V8.2 is still a switch.",
-      "sourceUrl": "https://www.midjourney.com/updates/version-9"
-    },
-    {
-      "id": "content-item_2026-12-13_06_the-new-phonon-models-are-40-million-parameters-the-licence-is-not-comme_349bca1a",
-      "sourceKind": "product",
-      "sourceName": "Hugging Face",
-      "title": "The new Phonon models are 40 million parameters. The licence is not commercial.",
-      "sourceUrl": "https://huggingface.co/blog/phonon-15-languages"
-    },
-    {
-      "id": "content-item_2026-12-13_07_the-19-is-english-against-parakeet-on-tether-s-reading-of-a-2-december-b_2a964702",
-      "sourceKind": "research",
-      "sourceName": "Hugging Face",
-      "title": "The 19% is English, against Parakeet, on Tether's reading of a 2 December board.",
-      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2"
-    },
-    {
-      "id": "content-item_2026-12-13_08_the-300-is-a-scenario-score-the-authors-call-the-time-horizon-number-alm_4377941b",
-      "sourceKind": "research",
-      "sourceName": "Anthropic",
-      "title": "The 300 is a scenario score. The authors call the time-horizon number almost meaningless.",
-      "sourceUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-    },
-    {
-      "id": "content-item_2026-12-13_09_a-person-reviews-each-event-the-page-does-not-say-how-many-were-rejected_02690a33",
+      "id": "content-item_2026-12-14_08_two-packers-one-folder-two-infohashes-the-spec-fixes-the-choices-that-sp_9b5140f9",
       "sourceKind": "article",
-      "sourceName": "AI Era",
-      "title": "A person reviews each event. The page does not say how many were rejected.",
-      "sourceUrl": "https://eraofai.org/"
+      "sourceName": "Pirate Face",
+      "title": "Two packers, one folder, two infohashes. The spec fixes the choices that split the swarm.",
+      "sourceUrl": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
     },
     {
-      "id": "content-item_2026-12-13_10_the-640-is-a-sample-invoice-the-ad-goes-into-the-model-s-context_0c184d47",
-      "sourceKind": "product",
-      "sourceName": "Kado",
-      "title": "The $640 is a sample invoice. The ad goes into the model's context.",
-      "sourceUrl": "https://kado.so"
+      "id": "content-item_2026-12-14_09_the-add-is-before-the-open-on-21-december-the-announcement-has-no-price_08083846",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "The add is before the open on 21 December. The announcement has no price target.",
+      "sourceUrl": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/"
     },
     {
-      "id": "content-item_2026-12-13_11_khazix-skills-gained-321-stars-today-a-web-chat-box-cannot-run-the-disk_f6c93cd5",
+      "id": "content-item_2026-12-14_10_52-said-ai-was-bad-for-humanity-15-saw-a-positive-effect-on-the-economy_03bcdc24",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "52% said AI was bad for humanity. 15% saw a positive effect on the economy.",
+      "sourceUrl": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+    },
+    {
+      "id": "content-item_2026-12-14_11_llmfit-gained-193-stars-today-cluster-mode-is-a-preview-against-a-mock_9eb0b2fa",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Khazix Skills gained 321 stars today. A web chat box cannot run the disk scan.",
-      "sourceUrl": "https://github.com/KKKKhazix/khazix-skills"
+      "title": "llmfit gained 193 stars today. Cluster mode is a preview against a mock.",
+      "sourceUrl": "https://github.com/AlexsJones/llmfit"
     },
     {
-      "id": "content-item_2026-12-13_12_weave-router-gained-293-stars-today-the-40-is-not-in-the-readme_2a34e58a",
+      "id": "content-item_2026-12-14_12_agnes-harness-gained-122-stars-today-the-badge-says-developer-preview-pr_e220ad72",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Weave Router gained 293 stars today. The 40% is not in the README.",
-      "sourceUrl": "https://github.com/weave-os/router"
+      "title": "Agnes Harness gained 122 stars today. The badge says developer preview. Production is not the claim.",
+      "sourceUrl": "https://github.com/AgnesAI-Labs/agnes-harness"
     },
     {
-      "id": "content-item_2026-12-13_13_penguinharness-gained-210-stars-today-the-1-70-is-a-graphic-not-a-method_4e4b553f",
+      "id": "content-item_2026-12-14_13_wan2-2-gained-117-stars-today-the-latest-news-line-is-13-november-2025_2499d74e",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "PenguinHarness gained 210 stars today. The 1/70 is a graphic, not a methods note.",
-      "sourceUrl": "https://github.com/Prism-Shadow/penguin-harness"
+      "title": "Wan2.2 gained 117 stars today. The latest news line is 13 November 2025.",
+      "sourceUrl": "https://github.com/Wan-Video/Wan2.2"
     }
   ]
 }

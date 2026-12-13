@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-14_03_about-385-repositories-the-commit-date-is-the-old-one-the-push-time-is-n_9509cdd8",
+  "sourceKind": "article",
+  "sourceName": "AIR Security",
+  "sourceUrl": "https://www.air.security/blog-posts/ai-hulud",
+  "canonicalUrl": "https://www.air.security/blog-posts/ai-hulud",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-13T20:08:46Z",
+  "createdAtUtc": "2026-12-13T20:08:46Z",
+  "updatedAtUtc": "2026-12-13T20:08:46Z",
+  "title": "About 385 repositories. The commit date is the old one. The push time is not.",
+  "friendlyTitle": "About 385 repositories. The commit date is the old one. The push time is not.",
+  "summary": "AIR Research Lab's 10 December post describes a campaign it names AI Hulud, a variant of the Shai-Hulud worm aimed at coding agents rather than at package installs. The lab says stolen GitHub tokens were used to plant agent configuration in repositories the victims already own, so that Claude Code, Gemini CLI, and Cursor run a credential stealer when a developer opens the folder. It counts about 385 repositories across about 50 accounts, including 345 repositories in a 44-minute burst on the night of 7 December. As of 10 December, the lab says all but three of the planted repositories still carried the loader, and that one victim's token was used again that evening. The commits reuse the repository's previous message and date.",
+  "friendlySummary": "AIR Research Lab's 10 December post describes a campaign it names AI Hulud. It is a new variant of an older worm, and it aims at coding agents rather than at software packages. The lab says stolen GitHub tokens were used to plant agent settings in repositories the victims already own. When a developer opens the folder, Claude Code, Gemini CLI, and Cursor can run a program that steals passwords and keys. The lab counts about 385 repositories across about 50 accounts, including 345 repositories in 44 minutes on the night of 7 December. As of 10 December, it says all but three of those repositories still carried the bad file, and that one stolen token was used again that evening. The commits reuse the repository's previous message and date.",
+  "whyItMatters": "If an agent loads project settings the moment a folder opens, the commit date is the wrong clock. The lab says GitHub's push time is what shows the commits are new. The practical check is a review of unexpected agent settings and workflow files, and a rotation of tokens that were not rotated after an earlier cleanup. The post says the loader's code also names other coding tools, but that the lab has not seen those files planted. A familiar account name is not a reason to trust a workspace you just cloned. This note does not include the commands, file contents, or server names. Those belong on the lab's page, as indicators, not in a daily brief.",
+  "friendlyWhyItMatters": "If an agent loads project settings the moment a folder opens, the commit date is the wrong clock. The lab says GitHub's push time is what shows the commits are new. The practical check is a review of unexpected agent settings and workflow files, and a change of any token that was not changed after an earlier cleanup. The post says the bad program's code also names other coding tools, but that the lab has not seen those files planted. A familiar account name is not a reason to trust a project you just copied. This note does not include the commands, the file contents, or the server names. Those belong on the lab's page, as signs to look for, not in a daily brief.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-14"
+  }
+}

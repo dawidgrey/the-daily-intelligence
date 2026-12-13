@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-14_01_the-15-days-is-an-estimate-the-two-methods-differ-by-about-10_d80592ee",
+  "sourceKind": "research",
+  "sourceName": "SID Research",
+  "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "canonicalUrl": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-13T20:08:46Z",
+  "createdAtUtc": "2026-12-13T20:08:46Z",
+  "updatedAtUtc": "2026-12-13T20:08:46Z",
+  "title": "The 15 days is an estimate. The two methods differ by about 10%.",
+  "friendlyTitle": "The 15 days is an estimate. The two methods differ by about 10%.",
+  "summary": "SID Research's paper, dated 14 November and on the Hacker News front page this morning, estimates that language models will process 200 to 230 quadrillion tokens in 2026, of which about 6.5% are output tokens, or about 15 quadrillion. The authors read that as an indexed public web's worth of output every 15 days in 2026, and as 1.7 times the stock of human-written digital text by December. Their top-down path starts from Anthropic's S-1 figure of $16.3 billion in first-half 2026 revenue, assumes growth slowed from 3.6 times to 2.4 times every six months, and gets to about $55 billion for Anthropic in 2026. A Ramp share of 61% of token spend then implies $90 billion of global token spend. Divided by OpenRouter's October blended price of $0.40 per million tokens, that is about 226 quadrillion tokens. A bottom-up sum of 10 providers is a lower bound of 206 quadrillion. It excludes ChatGPT.com tokens.",
+  "friendlySummary": "SID Research's paper, dated 14 November and on the Hacker News front page this morning, estimates that language models will process 200 to 230 quadrillion tokens in 2026. A quadrillion is 1 followed by 15 zeros. About 6.5% of those tokens are output, the text the model writes, or about 15 quadrillion. The authors read that as one public web's worth of output every 15 days in 2026, and as 1.7 times all the digital text humans have written, by December. One method starts from Anthropic's public filing of $16.3 billion in revenue in the first half of 2026. The authors assume growth slowed, estimate about $55 billion for Anthropic in 2026, and use a payments firm's 61% share to imply $90 billion of global token spend. Divided by an October average price of $0.40 per million tokens, that is about 226 quadrillion tokens. A second method, adding up 10 providers, is a lower bound of 206 quadrillion. It leaves out ChatGPT's website.",
+  "whyItMatters": "The 15 days is not a count of pages you can open. The authors say most of that output is not landing on the indexed public web or in private messages, email, and files, and that they did not strip AI text already inside those stocks. That choice inflates the human side, so their crossover dates are, on their own terms, conservative. They put the indexed public web at about 0.6 quadrillion tokens and private human digital text at about 8.1 quadrillion. China is the large unknown: figures they cite of 500 trillion tokens a day as of June 2026 would be about two-thirds of the global total, if true. The fall to 1 or 2 days by 2028 is their projection if growth continues, not a measurement. The practical use is the method, not the headline.",
+  "friendlyWhyItMatters": "The 15 days is not a count of pages you can open. The authors say most of that output is not landing on the public web or in private messages, email, and files. They also did not remove AI text already inside those stocks. That choice makes the human side larger, so their crossover dates are, on their own terms, cautious. They put the public web at about 0.6 quadrillion tokens and private human digital text at about 8.1 quadrillion. China is the large unknown: figures they cite of 500 trillion tokens a day as of June 2026 would be about two-thirds of the world total, if those figures are true. A drop to 1 or 2 days by 2028 is their projection if growth continues, not a measurement. The useful part is the method, not the headline.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-14"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-14",
+  "slug": "2026-12-14",
+  "status": "published",
+  "publicationDateUtc": "2026-12-13T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "The 15 days is an estimate. All five ERH checks pass. The statements are a separate question.",
+  "friendlyHeader": "The 15 days is an estimate. The proof checks all pass. Whether the statements match the papers is a separate question.",
+  "summary": "Today's brief is for people who already use AI and need the volume claim, the proof check, and the folder an agent opens. SID Research estimates that, in 2026, language models produced an indexed public web's worth of output tokens every 15 days. That figure is a triangulation, not a meter reading. Andrew Sutherland's page says every check of OpenAI's extended Riemann hypothesis statements now passes. The page also says those checks do not settle whether the statements say what the papers claim. AIR Research Lab says a live campaign has planted agent-configuration files in about 385 repositories.",
+  "friendlySummary": "Today's brief is for people who already use AI and need the size claim, the proof check, and the folder an agent opens. SID Research estimates that, in 2026, language models produced as much output text as the public web holds, every 15 days. That figure is built from several estimates, not read off a single meter. A mathematician at MIT says every check of OpenAI's statements about a famous unsolved claim now passes. His page also says those checks do not settle whether the statements say what the papers claim. A security lab says a live campaign has planted agent settings in about 385 code repositories.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-14_01_the-15-days-is-an-estimate-the-two-methods-differ-by-about-10_d80592ee",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_02_all-five-checks-pass-whether-the-statements-match-the-papers-is-not-one_05e71a1c",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_03_about-385-repositories-the-commit-date-is-the-old-one-the-push-time-is-n_9509cdd8",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_04_146-bugs-in-about-three-weeks-the-8-times-is-the-wider-program-reported_e9e709dd",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_05_the-2-2-is-the-company-s-reading-of-one-board-eight-hours-is-the-batch-l_5c32d3a9",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_06_three-maps-are-within-0-1-angstrom-one-nitrite-reductase-map-is-not_f21ee4ef",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_07_about-1-000-players-in-the-first-week-the-api-estimate-is-2-791-the-subs_650eeb60",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_08_two-packers-one-folder-two-infohashes-the-spec-fixes-the-choices-that-sp_9b5140f9",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_09_the-add-is-before-the-open-on-21-december-the-announcement-has-no-price_08083846",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_10_52-said-ai-was-bad-for-humanity-15-saw-a-positive-effect-on-the-economy_03bcdc24",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_11_llmfit-gained-193-stars-today-cluster-mode-is-a-preview-against-a-mock_9eb0b2fa",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_12_agnes-harness-gained-122-stars-today-the-badge-says-developer-preview-pr_e220ad72",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-14_13_wan2-2-gained-117-stars-today-the-latest-news-line-is-13-november-2025_2499d74e",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-13T20:08:46Z",
+  "updatedAtUtc": "2026-12-13T20:08:46Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-14.json",
+    "itemCount": 13
+  }
+}

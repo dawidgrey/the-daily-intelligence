@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-14_08_two-packers-one-folder-two-infohashes-the-spec-fixes-the-choices-that-sp_9b5140f9",
+  "sourceKind": "article",
+  "sourceName": "Pirate Face",
+  "sourceUrl": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "canonicalUrl": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-13T20:08:46Z",
+  "createdAtUtc": "2026-12-13T20:08:46Z",
+  "updatedAtUtc": "2026-12-13T20:08:46Z",
+  "title": "Two packers, one folder, two infohashes. The spec fixes the choices that split the swarm.",
+  "friendlyTitle": "Two packers, one folder, two identities. The spec fixes the choices that split the downloaders.",
+  "summary": "Pirate Face updated its Canonical Packing Standard on 13 December. A BitTorrent file is identified by its infohash, a hash of the info dictionary. The spec says BEP 47 and BEP 52 leave room for choices inside that dictionary, so two compliant tools can pack the same model folder into different infohashes. Peers on one hash do not see peers on the other, and the swarm splits. The standard fixes the choices: always a multi-file hybrid torrent, even for one file; paths sorted by raw UTF-8 bytes, one component at a time; piece size computed from total size alone, from 256 KiB to 256 MiB; and, with two or more files, padding so every file ends on a piece edge. The conformance target is a byte-identical info dictionary against the reference builder at commit e1c7dcc.",
+  "friendlySummary": "Pirate Face updated its packing standard on 13 December. A BitTorrent file is identified by an infohash, a fingerprint of one inner dictionary, not of the announce list. The spec says two correct tools can still pack the same model folder into two different fingerprints, because the older rules leave choices open: piece size, file order, and the names of padding files. People on one fingerprint do not see people on the other, so each group has fewer uploaders. The standard fixes those choices. It always uses a multi-file layout, even for one file. It sorts paths by raw text bytes, one folder name at a time. It sets the piece size from the total size alone, from 256 KiB to 256 MiB. With two or more files, it adds padding so every file ends on a piece boundary. The test of a correct pack is a byte-for-byte match with a named reference builder.",
+  "whyItMatters": "If you download an open-weight model by torrent, the folder is not the identity. The infohash is. A different piece size or a different pad-file name changes both hashes, even when the model bytes are the same. The spec includes a live vector for unsloth/Qwen4-35B-A3B-GGUF: 61 files, a 64 MiB piece length, and a named v1 hash. Fields outside info, such as the announce list, do not change either hash. This is a packing rule for people seeding or fetching open model folders. It is not a claim that every existing torrent has been repacked, and it is not a speed test.",
+  "friendlyWhyItMatters": "If you download an open model by torrent, the folder name is not the identity. The fingerprint is. A different piece size or a different padding-file name changes both fingerprints, even when the model bytes are the same. The spec includes a worked example for one Qwen4 model folder: 61 files, a 64 MiB piece size, and a named fingerprint. Fields outside that inner dictionary, such as the list of trackers, do not change the fingerprint. This is a packing rule for people sharing or fetching open model folders. It is not a claim that every existing torrent has been rebuilt, and it is not a speed test.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-14"
+  }
+}
