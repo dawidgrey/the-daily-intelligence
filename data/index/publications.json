@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-13T20:08:47Z",
+  "generatedAtUtc": "2026-12-14T14:05:00Z",
   "items": [
     {
       "id": "daily-publication_2026-12-14",
@@ -9,10 +9,10 @@
       "status": "published",
       "publicationDateUtc": "2026-12-13T19:00:00Z",
       "displayTimeZone": "Australia/Sydney",
-      "header": "The 15 days is an estimate. All five ERH checks pass. The statements are a separate question.",
-      "friendlyHeader": "The 15 days is an estimate. The proof checks all pass. Whether the statements match the papers is a separate question.",
-      "summary": "Today's brief is for people who already use AI and need the volume claim, the proof check, and the folder an agent opens. SID Research estimates that, in 2026, language models produced an indexed public web's worth of output tokens every 15 days. That figure is a triangulation, not a meter reading. Andrew Sutherland's page says every check of OpenAI's extended Riemann hypothesis statements now passes. The page also says those checks do not settle whether the statements say what the papers claim. AIR Research Lab says a live campaign has planted agent-configuration files in about 385 repositories.",
-      "friendlySummary": "Today's brief is for people who already use AI and need the size claim, the proof check, and the folder an agent opens. SID Research estimates that, in 2026, language models produced as much output text as the public web holds, every 15 days. That figure is built from several estimates, not read off a single meter. A mathematician at MIT says every check of OpenAI's statements about a famous unsolved claim now passes. His page also says those checks do not settle whether the statements say what the papers claim. A security lab says a live campaign has planted agent settings in about 385 code repositories.",
+      "header": "Language models may match the public web every 15 days",
+      "friendlyHeader": "AI may write a public web of text every 15 days",
+      "summary": "Today's brief is for people who already use AI. SID Research estimates that, in 2026, language models produced an indexed public web's worth of output tokens every 15 days. That figure is a triangulation, not a meter reading. Andrew Sutherland's page says every check of OpenAI's extended Riemann hypothesis statements now passes. Those checks do not settle whether the statements say what the papers claim. AIR Research Lab says a live campaign has planted agent-configuration files in about 385 repositories.",
+      "friendlySummary": "This brief is for people who already use AI. SID Research estimates that, in 2026, language models wrote as much text as the public web holds, every 15 days. That number comes from several estimates, not one meter. A mathematician at MIT says every check of OpenAI's statements about a famous unsolved claim now passes. Those checks do not show that the statements match the papers. A security lab says a live campaign has planted agent settings in about 385 code repositories.",
       "itemCount": 13,
       "href": "issues/2026-12-14.html",
       "dataUrl": "data/daily-publications/2026-12-14.json"
