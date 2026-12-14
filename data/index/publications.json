@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-14T14:05:00Z",
+  "generatedAtUtc": "2026-12-14T20:09:51Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-15",
+      "slug": "2026-12-15",
+      "status": "published",
+      "publicationDateUtc": "2026-12-14T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "Britain orders Meta to keep rival AI agents on WhatsApp",
+      "friendlyHeader": "Britain tells Meta to keep other AI agents on WhatsApp",
+      "summary": "Britain's competition regulator has ordered Meta to let other AI agents stay on WhatsApp while an investigation continues. The order does not decide the case. Other governments are also arguing over chips, public money, and who may use the strongest models.",
+      "friendlySummary": "Britain ordered Meta to let other AI agents stay on WhatsApp for now. The case is not finished. Other governments are also arguing over who controls AI.",
+      "itemCount": 10,
+      "href": "issues/2026-12-15.html",
+      "dataUrl": "data/daily-publications/2026-12-15.json"
+    },
     {
       "id": "daily-publication_2026-12-14",
       "slug": "2026-12-14",

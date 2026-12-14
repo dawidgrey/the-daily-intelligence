@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-15",
+  "slug": "2026-12-15",
+  "status": "published",
+  "publicationDateUtc": "2026-12-14T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "Britain orders Meta to keep rival AI agents on WhatsApp",
+  "friendlyHeader": "Britain tells Meta to keep other AI agents on WhatsApp",
+  "summary": "Britain's competition regulator has ordered Meta to let other AI agents stay on WhatsApp while an investigation continues. The order does not decide the case. Other governments are also arguing over chips, public money, and who may use the strongest models.",
+  "friendlySummary": "Britain ordered Meta to let other AI agents stay on WhatsApp for now. The case is not finished. Other governments are also arguing over who controls AI.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-15_01_britain-orders-meta-to-keep-rival-ai-agents-on-whatsapp_d23152bb",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_02_south-korea-opens-a-free-public-ai-service_3a239426",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_03_burnham-says-countries-cannot-wait-months-on-ai_3e11e673",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_04_albanese-asks-ai-chiefs-for-australian-access_3259fb47",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_05_bank-of-england-ties-ai-valuations-to-public-trust_38b069fa",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_06_senators-will-question-lutnick-on-nvidia-chips-for-china_6222994e",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_07_britain-asks-for-comment-on-faster-ai-medical-device-updates_ad0ca744",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_08_incoming-texas-democrats-plan-to-review-musk-chip-incentives_54f27a7c",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_09_security-firms-say-ai-tools-sped-attacks-on-us-agencies_d635fd01",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-15_10_court-files-describe-meta-s-plan-to-scan-millions-of-books_af462656",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-14T20:09:50Z",
+  "updatedAtUtc": "2026-12-14T20:09:50Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-15.json",
+    "itemCount": 10
+  }
+}

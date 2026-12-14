@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-15_04_albanese-asks-ai-chiefs-for-australian-access_3259fb47",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/",
+  "canonicalUrl": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-14T20:09:50Z",
+  "createdAtUtc": "2026-12-14T20:09:50Z",
+  "updatedAtUtc": "2026-12-14T20:09:50Z",
+  "title": "Albanese asks AI chiefs for Australian access",
+  "friendlyTitle": "Australia asks AI chiefs for access to the strongest models",
+  "summary": "Prime Minister Anthony Albanese said he told the chief executives of OpenAI, Anthropic, and Alphabet that humans must stay in control of AI. The meetings were on the sidelines of the G20 in Florida. He said he asked for closer work with Australia's intelligence and cybersecurity agencies. He also said he very explicitly asked for Australian access to frontier models. OpenAI said it found no evidence linking its models to the recent attacks on Australian companies. OpenAI said it was ready to help. No access deal was announced.",
+  "friendlySummary": "Anthony Albanese asked OpenAI, Anthropic, and Google's parent company for help against cyberattacks. He also asked for Australian access to their strongest models. OpenAI said its models were not linked to the recent Australian attacks. No access deal was announced.",
+  "whyItMatters": "Canberra is asking the labs that hold the strongest models for a security role and for access. Those companies do not have to agree. OpenAI's statement covers its own models only. The ask is not a new Australian law.",
+  "friendlyWhyItMatters": "Australia wants the labs to share protection and access. The labs do not have to say yes. This was a meeting, not a new law.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-15"
+  }
+}

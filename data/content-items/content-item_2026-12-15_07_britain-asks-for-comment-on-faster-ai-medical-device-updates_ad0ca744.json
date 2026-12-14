@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-15_07_britain-asks-for-comment-on-faster-ai-medical-device-updates_ad0ca744",
+  "sourceKind": "regulation",
+  "sourceName": "Medicines and Healthcare products Regulatory Agency",
+  "sourceUrl": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+  "canonicalUrl": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-14T20:09:50Z",
+  "createdAtUtc": "2026-12-14T20:09:50Z",
+  "updatedAtUtc": "2026-12-14T20:09:50Z",
+  "title": "Britain asks for comment on faster AI medical-device updates",
+  "friendlyTitle": "Britain asks for views on faster updates to AI medical devices",
+  "summary": "The MHRA published draft guidance on 11 December for predetermined change control plans. A manufacturer could agree a bounded set of later changes to a software or AI medical device during certification. Updates inside that boundary would not need a fresh approval each time. Changes outside it would still face the usual rules. The draft is open for comment until 12 February 2027. It is not final guidance.",
+  "friendlySummary": "Britain published a draft on how AI medical devices could be updated. Planned changes inside an agreed boundary would not need a new approval each time. Changes outside that boundary still would. Comments are open until 12 February 2027. The draft is not a final rule.",
+  "whyItMatters": "Device makers could ship planned AI updates faster if the draft holds. Patients would get those updates without a new approval cycle. A change the plan did not cover would still wait. The comment period can still rewrite the draft.",
+  "friendlyWhyItMatters": "Makers could update devices faster if this draft survives. Patients would see those updates sooner. Anything outside the agreed plan would still wait.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-15"
+  }
+}

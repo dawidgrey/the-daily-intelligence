@@ -1,98 +1,77 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-14T14:04:59Z",
+  "generatedAtUtc": "2026-12-14T20:09:50Z",
   "items": [
     {
-      "id": "content-item_2026-12-14_01_the-15-days-is-an-estimate-the-two-methods-differ-by-about-10_d80592ee",
-      "sourceKind": "research",
-      "sourceName": "SID Research",
-      "title": "Language models may write a public web of text every 15 days",
-      "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text"
+      "id": "content-item_2026-12-15_01_britain-orders-meta-to-keep-rival-ai-agents-on-whatsapp_d23152bb",
+      "sourceKind": "regulation",
+      "sourceName": "Competition and Markets Authority",
+      "title": "Britain orders Meta to keep rival AI agents on WhatsApp",
+      "sourceUrl": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
     },
     {
-      "id": "content-item_2026-12-14_02_all-five-checks-pass-whether-the-statements-match-the-papers-is-not-one_05e71a1c",
-      "sourceKind": "research",
-      "sourceName": "Andrew Sutherland, MIT",
-      "title": "Every check of OpenAI's extended Riemann statements now passes",
-      "sourceUrl": "https://math.mit.edu/~drew/erh/"
-    },
-    {
-      "id": "content-item_2026-12-14_03_about-385-repositories-the-commit-date-is-the-old-one-the-push-time-is-n_9509cdd8",
-      "sourceKind": "article",
-      "sourceName": "AIR Security",
-      "title": "A live campaign planted agent files in about 385 repositories",
-      "sourceUrl": "https://www.air.security/blog-posts/ai-hulud"
-    },
-    {
-      "id": "content-item_2026-12-14_04_146-bugs-in-about-three-weeks-the-8-times-is-the-wider-program-reported_e9e709dd",
-      "sourceKind": "product",
-      "sourceName": "OpenAI",
-      "title": "Mozilla found 146 Firefox bugs with GPT-6 Cyber",
-      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    },
-    {
-      "id": "content-item_2026-12-14_05_the-2-2-is-the-company-s-reading-of-one-board-eight-hours-is-the-batch-l_5c32d3a9",
-      "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "Google splits live calls and recordings into two transcription models",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-    },
-    {
-      "id": "content-item_2026-12-14_06_three-maps-are-within-0-1-angstrom-one-nitrite-reductase-map-is-not_f21ee4ef",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "Astra matched three standard molecule maps within 0.1 angstrom",
-      "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-    },
-    {
-      "id": "content-item_2026-12-14_07_about-1-000-players-in-the-first-week-the-api-estimate-is-2-791-the-subs_650eeb60",
-      "sourceKind": "article",
-      "sourceName": "Quesma",
-      "title": "A spoken Echo Dot built a playable map of a Polish spa town",
-      "sourceUrl": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
-    },
-    {
-      "id": "content-item_2026-12-14_08_two-packers-one-folder-two-infohashes-the-spec-fixes-the-choices-that-sp_9b5140f9",
-      "sourceKind": "article",
-      "sourceName": "Pirate Face",
-      "title": "A packing rule keeps one model folder on one torrent",
-      "sourceUrl": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
-    },
-    {
-      "id": "content-item_2026-12-14_09_the-add-is-before-the-open-on-21-december-the-announcement-has-no-price_08083846",
+      "id": "content-item_2026-12-15_02_south-korea-opens-a-free-public-ai-service_3a239426",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Anthropic joins the Nasdaq 100 on 21 December",
-      "sourceUrl": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/"
+      "title": "South Korea opens a free public AI service",
+      "sourceUrl": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
     },
     {
-      "id": "content-item_2026-12-14_10_52-said-ai-was-bad-for-humanity-15-saw-a-positive-effect-on-the-economy_03bcdc24",
+      "id": "content-item_2026-12-15_03_burnham-says-countries-cannot-wait-months-on-ai_3e11e673",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "52% in a US poll said AI was bad for humanity",
-      "sourceUrl": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+      "title": "Burnham says countries cannot wait months on AI",
+      "sourceUrl": "https://www.reuters.com/world/china/uks-burnham-tell-chinas-xi-its-time-act-cyberattacks-ai-2026-12-14/"
     },
     {
-      "id": "content-item_2026-12-14_11_llmfit-gained-193-stars-today-cluster-mode-is-a-preview-against-a-mock_9eb0b2fa",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "llmfit ranks which open models fit your machine",
-      "sourceUrl": "https://github.com/AlexsJones/llmfit"
+      "id": "content-item_2026-12-15_04_albanese-asks-ai-chiefs-for-australian-access_3259fb47",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Albanese asks AI chiefs for Australian access",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
     },
     {
-      "id": "content-item_2026-12-14_12_agnes-harness-gained-122-stars-today-the-badge-says-developer-preview-pr_e220ad72",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Agnes Harness is a developer-preview agent base",
-      "sourceUrl": "https://github.com/AgnesAI-Labs/agnes-harness"
+      "id": "content-item_2026-12-15_05_bank-of-england-ties-ai-valuations-to-public-trust_38b069fa",
+      "sourceKind": "article",
+      "sourceName": "Bank of England",
+      "title": "Bank of England ties AI valuations to public trust",
+      "sourceUrl": "https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different"
     },
     {
-      "id": "content-item_2026-12-14_13_wan2-2-gained-117-stars-today-the-latest-news-line-is-13-november-2025_2499d74e",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Wan2.2 is on today's Python trending list",
-      "sourceUrl": "https://github.com/Wan-Video/Wan2.2"
+      "id": "content-item_2026-12-15_06_senators-will-question-lutnick-on-nvidia-chips-for-china_6222994e",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Senators will question Lutnick on Nvidia chips for China",
+      "sourceUrl": "https://www.reuters.com/world/china/five-questions-us-lawmakers-are-likely-ask-lutnick-2026-12-14/"
+    },
+    {
+      "id": "content-item_2026-12-15_07_britain-asks-for-comment-on-faster-ai-medical-device-updates_ad0ca744",
+      "sourceKind": "regulation",
+      "sourceName": "Medicines and Healthcare products Regulatory Agency",
+      "title": "Britain asks for comment on faster AI medical-device updates",
+      "sourceUrl": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+    },
+    {
+      "id": "content-item_2026-12-15_08_incoming-texas-democrats-plan-to-review-musk-chip-incentives_54f27a7c",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Incoming Texas Democrats plan to review Musk chip incentives",
+      "sourceUrl": "https://www.reuters.com/legal/legalindustry/texas-gave-musks-companies-19-billion-democrats-have-questions-2026-12-14/"
+    },
+    {
+      "id": "content-item_2026-12-15_09_security-firms-say-ai-tools-sped-attacks-on-us-agencies_d635fd01",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Security firms say AI tools sped attacks on US agencies",
+      "sourceUrl": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+    },
+    {
+      "id": "content-item_2026-12-15_10_court-files-describe-meta-s-plan-to-scan-millions-of-books_af462656",
+      "sourceKind": "article",
+      "sourceName": "Politico",
+      "title": "Court files describe Meta's plan to scan millions of books",
+      "sourceUrl": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors"
     }
   ]
 }
