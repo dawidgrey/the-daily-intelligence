@@ -1,77 +1,77 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-14T20:09:50Z",
+  "generatedAtUtc": "2026-12-15T20:08:21Z",
   "items": [
     {
-      "id": "content-item_2026-12-15_01_britain-orders-meta-to-keep-rival-ai-agents-on-whatsapp_d23152bb",
+      "id": "content-item_2026-12-16_01_nvidia-stops-china-shipments-of-chips-us-rules-still-allow_8ffed313",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Nvidia stops China shipments of chips US rules still allow",
+      "sourceUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    {
+      "id": "content-item_2026-12-16_02_europe-proposes-a-ban-on-algorithms-deciding-dismissals_6c2c2400",
       "sourceKind": "regulation",
-      "sourceName": "Competition and Markets Authority",
-      "title": "Britain orders Meta to keep rival AI agents on WhatsApp",
-      "sourceUrl": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+      "sourceName": "European Commission",
+      "title": "Europe proposes a ban on algorithms deciding dismissals",
+      "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807"
     },
     {
-      "id": "content-item_2026-12-15_02_south-korea-opens-a-free-public-ai-service_3a239426",
+      "id": "content-item_2026-12-16_03_trump-says-he-will-talk-to-xi-about-ai-guardrails_e1ddc5d9",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "South Korea opens a free public AI service",
-      "sourceUrl": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+      "title": "Trump says he will talk to Xi about AI guardrails",
+      "sourceUrl": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
     },
     {
-      "id": "content-item_2026-12-15_03_burnham-says-countries-cannot-wait-months-on-ai_3e11e673",
+      "id": "content-item_2026-12-16_04_france-guarantees-half-of-mistral-s-229-million-compute-loan_22ff47a8",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Burnham says countries cannot wait months on AI",
-      "sourceUrl": "https://www.reuters.com/world/china/uks-burnham-tell-chinas-xi-its-time-act-cyberattacks-ai-2026-12-14/"
+      "title": "France guarantees half of Mistral's €229 million compute loan",
+      "sourceUrl": "https://www.reuters.com/business/finance/ai-startup-mistral-receives-france-guarantee-229-million-infrastructure-loan-2026-12-15/"
     },
     {
-      "id": "content-item_2026-12-15_04_albanese-asks-ai-chiefs-for-australian-access_3259fb47",
+      "id": "content-item_2026-12-16_05_a-house-china-chair-asks-for-tighter-chip-rules_79a5eda6",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Albanese asks AI chiefs for Australian access",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
+      "title": "A House China chair asks for tighter chip rules",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/republican-lawmaker-urges-trump-administration-extend-crackdown-chinese-access-2026-12-15/"
     },
     {
-      "id": "content-item_2026-12-15_05_bank-of-england-ties-ai-valuations-to-public-trust_38b069fa",
+      "id": "content-item_2026-12-16_06_anthropic-refuses-parliament-the-unredacted-safety-report_8331648b",
       "sourceKind": "article",
-      "sourceName": "Bank of England",
-      "title": "Bank of England ties AI valuations to public trust",
-      "sourceUrl": "https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different"
+      "sourceName": "UK Parliament",
+      "title": "Anthropic refuses Parliament the unredacted safety report",
+      "sourceUrl": "https://committees.parliament.uk/publications/56429/standard/pdf/"
     },
     {
-      "id": "content-item_2026-12-15_06_senators-will-question-lutnick-on-nvidia-chips-for-china_6222994e",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Senators will question Lutnick on Nvidia chips for China",
-      "sourceUrl": "https://www.reuters.com/world/china/five-questions-us-lawmakers-are-likely-ask-lutnick-2026-12-14/"
-    },
-    {
-      "id": "content-item_2026-12-15_07_britain-asks-for-comment-on-faster-ai-medical-device-updates_ad0ca744",
+      "id": "content-item_2026-12-16_07_australia-says-tech-firms-still-fall-short-on-ai-generated-abuse-materia_4e93b025",
       "sourceKind": "regulation",
-      "sourceName": "Medicines and Healthcare products Regulatory Agency",
-      "title": "Britain asks for comment on faster AI medical-device updates",
-      "sourceUrl": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+      "sourceName": "eSafety Commissioner",
+      "title": "Australia says tech firms still fall short on AI-generated abuse material",
+      "sourceUrl": "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-gaps-persist-in-how-big-tech-tackles-child-sexual-abuse"
     },
     {
-      "id": "content-item_2026-12-15_08_incoming-texas-democrats-plan-to-review-musk-chip-incentives_54f27a7c",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Incoming Texas Democrats plan to review Musk chip incentives",
-      "sourceUrl": "https://www.reuters.com/legal/legalindustry/texas-gave-musks-companies-19-billion-democrats-have-questions-2026-12-14/"
+      "id": "content-item_2026-12-16_08_germany-says-ai-progress-could-force-a-faster-crypto-switch_eb558019",
+      "sourceKind": "regulation",
+      "sourceName": "Bundesamt für Sicherheit in der Informationstechnik",
+      "title": "Germany says AI progress could force a faster crypto switch",
+      "sourceUrl": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html"
     },
     {
-      "id": "content-item_2026-12-15_09_security-firms-say-ai-tools-sped-attacks-on-us-agencies_d635fd01",
+      "id": "content-item_2026-12-16_09_labs-say-they-cut-off-a-deceptive-war-recruitment-operation_12a1b36d",
       "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Security firms say AI tools sped attacks on US agencies",
-      "sourceUrl": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+      "sourceName": "Anthropic",
+      "title": "Labs say they cut off a deceptive war-recruitment operation",
+      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
     },
     {
-      "id": "content-item_2026-12-15_10_court-files-describe-meta-s-plan-to-scan-millions-of-books_af462656",
+      "id": "content-item_2026-12-16_10_pope-leo-calls-for-binding-limits-on-military-ai_92ef1487",
       "sourceKind": "article",
-      "sourceName": "Politico",
-      "title": "Court files describe Meta's plan to scan millions of books",
-      "sourceUrl": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors"
+      "sourceName": "The Holy See",
+      "title": "Pope Leo calls for binding limits on military AI",
+      "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
     }
   ]
 }

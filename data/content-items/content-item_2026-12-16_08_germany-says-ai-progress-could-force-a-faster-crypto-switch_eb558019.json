@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_08_germany-says-ai-progress-could-force-a-faster-crypto-switch_eb558019",
+  "sourceKind": "regulation",
+  "sourceName": "Bundesamt für Sicherheit in der Informationstechnik",
+  "sourceUrl": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+  "canonicalUrl": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "Germany says AI progress could force a faster crypto switch",
+  "friendlyTitle": "Germany says AI may force a faster encryption switch",
+  "summary": "Germany's federal cyber agency said on 15 December that recent AI progress in mathematics could weaken today's encryption without a quantum computer. It said there is no immediate, widespread threat to the methods now in standard use. Consumers do not need to act yet. Companies, public agencies, and other organisations that rely on encryption should speed the move to post-quantum methods. Post-quantum methods are encryption designed to resist a future quantum computer. If a prompt switch is not possible, the agency said longer keys are only a stopgap, and only where that change is easy. The same notice also points to separate certificate deadlines from Google and Microsoft. Those deadlines are vendor plans. They are not evidence that AI has already broken those certificates.",
+  "friendlySummary": "Germany's cyber agency said AI progress in mathematics could weaken today's encryption without a quantum computer. It said there is no immediate widespread threat. People at home do not need to act yet. Companies and agencies should speed the switch to longer-lasting encryption.",
+  "whyItMatters": "Organisations that hold long-lived secrets may have less time than the old quantum timetable assumed. Banks, agencies, and software makers are the ones told to move. Consumers are not told to change passwords because of this notice. The agency did not say a model has broken standard encryption today.",
+  "friendlyWhyItMatters": "Banks, agencies, and software makers may have less time to change encryption. Home users are not told to act. The agency did not say encryption is already broken.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

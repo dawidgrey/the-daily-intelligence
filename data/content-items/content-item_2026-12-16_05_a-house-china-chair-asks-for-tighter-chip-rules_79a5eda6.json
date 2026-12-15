@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_05_a-house-china-chair-asks-for-tighter-chip-rules_79a5eda6",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/litigation/republican-lawmaker-urges-trump-administration-extend-crackdown-chinese-access-2026-12-15/",
+  "canonicalUrl": "https://www.reuters.com/legal/litigation/republican-lawmaker-urges-trump-administration-extend-crackdown-chinese-access-2026-12-15/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "A House China chair asks for tighter chip rules",
+  "friendlyTitle": "A US lawmaker asks for tighter chip rules",
+  "summary": "Representative John Moolenaar, who chairs the House China committee, urged the Commerce Department to tighten Chinese access to US AI chips. Reuters reported the Sunday letter on 15 December and said it had not been published before. He asked Commerce to add more Chinese firms to the list that bars purchases of advanced US technology. He asked it to apply the affiliates rule, which was introduced last year and then shelved in a trade deal. That rule would extend restrictions to units of firms that are already sanctioned. He also said a Chinese developer blocked from renting chips in Malaysia can still rent them in Virginia. The Commerce Department and the Chinese embassy did not immediately comment. The letter is a request. It is not a new rule.",
+  "friendlySummary": "John Moolenaar asked the Commerce Department to limit Chinese access to US AI chips. He wants more Chinese firms barred from buying advanced US technology. He also wants limits on renting US computers inside the United States. Commerce has not answered. The letter is not a new rule.",
+  "whyItMatters": "A senior Republican is asking the administration to close routes that still let Chinese developers buy or rent US chips. Chinese firms on any new list would lose access. Nvidia and US data-centre operators would lose those customers. Nothing in the letter takes effect until Commerce acts.",
+  "friendlyWhyItMatters": "Chinese firms could lose more ways to buy or rent US chips if Commerce agrees. Chip sellers and US data centres would lose those customers. Nothing changes until Commerce acts.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

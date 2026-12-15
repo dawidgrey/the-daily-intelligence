@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_04_france-guarantees-half-of-mistral-s-229-million-compute-loan_22ff47a8",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/finance/ai-startup-mistral-receives-france-guarantee-229-million-infrastructure-loan-2026-12-15/",
+  "canonicalUrl": "https://www.reuters.com/business/finance/ai-startup-mistral-receives-france-guarantee-229-million-infrastructure-loan-2026-12-15/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "France guarantees half of Mistral's €229 million compute loan",
+  "friendlyTitle": "France backs half of Mistral's loan",
+  "summary": "The French state is backing part of a €229 million loan to Mistral for a computing facility south of Paris, Reuters reported on 15 December. A €114.5 million Strategic Projects Guarantee covers half of the bank debt. Bpifrance Assurance Export manages the guarantee. The lenders are BNP Paribas, Credit Agricole CIB, Natixis CIB, HSBC, La Banque Postale, and Bpifrance. Reuters said this is the first support of this kind from the French government for an AI project. The guarantee is not a grant. Mistral still has to repay the loan.",
+  "friendlySummary": "France is backing part of a €229 million loan to Mistral. The state guarantee covers half of the bank debt. The money is for a computing site south of Paris. This is a loan guarantee, not a gift. Mistral still has to repay it.",
+  "whyItMatters": "Public money is now standing behind European compute that Mistral says it will offer as an alternative to US and Chinese providers. The state takes half of the debt risk. Banks still provide the loan. The facility is not built by this announcement alone.",
+  "friendlyWhyItMatters": "The state is taking on half the debt risk so a European AI firm can build computing power. Banks still lend the money. The site is not finished by this announcement.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

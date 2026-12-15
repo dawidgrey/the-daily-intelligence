@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_01_nvidia-stops-china-shipments-of-chips-us-rules-still-allow_8ffed313",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+  "canonicalUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "Nvidia stops China shipments of chips US rules still allow",
+  "friendlyTitle": "Nvidia pauses some China chip sales",
+  "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that US export rules still allow, two people told Reuters. The chips named were the L20, the RTX Pro 5000, and the RTX Pro 6000D. Nvidia also told customers it cancelled planned December shipments of the new RTX Pro 5500. One person said a planned rack of 256 of those cards would have exceeded US export limits. Nvidia did not immediately comment. The people did not say how long the pause would last.",
+  "friendlySummary": "Nvidia told Chinese customers it is pausing some AI chip shipments. Those chips still meet US export rules. It also cancelled planned December shipments of a newer chip. Nvidia has not confirmed the pause. No end date was given.",
+  "whyItMatters": "Chinese buyers lose a permitted supply of chips used to run models and to train smaller ones. Nvidia steps back from the lower-performance China sales it used after the 2022 controls. Revenue from customers in China and Hong Kong was $11.05 billion in the quarter ended 25 October, up from $2.97 billion a year earlier. The report does not say Washington has written a new rule. Commerce Secretary Howard Lutnick is due before the Senate Banking Committee on 17 December.",
+  "friendlyWhyItMatters": "Chinese buyers lose a legal chip supply. Nvidia gives up sales it had kept open under the rules. This is not a new US law. A Senate hearing on the chip rules is set for 17 December.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

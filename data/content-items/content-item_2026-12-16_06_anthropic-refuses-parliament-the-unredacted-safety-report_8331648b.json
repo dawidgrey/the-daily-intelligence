@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_06_anthropic-refuses-parliament-the-unredacted-safety-report_8331648b",
+  "sourceKind": "article",
+  "sourceName": "UK Parliament",
+  "sourceUrl": "https://committees.parliament.uk/publications/56429/standard/pdf/",
+  "canonicalUrl": "https://committees.parliament.uk/publications/56429/standard/pdf/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "Anthropic refuses Parliament the unredacted safety report",
+  "friendlyTitle": "Anthropic will not give Parliament the full report",
+  "summary": "Anthropic told the UK Parliament on 11 December that it will not provide the unredacted METR report on its AI research. The refusal covers a confidential copy as well as a public one. Pip White, Anthropic's head of UK and Ireland, wrote that the redacted material could accelerate other AI developers. She called that a safety concern and a commercial one. The company offered a private briefing for the committee chair and the clerk instead. It said its aim is to keep redactions to a minimum. METR is the independent group that wrote the report. The letter is not a court order. Parliament does not have the unredacted report.",
+  "friendlySummary": "Anthropic told the UK Parliament on 11 December that it will not hand over the full safety report. That includes a private copy. The company said the hidden parts could help other AI firms move faster. It offered a private briefing instead. Parliament still does not have the full report.",
+  "whyItMatters": "A legislature asked for the evidence behind a frontier lab's safety claims and was refused. Anthropic keeps control of the unpublished findings. Other developers do not get that material through Parliament. Lawmakers can still take the offered briefing. They cannot read the redacted passages from this letter alone.",
+  "friendlyWhyItMatters": "The lab keeps the unpublished findings. Lawmakers can hear a briefing. They cannot read the hidden pages from this letter.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

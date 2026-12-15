@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_09_labs-say-they-cut-off-a-deceptive-war-recruitment-operation_12a1b36d",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "canonicalUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "Labs say they cut off a deceptive war-recruitment operation",
+  "friendlyTitle": "AI companies say they shut down a fake job scheme",
+  "summary": "Anthropic said on 15 December that it, OpenAI, and Meta had each disrupted use of their services in a deceptive recruitment operation for Russia's war in Ukraine. Anthropic banned at least 12 Claude accounts tied to a Moscow-registered software company with at least 52 staff. The operation targeted job-seekers in low-income countries, including Zimbabwe, the Democratic Republic of Congo, and Ecuador. It promised about $15,000 up front and about $2,500 a month for non-combat work. Anthropic said the records it reviewed showed the upfront payment was not meant to be paid in full. Those records also indicated that recruits were meant to become frontline soldiers. Claude was used for back-office software, recruiter scripts, and travel planning. Anthropic said its evidence suggested at least 15 people traveled to Russia. It has not contacted those people directly. The published report does not include a response from the Moscow company.",
+  "friendlySummary": "Anthropic, OpenAI, and Meta said they blocked a scheme that used their services to recruit people for Russia's war. The offers promised civilian work and pay. Anthropic said the records showed the pay was not meant to be paid in full. It said at least 15 people traveled to Russia. It has not contacted them. The report does not include the company's reply.",
+  "whyItMatters": "The labs cut off a customer that was using general office tasks to run a recruitment scheme. The operators lose those accounts. They can try to return on new ones. Anthropic says it has already banned some replacement accounts. The report does not say the network has stopped. The people already recorded as arriving in Russia are outside the labs' reach.",
+  "friendlyWhyItMatters": "The labs can close accounts. They cannot reach people who already traveled. The operators can try to come back on new accounts. Anthropic says it has banned some of those.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

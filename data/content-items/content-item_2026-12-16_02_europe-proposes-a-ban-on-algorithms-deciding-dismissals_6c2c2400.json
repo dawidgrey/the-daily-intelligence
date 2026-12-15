@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_02_europe-proposes-a-ban-on-algorithms-deciding-dismissals_6c2c2400",
+  "sourceKind": "regulation",
+  "sourceName": "European Commission",
+  "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
+  "canonicalUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-15T20:08:21Z",
+  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "title": "Europe proposes a ban on algorithms deciding dismissals",
+  "friendlyTitle": "Europe proposes to stop algorithms firing workers",
+  "summary": "The European Commission proposed the Quality Jobs Act on 15 December. The draft would bar an algorithm from deciding a dismissal or a significant disciplinary measure. A worker could ask for an explanation of a major algorithmic decision and for a human review. Employers could not use these tools to process brain data, infer sensitive personal information, or predict how a worker might use their rights. The Commission estimates that about 48 million EU workers are under intensive algorithmic management. That phrase means systems that organise, monitor, or score work from tracked data. The same proposal would also create a right to disconnect outside working hours. Parliament and the Council still have to agree the text. After adoption, member states would have two years to write it into national law.",
+  "friendlySummary": "The European Commission proposed a law on 15 December. An algorithm could not decide a firing or a major punishment. A worker could ask a person to review that decision. Parliament and national governments still have to agree. Countries would then have two years to apply it.",
+  "whyItMatters": "Employers would lose the power to let software make the hardest workplace decisions. Workers would gain a right to a human review. Vendors of workplace-monitoring tools would have to design around those limits. The text is a proposal. It is not law yet.",
+  "friendlyWhyItMatters": "Workers would keep a person in charge of the hardest job decisions. Software vendors would have to follow that limit. The proposal is not law yet.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}
