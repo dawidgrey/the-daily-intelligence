@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-17_02_google-agrees-to-a-1-billion-deal-that-lets-schools-drop-ai-in-search_418de61b",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "canonicalUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T20:07:53Z",
+  "createdAtUtc": "2026-12-16T20:07:53Z",
+  "updatedAtUtc": "2026-12-16T20:07:53Z",
+  "title": "Google agrees to a $1 billion deal that lets schools drop AI in Search",
+  "friendlyTitle": "Google will let schools turn AI off in Search",
+  "summary": "Google has agreed to pay $1 billion and to let parents and schools use Search without AI mode, Reuters reported from court documents filed on Wednesday. The Federal Trade Commission said Google rolled Gemini out to users under 13 without parental consent. Google did not admit the allegations. K-12 administrators will be able to choose Search without AI Overviews, AI Mode, or Lens. Parents will get the same choice for a child's account in Family Link. Google said those controls will arrive in the coming months. The settlement is the largest so far under the federal children's privacy law. TikTok's settlement in August was $400 million.",
+  "friendlySummary": "Google agreed to pay $1 billion to settle a US children's-privacy case. The agency said Google turned Gemini on for children under 13 without a parent's consent. Google did not admit that. Schools will be able to use Search without the AI features. Parents will get the same switch. Google said the controls come in the coming months.",
+  "whyItMatters": "Schools and parents gain a switch Google had said it could not offer without turning Search off. Google pays $1 billion and can keep Search in classrooms that reject the AI features. The payment does not turn those features off today. Google did not accept the agency's account of the facts.",
+  "friendlyWhyItMatters": "Schools can keep Search and drop the AI features. The money does not turn those features off today. Google did not admit the claims.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-17"
+  }
+}

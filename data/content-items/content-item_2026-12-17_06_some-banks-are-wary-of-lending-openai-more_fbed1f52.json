@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-17_06_some-banks-are-wary-of-lending-openai-more_fbed1f52",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
+  "canonicalUrl": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T20:07:53Z",
+  "createdAtUtc": "2026-12-16T20:07:53Z",
+  "updatedAtUtc": "2026-12-16T20:07:53Z",
+  "title": "Some banks are wary of lending OpenAI more",
+  "friendlyTitle": "Some banks are wary of more credit for OpenAI",
+  "summary": "OpenAI has asked banks in recent weeks to expand a revolving credit line ahead of a planned stock listing, two people told Reuters. The unused line was about $5.2 billion by July. Some banks are wary of lending more while investors question the path to profit. OpenAI declined to comment. JPMorgan, Goldman Sachs, and Bank of America declined to comment. Morgan Stanley and Citi did not immediately respond. Anthropic secured a $15 billion revolving line in September, before its November listing.",
+  "friendlySummary": "OpenAI has asked banks to expand a credit line of about $5.2 billion. The line is unused. Some banks are wary of lending more. OpenAI declined to comment. Several of the banks declined to comment or did not answer. The people did not say every bank has refused.",
+  "whyItMatters": "OpenAI does not yet have the extra credit it is seeking. Banks that stay out take on less of a company that is spending heavily before it is profitable. The existing line is still there. The people did not say every bank has refused. Anthropic already has a larger line in place.",
+  "friendlyWhyItMatters": "OpenAI does not yet have the extra credit. The old line is still there. This is not a refusal by every bank.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-17"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-17_09_cognition-buys-a-second-cybersecurity-firm_14a15c30",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T20:07:53Z",
+  "createdAtUtc": "2026-12-16T20:07:53Z",
+  "updatedAtUtc": "2026-12-16T20:07:53Z",
+  "title": "Cognition buys a second cybersecurity firm",
+  "friendlyTitle": "Cognition buys another security firm",
+  "summary": "Cognition, the company behind the coding agent Devin, has acquired the security firm Zellic, TechCrunch reported on Wednesday. Zellic is known for security work on cryptocurrency projects, including Zcash, the Solana Foundation, and Polymarket. The deal includes V12, an application-security agent that had been spun out of Zellic. Cognition did not disclose the price. Less than two months ago it bought Corridor Security, which works on code written by agents.",
+  "friendlySummary": "Cognition, which makes the coding agent Devin, has bought the security firm Zellic. The deal includes an agent called V12 that looks for weaknesses in applications. Cognition did not say what it paid. It bought another security startup less than two months ago.",
+  "whyItMatters": "A company that sells an agent for writing code is buying firms that find and fix security weaknesses. Zellic's client work moves under Cognition. The price is not public. The purchase does not, by itself, change what Devin is allowed to do.",
+  "friendlyWhyItMatters": "The company that sells a coding agent now owns more of the security work around it. The price is not public. The purchase does not by itself change what Devin is allowed to do.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-17"
+  }
+}

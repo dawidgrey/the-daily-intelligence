@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-17_10_wikipedia-s-owner-says-hardware-now-costs-13-million-a-year_5ea2414b",
+  "sourceKind": "article",
+  "sourceName": "Wikimedia Foundation",
+  "sourceUrl": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+  "canonicalUrl": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T20:07:53Z",
+  "createdAtUtc": "2026-12-16T20:07:53Z",
+  "updatedAtUtc": "2026-12-16T20:07:53Z",
+  "title": "Wikipedia's owner says hardware now costs $13 million a year",
+  "friendlyTitle": "Wikipedia's servers now cost $13 million a year",
+  "summary": "The Wikimedia Foundation said on 11 December that its hardware costs have tripled since December 2025. It now expects to spend $13 million on hardware this fiscal year, up from $4 million to $5 million. It blamed a shortage of memory, processors, and storage tied to AI data centres. It also said bot and scraper traffic still causes spikes. Those spikes can slow the sites or take them offline. Extra filtering has not removed the spikes. The post does not announce a new reader fee.",
+  "friendlySummary": "The group that runs Wikipedia said its hardware bill has tripled since December 2025. It expects to spend $13 million on hardware this year, up from about $4 million to $5 million. It blamed scarce parts, driven by AI data centres, and traffic from bots. That bot traffic can still slow the site. The post does not add a new fee for readers.",
+  "whyItMatters": "A donor-funded public site is spending more of its budget on machines. Automated traffic still takes staff time away from other work. Readers can still hit a slowdown or an outage. The foundation has not said it will shut a project because of this note.",
+  "friendlyWhyItMatters": "More of a donor-funded budget goes to machines. Bots can still slow the site. The foundation has not said it will shut Wikipedia down.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-17"
+  }
+}

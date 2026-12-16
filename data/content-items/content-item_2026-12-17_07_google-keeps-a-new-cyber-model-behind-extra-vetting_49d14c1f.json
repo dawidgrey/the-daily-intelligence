@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-17_07_google-keeps-a-new-cyber-model-behind-extra-vetting_49d14c1f",
+  "sourceKind": "product",
+  "sourceName": "Google",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T20:07:53Z",
+  "createdAtUtc": "2026-12-16T20:07:53Z",
+  "updatedAtUtc": "2026-12-16T20:07:53Z",
+  "title": "Google keeps a new cyber model behind extra vetting",
+  "friendlyTitle": "Google is limiting who can use a new cyber model",
+  "summary": "Google introduced Gemini Titanium on 16 December as a cybersecurity model. Access goes through Fairwind Beacon, a new tier of its Fairwind program for trusted defenders. Google said that tier is for approved critical-infrastructure operators, allied governments, and authorized security testers. It said five research groups, given the model for 48 hours, reported more than 100 previously unknown flaws. Those findings are in responsible disclosure. The listed price is $6 per million input tokens and $30 per million output tokens. A general user cannot sign up from this announcement.",
+  "friendlySummary": "Google announced Gemini Titanium, a model for cybersecurity work. Only approved defenders can use it. Google said five research groups found more than 100 unknown flaws in a 48-hour test. Those flaws are being disclosed privately. A normal user cannot sign up from this announcement.",
+  "whyItMatters": "Google decides which defenders get a model it says is too capable for a normal product release. Organisations on the list gain that access. Everyone else does not. The flaw count is Google's account of a short early test. It is not a public list of the flaws.",
+  "friendlyWhyItMatters": "Google chooses who gets the model. Everyone else is left out. The flaw count is Google's account of a short test, not a public list.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "product",
+    "legacyPublicationSlug": "2026-12-17"
+  }
+}

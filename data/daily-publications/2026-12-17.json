@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-17",
+  "slug": "2026-12-17",
+  "status": "published",
+  "publicationDateUtc": "2026-12-16T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "Four states ask a court to halt new high-risk AI",
+  "friendlyHeader": "Four states want a pause on new high-risk AI",
+  "summary": "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire have sued major AI companies. They want a court to stop new high-risk models until an independent check says those models are reasonably safe. The court has not ruled. Google has also agreed to a $1 billion children's-privacy settlement that lets schools turn AI off in Search. The brief closes with three open tools that check or contain what an agent can do.",
+  "friendlySummary": "Four US states have sued major AI companies. They want a court to stop new high-risk models until an outside check says they are reasonably safe. The court has not ruled. Google has also agreed to a $1 billion deal that lets schools turn AI off in Search. Three open tools that limit or scan an agent are at the end.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-17_01_four-states-ask-a-court-to-halt-new-high-risk-ai_e9a5e332",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_02_google-agrees-to-a-1-billion-deal-that-lets-schools-drop-ai-in-search_418de61b",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_03_the-incoming-house-speaker-backs-mandatory-ai-safety-tests_576ddaaa",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_04_trump-can-now-appoint-the-copyright-office-director_51fc9966",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_05_inspur-linked-firms-kept-shipping-servers-to-bytedance-after-a-us-blackl_76f2761b",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_06_some-banks-are-wary-of-lending-openai-more_fbed1f52",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_07_google-keeps-a-new-cyber-model-behind-extra-vetting_49d14c1f",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_08_cyera-raises-1-billion-to-police-what-an-agent-can-do_c7efd712",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_09_cognition-buys-a-second-cybersecurity-firm_14a15c30",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_10_wikipedia-s-owner-says-hardware-now-costs-13-million-a-year_5ea2414b",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_11_microsoft-s-toolkit-blocks-an-agent-action-in-ordinary-code_3abdf220",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_12_snyk-agent-scan-checks-the-skills-and-tool-servers-on-a-machine_2689b0e3",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-17_13_nono-sandboxes-an-agent-without-asking-for-root_74a48c03",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-16T20:07:53Z",
+  "updatedAtUtc": "2026-12-16T20:07:53Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-17.json",
+    "itemCount": 13
+  }
+}

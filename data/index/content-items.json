@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-16T02:02:03Z",
+  "generatedAtUtc": "2026-12-16T20:07:53Z",
   "items": [
     {
-      "id": "content-item_2026-12-16_01_nvidia-stops-china-shipments-of-chips-us-rules-still-allow_8ffed313",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Nvidia stops China shipments of chips US rules still allow",
-      "sourceUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-    },
-    {
-      "id": "content-item_2026-12-16_02_europe-proposes-a-ban-on-algorithms-deciding-dismissals_6c2c2400",
+      "id": "content-item_2026-12-17_01_four-states-ask-a-court-to-halt-new-high-risk-ai_e9a5e332",
       "sourceKind": "regulation",
-      "sourceName": "European Commission",
-      "title": "Europe proposes a ban on algorithms deciding dismissals",
-      "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807"
+      "sourceName": "Rhode Island Attorney General",
+      "title": "Four states ask a court to halt new high-risk AI",
+      "sourceUrl": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
     },
     {
-      "id": "content-item_2026-12-16_03_trump-says-he-will-talk-to-xi-about-ai-guardrails_e1ddc5d9",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Trump says he will talk to Xi about AI guardrails",
-      "sourceUrl": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
-    },
-    {
-      "id": "content-item_2026-12-16_04_france-guarantees-half-of-mistral-s-229-million-compute-loan_22ff47a8",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "France guarantees half of Mistral's €229 million compute loan",
-      "sourceUrl": "https://www.reuters.com/business/finance/ai-startup-mistral-receives-france-guarantee-229-million-infrastructure-loan-2026-12-15/"
-    },
-    {
-      "id": "content-item_2026-12-16_05_a-house-china-chair-asks-for-tighter-chip-rules_79a5eda6",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "A House China chair asks for tighter chip rules",
-      "sourceUrl": "https://www.reuters.com/legal/litigation/republican-lawmaker-urges-trump-administration-extend-crackdown-chinese-access-2026-12-15/"
-    },
-    {
-      "id": "content-item_2026-12-16_06_anthropic-refuses-parliament-the-unredacted-safety-report_8331648b",
-      "sourceKind": "article",
-      "sourceName": "UK Parliament",
-      "title": "Anthropic refuses Parliament the unredacted safety report",
-      "sourceUrl": "https://committees.parliament.uk/publications/56429/standard/pdf/"
-    },
-    {
-      "id": "content-item_2026-12-16_07_australia-says-tech-firms-still-fall-short-on-ai-generated-abuse-materia_4e93b025",
+      "id": "content-item_2026-12-17_02_google-agrees-to-a-1-billion-deal-that-lets-schools-drop-ai-in-search_418de61b",
       "sourceKind": "regulation",
-      "sourceName": "eSafety Commissioner",
-      "title": "Australia says tech firms still fall short on AI-generated abuse material",
-      "sourceUrl": "https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-gaps-persist-in-how-big-tech-tackles-child-sexual-abuse"
+      "sourceName": "Reuters",
+      "title": "Google agrees to a $1 billion deal that lets schools drop AI in Search",
+      "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
     },
     {
-      "id": "content-item_2026-12-16_08_germany-says-ai-progress-could-force-a-faster-crypto-switch_eb558019",
+      "id": "content-item_2026-12-17_03_the-incoming-house-speaker-backs-mandatory-ai-safety-tests_576ddaaa",
       "sourceKind": "regulation",
-      "sourceName": "Bundesamt für Sicherheit in der Informationstechnik",
-      "title": "Germany says AI progress could force a faster crypto switch",
-      "sourceUrl": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html"
+      "sourceName": "Reuters",
+      "title": "The incoming House speaker backs mandatory AI safety tests",
+      "sourceUrl": "https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/"
     },
     {
-      "id": "content-item_2026-12-16_09_labs-say-they-cut-off-a-deceptive-war-recruitment-operation_12a1b36d",
+      "id": "content-item_2026-12-17_04_trump-can-now-appoint-the-copyright-office-director_51fc9966",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Trump can now appoint the Copyright Office director",
+      "sourceUrl": "https://www.reuters.com/legal/government/what-does-trumps-new-power-over-copyright-office-mean-ai-2026-12-16/"
+    },
+    {
+      "id": "content-item_2026-12-17_05_inspur-linked-firms-kept-shipping-servers-to-bytedance-after-a-us-blackl_76f2761b",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Labs say they cut off a deceptive war-recruitment operation",
-      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      "sourceName": "Reuters",
+      "title": "Inspur-linked firms kept shipping servers to ByteDance after a US blacklist",
+      "sourceUrl": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/"
     },
     {
-      "id": "content-item_2026-12-16_10_pope-leo-calls-for-binding-limits-on-military-ai_92ef1487",
+      "id": "content-item_2026-12-17_06_some-banks-are-wary-of-lending-openai-more_fbed1f52",
       "sourceKind": "article",
-      "sourceName": "The Holy See",
-      "title": "Pope Leo calls for binding limits on military AI",
-      "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+      "sourceName": "Reuters",
+      "title": "Some banks are wary of lending OpenAI more",
+      "sourceUrl": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
     },
     {
-      "id": "content-item_2026-12-16_11_hol-guard-reviews-an-agent-s-actions-before-they-run_815e6512",
+      "id": "content-item_2026-12-17_07_google-keeps-a-new-cyber-model-behind-extra-vetting_49d14c1f",
+      "sourceKind": "product",
+      "sourceName": "Google",
+      "title": "Google keeps a new cyber model behind extra vetting",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "content-item_2026-12-17_08_cyera-raises-1-billion-to-police-what-an-agent-can-do_c7efd712",
+      "sourceKind": "article",
+      "sourceName": "Business Wire",
+      "title": "Cyera raises $1 billion to police what an agent can do",
+      "sourceUrl": "https://www.businesswire.com/news/home/20261216533211/en/Cyera-Raises-$1-Billion-to-Deliver-the-Intelligent-Platform-Needed-to-Secure-the-Agentic-Enterprise"
+    },
+    {
+      "id": "content-item_2026-12-17_09_cognition-buys-a-second-cybersecurity-firm_14a15c30",
+      "sourceKind": "article",
+      "sourceName": "TechCrunch",
+      "title": "Cognition buys a second cybersecurity firm",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "id": "content-item_2026-12-17_10_wikipedia-s-owner-says-hardware-now-costs-13-million-a-year_5ea2414b",
+      "sourceKind": "article",
+      "sourceName": "Wikimedia Foundation",
+      "title": "Wikipedia's owner says hardware now costs $13 million a year",
+      "sourceUrl": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+    },
+    {
+      "id": "content-item_2026-12-17_11_microsoft-s-toolkit-blocks-an-agent-action-in-ordinary-code_3abdf220",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "HOL Guard reviews an agent's actions before they run",
-      "sourceUrl": "https://github.com/hashgraph-online/hol-guard"
+      "title": "Microsoft's toolkit blocks an agent action in ordinary code",
+      "sourceUrl": "https://github.com/microsoft/agent-governance-toolkit"
     },
     {
-      "id": "content-item_2026-12-16_12_prismor-can-watch-an-agent-or-block-the-tool-call_57d5d2d8",
+      "id": "content-item_2026-12-17_12_snyk-agent-scan-checks-the-skills-and-tool-servers-on-a-machine_2689b0e3",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Prismor can watch an agent or block the tool call",
-      "sourceUrl": "https://github.com/PrismorSec/prismor"
+      "title": "Snyk Agent Scan checks the skills and tool servers on a machine",
+      "sourceUrl": "https://github.com/snyk/agent-scan"
     },
     {
-      "id": "content-item_2026-12-16_13_strands-box-runs-a-coding-agent-inside-a-sandbox_dcdc3ee1",
+      "id": "content-item_2026-12-17_13_nono-sandboxes-an-agent-without-asking-for-root_74a48c03",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Strands Box runs a coding agent inside a sandbox",
-      "sourceUrl": "https://github.com/strands-agents/box"
+      "title": "nono sandboxes an agent without asking for root",
+      "sourceUrl": "https://github.com/nolabs-ai/nono"
     }
   ]
 }
