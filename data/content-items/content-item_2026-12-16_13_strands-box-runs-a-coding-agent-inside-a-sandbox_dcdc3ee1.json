@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_13_strands-box-runs-a-coding-agent-inside-a-sandbox_dcdc3ee1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/strands-agents/box",
+  "canonicalUrl": "https://github.com/strands-agents/box",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T02:02:03Z",
+  "createdAtUtc": "2026-12-16T02:02:03Z",
+  "updatedAtUtc": "2026-12-16T02:02:03Z",
+  "title": "Strands Box runs a coding agent inside a sandbox",
+  "friendlyTitle": "Strands Box puts a coding agent in a sandbox",
+  "summary": "Strands Box runs a coding agent such as Claude Code or Codex in an operating-system sandbox on your machine. The current release is v0.4.1, published on 10 December. The project says it is in preview. The documented platforms are Apple silicon Macs on macOS 15 or later, and Linux on ARM64 and x86-64. It is Apache-2.0. The public star count is 860. You write the rules in Dogwood, or you start from a policy that ships with Box. Dogwood is Box's policy language. Keys stay outside the sandbox. The agent sees a placeholder. Box inserts the real key as the request leaves.",
+  "friendlySummary": "Strands Box runs a coding agent in a sandbox on your own machine. The current release is v0.4.1, from 10 December. It is still a preview. It runs on Apple silicon Macs with macOS 15 or later, and on Linux.",
+  "whyItMatters": "The agent can work in the project you grant and is kept from the rest of the machine by the sandbox. The project tells you to read its limitations page before you trust a run with work that matters. A box does not cover every risk. Preview software can change. The documented platforms do not include Windows.",
+  "friendlyWhyItMatters": "The agent works in the folder you allow. Your keys stay outside the sandbox. It does not cover every risk. The documented platforms do not include Windows.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

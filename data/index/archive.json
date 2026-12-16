@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-15T20:08:22Z",
+  "generatedAtUtc": "2026-12-16T02:02:04Z",
   "limit": 20,
   "items": [
     {
@@ -12,9 +12,9 @@
       "displayTimeZone": "Australia/Sydney",
       "header": "Nvidia stops China shipments of chips US rules still allow",
       "friendlyHeader": "Nvidia pauses some China chip sales",
-      "summary": "Nvidia has told Chinese customers it is pausing shipments of several AI chips that US export rules still permit. The company has not said how long the pause will last. Separately, the European Commission has proposed a law that would stop an algorithm from deciding a dismissal.",
-      "friendlySummary": "Nvidia told Chinese customers it is pausing some AI chip shipments. Those chips still meet US rules. The company has not said how long. Europe has also proposed a law to stop an algorithm firing a worker.",
-      "itemCount": 10,
+      "summary": "Nvidia has told Chinese customers it is pausing shipments of several AI chips that US export rules still permit. The company has not said how long the pause will last. Separately, the European Commission has proposed a law that would stop an algorithm from deciding a dismissal. The brief also includes three open tools that limit what an agent can do on a machine.",
+      "friendlySummary": "Nvidia told Chinese customers it is pausing some AI chip shipments. Those chips still meet US rules. The company has not said how long. Europe has also proposed a law to stop an algorithm firing a worker. Three open tools that limit an agent on your machine are also in the brief.",
+      "itemCount": 13,
       "href": "issues/2026-12-16.html",
       "dataUrl": "data/daily-publications/2026-12-16.json"
     },

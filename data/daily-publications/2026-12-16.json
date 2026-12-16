@@ -8,8 +8,8 @@
   "displayTimeZone": "Australia/Sydney",
   "header": "Nvidia stops China shipments of chips US rules still allow",
   "friendlyHeader": "Nvidia pauses some China chip sales",
-  "summary": "Nvidia has told Chinese customers it is pausing shipments of several AI chips that US export rules still permit. The company has not said how long the pause will last. Separately, the European Commission has proposed a law that would stop an algorithm from deciding a dismissal.",
-  "friendlySummary": "Nvidia told Chinese customers it is pausing some AI chip shipments. Those chips still meet US rules. The company has not said how long. Europe has also proposed a law to stop an algorithm firing a worker.",
+  "summary": "Nvidia has told Chinese customers it is pausing shipments of several AI chips that US export rules still permit. The company has not said how long the pause will last. Separately, the European Commission has proposed a law that would stop an algorithm from deciding a dismissal. The brief also includes three open tools that limit what an agent can do on a machine.",
+  "friendlySummary": "Nvidia told Chinese customers it is pausing some AI chip shipments. Those chips still meet US rules. The company has not said how long. Europe has also proposed a law to stop an algorithm firing a worker. Three open tools that limit an agent on your machine are also in the brief.",
   "contentItemRefs": [
     {
       "contentItemId": "content-item_2026-12-16_01_nvidia-stops-china-shipments-of-chips-us-rules-still-allow_8ffed313",
@@ -120,12 +120,45 @@
       "overrideFriendlySummary": null,
       "overrideWhyItMatters": null,
       "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-16_11_hol-guard-reviews-an-agent-s-actions-before-they-run_815e6512",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-16_12_prismor-can-watch-an-agent-or-block-the-tool-call_57d5d2d8",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-16_13_strands-box-runs-a-coding-agent-inside-a-sandbox_dcdc3ee1",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
     }
   ],
-  "createdAtUtc": "2026-12-15T20:08:21Z",
-  "updatedAtUtc": "2026-12-15T20:08:21Z",
+  "createdAtUtc": "2026-12-16T02:02:03Z",
+  "updatedAtUtc": "2026-12-16T02:02:03Z",
   "metadata": {
     "legacySource": "final_issue_2026-12-16.json",
-    "itemCount": 10
+    "itemCount": 13
   }
 }

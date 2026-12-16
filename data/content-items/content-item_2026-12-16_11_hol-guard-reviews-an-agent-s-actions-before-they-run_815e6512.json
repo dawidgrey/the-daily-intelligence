@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-16_11_hol-guard-reviews-an-agent-s-actions-before-they-run_815e6512",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/hashgraph-online/hol-guard",
+  "canonicalUrl": "https://github.com/hashgraph-online/hol-guard",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-16T02:02:03Z",
+  "createdAtUtc": "2026-12-16T02:02:03Z",
+  "updatedAtUtc": "2026-12-16T02:02:03Z",
+  "title": "HOL Guard reviews an agent's actions before they run",
+  "friendlyTitle": "HOL Guard checks an agent's actions first",
+  "summary": "HOL Guard is a local security layer for AI agents. It reviews shell commands, file access, package installs, and MCP tool calls before they run. The current release is v3.62.0, published on 9 December. It is Apache-2.0. The public star count is 1,151. It runs without an account. An optional Guard Cloud adds shared history and team policy.",
+  "friendlySummary": "HOL Guard sits on your machine and checks agent actions before they run. That includes shell commands, file access, and package installs. The current release is v3.62.0, from 9 December. You do not need an account.",
+  "whyItMatters": "A person running a listed agent, including Claude Code, Codex, Cursor, or Hermes, can block a risky action or ask for approval first. Guard sees only the events that agent exposes. The support matrix lists the actions it does not cover. It needs Python 3.10 or newer and a matching native runtime. A scan is not a guarantee that the agent cannot act outside those hooks.",
+  "friendlyWhyItMatters": "You can block a risky action or ask for approval. It only sees what that agent reports. It does not cover every action. It needs Python 3.10 or newer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-16"
+  }
+}

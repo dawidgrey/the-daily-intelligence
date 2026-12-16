@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-15T20:08:21Z",
+  "generatedAtUtc": "2026-12-16T02:02:03Z",
   "items": [
     {
       "id": "content-item_2026-12-16_01_nvidia-stops-china-shipments-of-chips-us-rules-still-allow_8ffed313",
@@ -72,6 +72,27 @@
       "sourceName": "The Holy See",
       "title": "Pope Leo calls for binding limits on military AI",
       "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+    },
+    {
+      "id": "content-item_2026-12-16_11_hol-guard-reviews-an-agent-s-actions-before-they-run_815e6512",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "HOL Guard reviews an agent's actions before they run",
+      "sourceUrl": "https://github.com/hashgraph-online/hol-guard"
+    },
+    {
+      "id": "content-item_2026-12-16_12_prismor-can-watch-an-agent-or-block-the-tool-call_57d5d2d8",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Prismor can watch an agent or block the tool call",
+      "sourceUrl": "https://github.com/PrismorSec/prismor"
+    },
+    {
+      "id": "content-item_2026-12-16_13_strands-box-runs-a-coding-agent-inside-a-sandbox_dcdc3ee1",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Strands Box runs a coding agent inside a sandbox",
+      "sourceUrl": "https://github.com/strands-agents/box"
     }
   ]
 }
