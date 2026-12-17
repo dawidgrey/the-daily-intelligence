@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-16T20:08:27Z",
+  "generatedAtUtc": "2026-12-17T20:09:42Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-12-18",
+      "slug": "2026-12-18",
+      "status": "published",
+      "publicationDateUtc": "2026-12-17T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "Commerce wants restricted AI chips to shut off in China",
+      "friendlyHeader": "The US wants smuggled AI chips to switch off",
+      "summary": "Commerce Secretary Howard Lutnick told senators he is drafting a rule to shut off export-restricted AI chips that reach China. The rule is not final. The Senate Banking Committee said it will compel Nvidia's board leaders to testify if they will not appear. Treasury Secretary Scott Bessent said the H200 is the ceiling for now, and that the ceiling will rise.",
+      "friendlySummary": "Howard Lutnick told senators he is writing a rule to shut off restricted AI chips that reach China. The rule is not finished. Senators also said they will force Nvidia's board to testify if it will not come in.",
+      "itemCount": 13,
+      "href": "issues/2026-12-18.html",
+      "dataUrl": "data/daily-publications/2026-12-18.json"
+    },
     {
       "id": "daily-publication_2026-12-17",
       "slug": "2026-12-17",

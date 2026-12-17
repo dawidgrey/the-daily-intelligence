@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-18_08_arm-and-anthropic-extend-a-standard-for-agents-on-physical-machines_03613f4d",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "canonicalUrl": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-17T20:09:41Z",
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "title": "Arm and Anthropic extend a standard for agents on physical machines",
+  "friendlyTitle": "Arm and Anthropic set a shared door for agents on machines",
+  "summary": "Anthropic and Arm said they are extending the Model Hardware Standard from lab instruments to robots and factory equipment. The standard is still a research preview. It gives an agent one way to ask a device to act. The device owner decides which agent may connect, and which actions it may request. Each device keeps its own safety limits. Universal Robots has shown an agent writing a robot program through the standard. AWS is adding support in its Strands agent toolkit. The groups said they are preparing to open-source the standard. They have not released it.",
+  "friendlySummary": "Arm and Anthropic are extending a standard so an agent can ask a robot or a factory machine to act. The machine's owner chooses which agent may connect. The machine keeps its own safety limits. The standard is still a preview. It is not open source yet.",
+  "whyItMatters": "Arm and Anthropic gain a shared way to put agents on other companies' machines. A factory can refuse an agent, or allow only some actions. The standard is not open source yet. A partner that is only exploring the standard has not shipped it.",
+  "friendlyWhyItMatters": "One standard could let agents reach many brands of machine. The owner can still say no. The standard is not released as open source.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-18"
+  }
+}

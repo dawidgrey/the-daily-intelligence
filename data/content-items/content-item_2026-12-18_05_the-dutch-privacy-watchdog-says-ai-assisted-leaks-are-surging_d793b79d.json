@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-18_05_the-dutch-privacy-watchdog-says-ai-assisted-leaks-are-surging_d793b79d",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/litigation/dutch-watchdog-sees-big-increase-ai-assisted-cyberattacks-2026-12-17/",
+  "canonicalUrl": "https://www.reuters.com/legal/litigation/dutch-watchdog-sees-big-increase-ai-assisted-cyberattacks-2026-12-17/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-17T20:09:41Z",
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "title": "The Dutch privacy watchdog says AI-assisted leaks are surging",
+  "friendlyTitle": "Dutch regulators say AI-assisted leaks are rising fast",
+  "summary": "The Dutch Data Protection Authority said on Thursday that data leaks from AI-assisted cyberattacks are surging. It said it now receives more than 500 data-leak reports a week. It received 2,500 such reports in all of 2025. It cited an attack last month, involving AI agents, that exposed personal records of almost 3 million people. The Reuters report does not name that organisation. The agency told companies to store less personal data and to add early warning.",
+  "friendlySummary": "The Dutch privacy watchdog said AI-assisted attacks are driving more data leaks. It now gets more than 500 leak reports a week. It got 2,500 in all of 2025. It cited one attack last month that exposed records of almost 3 million people. It did not name the organisation.",
+  "whyItMatters": "Dutch organisations are being told to treat these attacks as expected. The weekly figure counts reports, not cases the agency has proved were caused by AI. This warning does not announce a new fine or a new statute.",
+  "friendlyWhyItMatters": "The warning tells companies to expect these attacks. The weekly number is reports, not proven AI cases. There is no new fine in this notice.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-18"
+  }
+}

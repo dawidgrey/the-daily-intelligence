@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-18",
+  "slug": "2026-12-18",
+  "status": "published",
+  "publicationDateUtc": "2026-12-17T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "Commerce wants restricted AI chips to shut off in China",
+  "friendlyHeader": "The US wants smuggled AI chips to switch off",
+  "summary": "Commerce Secretary Howard Lutnick told senators he is drafting a rule to shut off export-restricted AI chips that reach China. The rule is not final. The Senate Banking Committee said it will compel Nvidia's board leaders to testify if they will not appear. Treasury Secretary Scott Bessent said the H200 is the ceiling for now, and that the ceiling will rise.",
+  "friendlySummary": "Howard Lutnick told senators he is writing a rule to shut off restricted AI chips that reach China. The rule is not finished. Senators also said they will force Nvidia's board to testify if it will not come in.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-18_01_lutnick-says-restricted-ai-chips-should-shut-off-in-china_25955f31",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_02_the-senate-will-compel-nvidia-s-board-if-it-will-not-testify_fb16e5a9",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_03_bessent-says-the-h200-is-the-ceiling-and-the-ceiling-will-rise_309a841d",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_04_trump-says-amazon-and-microsoft-will-sign-the-ai-accord_9bf7d2b8",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_05_the-dutch-privacy-watchdog-says-ai-assisted-leaks-are-surging_d793b79d",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_06_micron-puts-25-billion-into-us-packaging-for-ai-memory_56fd6323",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_07_a-detector-flags-hundreds-of-canadian-house-speeches-as-partly-ai-writte_21d7ee50",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_08_arm-and-anthropic-extend-a-standard-for-agents-on-physical-machines_03613f4d",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_09_openai-says-it-saw-no-breach-of-us-or-brazil-election-systems_596112ca",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_10_anthropic-offers-up-to-100-million-to-test-ai-biology-ideas_98485e87",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_11_agent-security-sandboxes-a-tool-call-and-watches-the-run_7c0b5b37",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_12_alcoholless-runs-an-agent-as-another-user-on-the-mac_be649850",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-18_13_google-publishes-skills-that-teach-agents-the-current-gemini-api_9846d6d6",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-18.json",
+    "itemCount": 13
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-18_13_google-publishes-skills-that-teach-agents-the-current-gemini-api_9846d6d6",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/google-gemini/gemini-skills",
+  "canonicalUrl": "https://github.com/google-gemini/gemini-skills",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-17T20:09:41Z",
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "title": "Google publishes skills that teach agents the current Gemini API",
+  "friendlyTitle": "Google's skills teach agents the current Gemini API",
+  "summary": "gemini-skills is a library of instruction files for agents that call the Gemini API. GitHub lists 5,868 stars. The licence is Apache-2.0. Google's evaluation says one skill lifted correct API code to 87 percent with Gemini 3 Flash and 96 percent with Gemini 3.1 Pro. The README says this is not an officially supported Google product. The Vertex AI skill has moved to a different repository.",
+  "friendlySummary": "This repository holds instruction files for the Gemini API. GitHub lists 5,868 stars. The licence is Apache-2.0. Google says one skill raised correct API code to 87 percent on one model and 96 percent on another. It is not an official Google support product. One skill has moved to another repository.",
+  "whyItMatters": "An agent can be given current Gemini API instructions instead of relying on training data that predates the API. The gain is the figure in Google's own test, not an outside audit. The files do not add a new safety boundary around the agent. The Vertex skill is no longer in this repository.",
+  "friendlyWhyItMatters": "An agent can follow current API instructions instead of old training data. The scores are Google's own test. The files do not fence the agent in.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-18"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-18_07_a-detector-flags-hundreds-of-canadian-house-speeches-as-partly-ai-writte_21d7ee50",
+  "sourceKind": "article",
+  "sourceName": "CBC News",
+  "sourceUrl": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+  "canonicalUrl": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-17T20:09:41Z",
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "title": "A detector flags hundreds of Canadian House speeches as partly AI-written",
+  "friendlyTitle": "Hundreds of Canadian speeches look partly written by AI",
+  "summary": "A CBC News and Investigative Journalism Foundation review found that a detector flagged 1,099 House of Commons statements by 241 MPs as written at least partly with AI. The review covered prepared speeches of more than 200 words, from January 2023 through June 2026. That was about 10 percent of the statements analysed. Of the flagged statements, 176 looked entirely generated. The detector's maker says it is not perfectly accurate. A check of records from before 2022 produced one false positive. No MP named in the report denied that their office uses AI. Prime Minister Mark Carney's office said he writes his speeches, and that staff may use AI for research, translation, and editing.",
+  "friendlySummary": "A CBC review flagged 1,099 House speeches by 241 MPs as at least partly written with AI. That was about 10 percent of the speeches checked, from 2023 through June 2026. Of those, 176 looked fully generated. The detector can be wrong. No named MP denied that their office uses AI. The prime minister's office said he writes his own speeches.",
+  "whyItMatters": "Voters heard words a machine may have drafted, including in offices of party leaders. The detector can be wrong. The study does not show that an MP read out a speech they never reviewed. House guidance from April 2026 calls drafting speeches a low-risk use. It still warns members not to put confidential material into a chatbot.",
+  "friendlyWhyItMatters": "Some of what Parliament heard may have been drafted by a machine. The detector is not perfect. The study does not prove an MP skipped reading the speech.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-18"
+  }
+}

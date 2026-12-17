@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-18_04_trump-says-amazon-and-microsoft-will-sign-the-ai-accord_9bf7d2b8",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
+  "canonicalUrl": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-17T20:09:41Z",
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "title": "Trump says Amazon and Microsoft will sign the AI accord",
+  "friendlyTitle": "Amazon and Microsoft will sign the AI accord",
+  "summary": "President Donald Trump said on Wednesday that Amazon and Microsoft will sign the White House Accord on Super Intelligence. Nvidia and OpenAI have already signed. The accord is not a law. Trump has called it morally binding. It asks each company to use an outside evaluator. It also asks companies to watch models for cybersecurity, biosecurity, and chemical risks. Amazon's chief legal officer said the company supports the accord. Microsoft's president said the company will implement it.",
+  "friendlySummary": "President Trump said Amazon and Microsoft will sign the White House AI accord. Nvidia and OpenAI have already signed. The accord is not a law. It asks for an outside checker and for watches on cyber and chemical risks. Both companies said they will take part.",
+  "whyItMatters": "Amazon and Microsoft move inside a voluntary set of checks that already covers Nvidia and OpenAI. The accord does not give a regulator a new power to stop a model. A company can sign and still decide how the checks work.",
+  "friendlyWhyItMatters": "Two more large firms join a voluntary promise. The accord cannot by itself stop a model. Signing does not fix how the checks are done.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-18"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-18_10_anthropic-offers-up-to-100-million-to-test-ai-biology-ideas_98485e87",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/conjectures",
+  "canonicalUrl": "https://www.anthropic.com/conjectures",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-17T20:09:41Z",
+  "createdAtUtc": "2026-12-17T20:09:41Z",
+  "updatedAtUtc": "2026-12-17T20:09:41Z",
+  "title": "Anthropic offers up to $100 million to test AI biology ideas",
+  "friendlyTitle": "Anthropic will pay labs to test AI biology ideas",
+  "summary": "Anthropic on Thursday opened a public catalog of several hundred biology ideas produced with Claude from public genomics data. It calls them conjectures because experiment has not confirmed them. It is offering up to $100 million so academic and nonprofit labs can test them. An accepted project starts with $120,000 in cash and $100,000 in Claude credits. One grant is available per idea. Reviews begin in the first week of January. Anthropic said some ideas will be false, and some may already be known. The labs design the experiments and own the results.",
+  "friendlySummary": "Anthropic opened a catalog of several hundred biology ideas made with Claude. The ideas are not confirmed by experiment. It is offering up to $100 million for academic and nonprofit labs to test them. A first award is $120,000 in cash plus Claude credits. Anthropic said some ideas will be false. The labs own the results.",
+  "whyItMatters": "Anthropic is paying outside scientists to test ideas its own agents proposed. A lab that takes the money still chooses the experiment. The catalog is not a set of confirmed findings. Anthropic said it has no say over what a grantee publishes.",
+  "friendlyWhyItMatters": "Anthropic is funding tests of ideas its own system proposed. The catalog is not proof. A lab still runs its own experiment.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-18"
+  }
+}

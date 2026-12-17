@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-16T20:08:26Z",
+  "generatedAtUtc": "2026-12-17T20:09:41Z",
   "items": [
     {
-      "id": "content-item_2026-12-17_01_four-states-ask-a-court-to-halt-new-high-risk-ai_e9a5e332",
+      "id": "content-item_2026-12-18_01_lutnick-says-restricted-ai-chips-should-shut-off-in-china_25955f31",
       "sourceKind": "regulation",
-      "sourceName": "Rhode Island Attorney General",
-      "title": "Four states ask a court to halt new high-risk AI",
-      "sourceUrl": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
-    },
-    {
-      "id": "content-item_2026-12-17_02_google-agrees-to-a-1-billion-deal-that-lets-schools-drop-ai-in-search_418de61b",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Google agrees to a $1 billion deal that lets schools drop AI in Search",
-      "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
-    },
-    {
-      "id": "content-item_2026-12-17_03_the-incoming-house-speaker-backs-mandatory-ai-safety-tests_576ddaaa",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "The incoming House speaker backs mandatory AI safety tests",
-      "sourceUrl": "https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/"
-    },
-    {
-      "id": "content-item_2026-12-17_04_trump-can-now-appoint-the-copyright-office-director_51fc9966",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Trump can now appoint the Copyright Office director",
-      "sourceUrl": "https://www.reuters.com/legal/government/what-does-trumps-new-power-over-copyright-office-mean-ai-2026-12-16/"
-    },
-    {
-      "id": "content-item_2026-12-17_05_inspur-linked-firms-kept-shipping-servers-to-bytedance-after-a-us-blackl_76f2761b",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Inspur-linked firms kept shipping servers to ByteDance after a US blacklist",
-      "sourceUrl": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/"
-    },
-    {
-      "id": "content-item_2026-12-17_06_some-banks-are-wary-of-lending-openai-more_fbed1f52",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Some banks are wary of lending OpenAI more",
-      "sourceUrl": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
-    },
-    {
-      "id": "content-item_2026-12-17_07_google-keeps-a-new-cyber-model-behind-extra-vetting_49d14c1f",
-      "sourceKind": "product",
-      "sourceName": "Google",
-      "title": "Google keeps a new cyber model behind extra vetting",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-    },
-    {
-      "id": "content-item_2026-12-17_08_cyera-raises-1-billion-to-police-what-an-agent-can-do_c7efd712",
-      "sourceKind": "article",
-      "sourceName": "Business Wire",
-      "title": "Cyera raises $1 billion to police what an agent can do",
-      "sourceUrl": "https://www.businesswire.com/news/home/20261216533211/en/Cyera-Raises-$1-Billion-to-Deliver-the-Intelligent-Platform-Needed-to-Secure-the-Agentic-Enterprise"
-    },
-    {
-      "id": "content-item_2026-12-17_09_cognition-buys-a-second-cybersecurity-firm_14a15c30",
-      "sourceKind": "article",
       "sourceName": "TechCrunch",
-      "title": "Cognition buys a second cybersecurity firm",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+      "title": "Lutnick says restricted AI chips should shut off in China",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
     },
     {
-      "id": "content-item_2026-12-17_10_wikipedia-s-owner-says-hardware-now-costs-13-million-a-year_5ea2414b",
+      "id": "content-item_2026-12-18_02_the-senate-will-compel-nvidia-s-board-if-it-will-not-testify_fb16e5a9",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "The Senate will compel Nvidia's board if it will not testify",
+      "sourceUrl": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+    },
+    {
+      "id": "content-item_2026-12-18_03_bessent-says-the-h200-is-the-ceiling-and-the-ceiling-will-rise_309a841d",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Bessent says the H200 is the ceiling, and the ceiling will rise",
+      "sourceUrl": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/"
+    },
+    {
+      "id": "content-item_2026-12-18_04_trump-says-amazon-and-microsoft-will-sign-the-ai-accord_9bf7d2b8",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Trump says Amazon and Microsoft will sign the AI accord",
+      "sourceUrl": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
+    },
+    {
+      "id": "content-item_2026-12-18_05_the-dutch-privacy-watchdog-says-ai-assisted-leaks-are-surging_d793b79d",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "The Dutch privacy watchdog says AI-assisted leaks are surging",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/dutch-watchdog-sees-big-increase-ai-assisted-cyberattacks-2026-12-17/"
+    },
+    {
+      "id": "content-item_2026-12-18_06_micron-puts-25-billion-into-us-packaging-for-ai-memory_56fd6323",
       "sourceKind": "article",
-      "sourceName": "Wikimedia Foundation",
-      "title": "Wikipedia's owner says hardware now costs $13 million a year",
-      "sourceUrl": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+      "sourceName": "Reuters",
+      "title": "Micron puts $25 billion into US packaging for AI memory",
+      "sourceUrl": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/"
     },
     {
-      "id": "content-item_2026-12-17_11_microsoft-s-toolkit-blocks-an-agent-action-in-ordinary-code_3abdf220",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Microsoft's toolkit blocks an agent action in ordinary code",
-      "sourceUrl": "https://github.com/microsoft/agent-governance-toolkit"
+      "id": "content-item_2026-12-18_07_a-detector-flags-hundreds-of-canadian-house-speeches-as-partly-ai-writte_21d7ee50",
+      "sourceKind": "article",
+      "sourceName": "CBC News",
+      "title": "A detector flags hundreds of Canadian House speeches as partly AI-written",
+      "sourceUrl": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581"
     },
     {
-      "id": "content-item_2026-12-17_12_snyk-agent-scan-checks-the-skills-and-tool-servers-on-a-machine_2689b0e3",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Snyk Agent Scan checks the skills and tool servers on a machine",
-      "sourceUrl": "https://github.com/snyk/agent-scan"
+      "id": "content-item_2026-12-18_08_arm-and-anthropic-extend-a-standard-for-agents-on-physical-machines_03613f4d",
+      "sourceKind": "article",
+      "sourceName": "Anthropic",
+      "title": "Arm and Anthropic extend a standard for agents on physical machines",
+      "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
-      "id": "content-item_2026-12-17_13_nono-sandboxes-an-agent-without-asking-for-root_74a48c03",
+      "id": "content-item_2026-12-18_09_openai-says-it-saw-no-breach-of-us-or-brazil-election-systems_596112ca",
+      "sourceKind": "article",
+      "sourceName": "OpenAI",
+      "title": "OpenAI says it saw no breach of US or Brazil election systems",
+      "sourceUrl": "https://openai.com/index/global-post-election-report/"
+    },
+    {
+      "id": "content-item_2026-12-18_10_anthropic-offers-up-to-100-million-to-test-ai-biology-ideas_98485e87",
+      "sourceKind": "article",
+      "sourceName": "Anthropic",
+      "title": "Anthropic offers up to $100 million to test AI biology ideas",
+      "sourceUrl": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "id": "content-item_2026-12-18_11_agent-security-sandboxes-a-tool-call-and-watches-the-run_7c0b5b37",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "nono sandboxes an agent without asking for root",
-      "sourceUrl": "https://github.com/nolabs-ai/nono"
+      "title": "Agent Security sandboxes a tool call and watches the run",
+      "sourceUrl": "https://github.com/openJiuwen-ai/agent-security"
+    },
+    {
+      "id": "content-item_2026-12-18_12_alcoholless-runs-an-agent-as-another-user-on-the-mac_be649850",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Alcoholless runs an agent as another user on the Mac",
+      "sourceUrl": "https://github.com/AkihiroSuda/alcless"
+    },
+    {
+      "id": "content-item_2026-12-18_13_google-publishes-skills-that-teach-agents-the-current-gemini-api_9846d6d6",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "Google publishes skills that teach agents the current Gemini API",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
     }
   ]
 }
