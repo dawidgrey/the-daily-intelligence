@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-19_06_huawei-tells-suppliers-it-wants-more-than-2-million-ai-chips-in-2027_b20d8fd7",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+  "canonicalUrl": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-18T20:08:38Z",
+  "createdAtUtc": "2026-12-18T20:08:38Z",
+  "updatedAtUtc": "2026-12-18T20:08:38Z",
+  "title": "Huawei tells suppliers it wants more than 2 million AI chips in 2027",
+  "friendlyTitle": "Huawei wants more than 2 million AI chips",
+  "summary": "Three people familiar with the plans said Huawei has given suppliers a target of more than 2 million AI chips in 2027. That is about double the shipments its rotating chairman, Eric Xu, said the firm passed in 2026. One person said the 2027 figure is planning guidance, not a delivery forecast. Huawei has asked some customers to secure their own high-bandwidth memory. Huawei and Nvidia did not comment.",
+  "friendlySummary": "Huawei told suppliers it wants to ship more than 2 million AI chips in 2027. That is about double what it shipped this year. One source said the number is a planning target, not a promise. Some customers are being asked to bring their own memory.",
+  "whyItMatters": "Huawei is trying to take Chinese demand that Nvidia cannot serve under US export rules. Nvidia has suspended several export-compliant shipments to China. A memory shortage can stop Huawei short of the target. Morgan Stanley estimates China's domestic supply of that memory could support only about 800,000 AI accelerators in 2027.",
+  "friendlyWhyItMatters": "Huawei wants the Chinese sales Nvidia cannot make under US rules. Memory shortages can keep it below the target. One bank estimate covers only about 800,000 chips.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-19"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-19_10_sources-say-an-ai-assisted-hack-on-coles-was-wider-than-disclosed_fd11ffb4",
+  "sourceKind": "article",
+  "sourceName": "ABC News",
+  "sourceUrl": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+  "canonicalUrl": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-18T20:08:38Z",
+  "createdAtUtc": "2026-12-18T20:08:38Z",
+  "updatedAtUtc": "2026-12-18T20:08:38Z",
+  "title": "Sources say an AI-assisted hack on Coles was wider than disclosed",
+  "friendlyTitle": "Sources say a Coles hack was wider than disclosed",
+  "summary": "The ABC reported that two people with knowledge of the incident say AI tools helped an intruder move quickly through Coles systems in November. The reported entry point was a worker safety training portal. Three stores dropped off the company network, refunds stalled, and distribution centres were disrupted. Coles had said customers could shop as normal. It also said it had not found evidence that customer, staff, or supplier data was taken. Coles told the ABC its experts consider the incident contained. It declined to comment on the specific claims.",
+  "friendlySummary": "Two sources told the ABC that AI tools sped a November hack on Coles. Three stores dropped off the network and deliveries were disrupted. Coles says the incident is contained. It says it found no stolen customer, staff, or supplier data. It would not confirm the new details.",
+  "whyItMatters": "If the account holds, an Australian grocer was breached at AI-assisted speed, and the public note left out store and supply disruption. Shoppers were not told of a data theft, and Coles still says it found none. The AI finding comes from sources and a staff briefing, not from a Coles admission. The ABC called it the first known AI-assisted hack of an Australian company. That is a description of what is public, not a police finding. A separate slowdown this week was described by one source as a denial-of-service attack. Coles did not confirm that.",
+  "friendlyWhyItMatters": "The public account left out store and supply trouble, if the sources are right. Coles has not confirmed that AI was used. The ABC's 'first known' label is not a police finding.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-19"
+  }
+}

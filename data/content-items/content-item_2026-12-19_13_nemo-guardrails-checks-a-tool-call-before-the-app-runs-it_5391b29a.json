@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-19_13_nemo-guardrails-checks-a-tool-call-before-the-app-runs-it_5391b29a",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails",
+  "canonicalUrl": "https://github.com/NVIDIA-NeMo/Guardrails",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-18T20:08:38Z",
+  "createdAtUtc": "2026-12-18T20:08:38Z",
+  "updatedAtUtc": "2026-12-18T20:08:38Z",
+  "title": "NeMo Guardrails checks a tool call before the app runs it",
+  "friendlyTitle": "NeMo Guardrails can stop a tool call",
+  "summary": "NeMo Guardrails is a library that checks prompts, replies, tool calls, and tool results against a policy you write. GitHub lists 7,723 stars. The README says the licence is Apache-2.0. Your application sends the content in and decides whether to continue. Input checks can stop a request before it reaches the model. The gateway's built-in profiles do not cover tool calls or tool results. With streaming on, chunks can be released before they are checked unless you turn that off. Version 0.25.0 tells new work to use the Guardrails class. The older LLMRails class is marked for removal no earlier than version 0.27.0.",
+  "friendlySummary": "NeMo Guardrails checks a prompt, a reply, or a tool call against rules you set. GitHub lists 7,723 stars. The README says the licence is Apache-2.0. Your app must act on the result. The gateway's built-in profiles do not check tool calls.",
+  "whyItMatters": "You can refuse a tool call before your app runs it, if your app enforces the check. A check the app ignores does nothing. The gateway product does not apply those tool checks for you.",
+  "friendlyWhyItMatters": "You can block a tool call before it runs, if your app enforces the check. A check your app ignores does nothing.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-19"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-19_04_an-air-traffic-controller-asks-congress-to-review-an-faa-routing-tool_00668cf8",
+  "sourceKind": "article",
+  "sourceName": "Government Accountability Project",
+  "sourceUrl": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
+  "canonicalUrl": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-18T20:08:38Z",
+  "createdAtUtc": "2026-12-18T20:08:38Z",
+  "updatedAtUtc": "2026-12-18T20:08:38Z",
+  "title": "An air-traffic controller asks Congress to review an FAA routing tool",
+  "friendlyTitle": "A controller asks Congress to review an FAA tool",
+  "summary": "Michael Rejent, a national traffic management specialist, sent Congress a disclosure dated 18 December about the FAA's SMART system. He says the AI-supported routing tool has left controllers unsure which route to follow. He describes four cases since the national rollout on 10 November in which controllers questioned or rejected a suggestion. In one, two Fort Lauderdale departures would have been sent into weather-advisory airspace. The Office of Special Counsel told him on 11 December that it had referred the claims to the Transportation Secretary. The FAA told NPR it investigates voluntary safety reports.",
+  "friendlySummary": "An FAA traffic specialist asked Congress to review the SMART routing tool. He says controllers have been unsure which route to follow. He describes four cases where they questioned or rejected a suggestion. One suggestion would have sent planes toward bad weather. A watchdog has sent his claims to the Transportation Secretary.",
+  "whyItMatters": "Controllers still make the final call, but a confused handoff can put an aircraft on the wrong route. Rejent says that raises the risk of a mid-air collision. He does not report a crash caused by SMART. The FAA has not published a finding on these four cases. The contract with Air Space Intelligence is $875 million over 12 years.",
+  "friendlyWhyItMatters": "Controllers still decide the route. He says the confusion raises the chance of a crash. He does not report a crash caused by the tool. The FAA has not ruled on these cases.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-19"
+  }
+}

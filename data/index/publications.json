@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-17T20:09:42Z",
+  "generatedAtUtc": "2026-12-18T20:08:38Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-19",
+      "slug": "2026-12-19",
+      "status": "published",
+      "publicationDateUtc": "2026-12-18T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "Schumer says AI guardrails come first in the next Congress",
+      "friendlyHeader": "Democrats want AI rules first",
+      "summary": "Incoming Senate Majority Leader Chuck Schumer said AI guardrails will be the highest priority for the Democratic Congress that takes office in January. He said chairs are already drafting bills for the first six months. Those bills would also cover data centers and electricity costs. Any new law would still need President Trump's signature. Trump has said existing law is enough.",
+      "friendlySummary": "Chuck Schumer said AI rules will be the first job of the next Congress. The plans also cover data centers and power bills. President Trump would still have to sign any new law. He has said current law is enough.",
+      "itemCount": 13,
+      "href": "issues/2026-12-19.html",
+      "dataUrl": "data/daily-publications/2026-12-19.json"
+    },
     {
       "id": "daily-publication_2026-12-18",
       "slug": "2026-12-18",

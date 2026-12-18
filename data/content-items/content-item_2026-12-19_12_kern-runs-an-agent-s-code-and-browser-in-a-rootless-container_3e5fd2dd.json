@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-19_12_kern-runs-an-agent-s-code-and-browser-in-a-rootless-container_3e5fd2dd",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/getkern/kern",
+  "canonicalUrl": "https://github.com/getkern/kern",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-18T20:08:38Z",
+  "createdAtUtc": "2026-12-18T20:08:38Z",
+  "updatedAtUtc": "2026-12-18T20:08:38Z",
+  "title": "Kern runs an agent's code and browser in a rootless container",
+  "friendlyTitle": "Kern sandboxes an agent's code and browser",
+  "summary": "Kern is a rootless container runtime for untrusted code, agent tool calls, and a browser an agent can drive. GitHub lists 503 stars. The licence is Apache-2.0. It starts from one binary, with no daemon. An allowlist can limit which sites the browser may reach. A locked-down profile drops capabilities and can turn the network off. The README says some boundaries are cooperative, not enforced by the kernel, and names the bypasses in its security note. On a Mac it runs inside a Linux virtual machine.",
+  "friendlySummary": "Kern runs untrusted code and an agent browser in a container, without root and without a daemon. GitHub lists 503 stars. The licence is Apache-2.0. You can limit which sites the browser may open. On a Mac it runs inside a Linux virtual machine.",
+  "whyItMatters": "You can run an agent's code or browser away from your own files and limit where it can connect. A boundary the README marks as cooperative can be bypassed. The Mac install is not a native Mac sandbox.",
+  "friendlyWhyItMatters": "An agent's code stays off your files, and its browser can be limited to named sites. Some boundaries are not enforced by the kernel. The README names those.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-19"
+  }
+}

@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-17T20:09:41Z",
+  "generatedAtUtc": "2026-12-18T20:08:38Z",
   "items": [
     {
-      "id": "content-item_2026-12-18_01_lutnick-says-restricted-ai-chips-should-shut-off-in-china_25955f31",
-      "sourceKind": "regulation",
-      "sourceName": "TechCrunch",
-      "title": "Lutnick says restricted AI chips should shut off in China",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-    },
-    {
-      "id": "content-item_2026-12-18_02_the-senate-will-compel-nvidia-s-board-if-it-will-not-testify_fb16e5a9",
+      "id": "content-item_2026-12-19_01_schumer-puts-ai-guardrails-at-the-top-of-the-next-congress_d034f10a",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "The Senate will compel Nvidia's board if it will not testify",
-      "sourceUrl": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/"
+      "title": "Schumer puts AI guardrails at the top of the next Congress",
+      "sourceUrl": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-18_03_bessent-says-the-h200-is-the-ceiling-and-the-ceiling-will-rise_309a841d",
+      "id": "content-item_2026-12-19_02_the-us-blacklists-a-megaspeed-unit-in-indonesia_38ef4230",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "Bessent says the H200 is the ceiling, and the ceiling will rise",
-      "sourceUrl": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/"
+      "title": "The US blacklists a Megaspeed unit in Indonesia",
+      "sourceUrl": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-18_04_trump-says-amazon-and-microsoft-will-sign-the-ai-accord_9bf7d2b8",
+      "id": "content-item_2026-12-19_03_the-uk-tested-an-age-guessing-ai-on-children-s-photos_e390ab9a",
+      "sourceKind": "regulation",
+      "sourceName": "The Guardian",
+      "title": "The UK tested an age-guessing AI on children's photos",
+      "sourceUrl": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
+    },
+    {
+      "id": "content-item_2026-12-19_04_an-air-traffic-controller-asks-congress-to-review-an-faa-routing-tool_00668cf8",
+      "sourceKind": "article",
+      "sourceName": "Government Accountability Project",
+      "title": "An air-traffic controller asks Congress to review an FAA routing tool",
+      "sourceUrl": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf"
+    },
+    {
+      "id": "content-item_2026-12-19_05_south-korea-plans-to-double-prison-terms-for-hacking_bd45ae55",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "Trump says Amazon and Microsoft will sign the AI accord",
-      "sourceUrl": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
+      "title": "South Korea plans to double prison terms for hacking",
+      "sourceUrl": "https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-18_05_the-dutch-privacy-watchdog-says-ai-assisted-leaks-are-surging_d793b79d",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "The Dutch privacy watchdog says AI-assisted leaks are surging",
-      "sourceUrl": "https://www.reuters.com/legal/litigation/dutch-watchdog-sees-big-increase-ai-assisted-cyberattacks-2026-12-17/"
-    },
-    {
-      "id": "content-item_2026-12-18_06_micron-puts-25-billion-into-us-packaging-for-ai-memory_56fd6323",
+      "id": "content-item_2026-12-19_06_huawei-tells-suppliers-it-wants-more-than-2-million-ai-chips-in-2027_b20d8fd7",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Micron puts $25 billion into US packaging for AI memory",
-      "sourceUrl": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/"
+      "title": "Huawei tells suppliers it wants more than 2 million AI chips in 2027",
+      "sourceUrl": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-18_07_a-detector-flags-hundreds-of-canadian-house-speeches-as-partly-ai-writte_21d7ee50",
+      "id": "content-item_2026-12-19_07_a-deepmind-safety-researcher-quits-over-the-pace-of-ai_1f345144",
       "sourceKind": "article",
-      "sourceName": "CBC News",
-      "title": "A detector flags hundreds of Canadian House speeches as partly AI-written",
-      "sourceUrl": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581"
+      "sourceName": "The Guardian",
+      "title": "A DeepMind safety researcher quits over the pace of AI",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
     },
     {
-      "id": "content-item_2026-12-18_08_arm-and-anthropic-extend-a-standard-for-agents-on-physical-machines_03613f4d",
+      "id": "content-item_2026-12-19_08_amazon-walmart-and-macy-s-pull-ai-chatbot-toys_056f282c",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Arm and Anthropic extend a standard for agents on physical machines",
-      "sourceUrl": "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "sourceName": "AP",
+      "title": "Amazon, Walmart and Macy's pull AI chatbot toys",
+      "sourceUrl": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
     },
     {
-      "id": "content-item_2026-12-18_09_openai-says-it-saw-no-breach-of-us-or-brazil-election-systems_596112ca",
+      "id": "content-item_2026-12-19_09_microsoft-moves-its-critical-encryption-deadline-to-the-end-of-2027_10349dc6",
       "sourceKind": "article",
-      "sourceName": "OpenAI",
-      "title": "OpenAI says it saw no breach of US or Brazil election systems",
-      "sourceUrl": "https://openai.com/index/global-post-election-report/"
+      "sourceName": "Reuters",
+      "title": "Microsoft moves its critical encryption deadline to the end of 2027",
+      "sourceUrl": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-18_10_anthropic-offers-up-to-100-million-to-test-ai-biology-ideas_98485e87",
+      "id": "content-item_2026-12-19_10_sources-say-an-ai-assisted-hack-on-coles-was-wider-than-disclosed_fd11ffb4",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic offers up to $100 million to test AI biology ideas",
-      "sourceUrl": "https://www.anthropic.com/conjectures"
+      "sourceName": "ABC News",
+      "title": "Sources say an AI-assisted hack on Coles was wider than disclosed",
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
     },
     {
-      "id": "content-item_2026-12-18_11_agent-security-sandboxes-a-tool-call-and-watches-the-run_7c0b5b37",
+      "id": "content-item_2026-12-19_11_pipelock-inspects-an-agent-s-network-traffic-and-can-block-it_58c46b73",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Agent Security sandboxes a tool call and watches the run",
-      "sourceUrl": "https://github.com/openJiuwen-ai/agent-security"
+      "title": "Pipelock inspects an agent's network traffic and can block it",
+      "sourceUrl": "https://github.com/pipelab-org/pipelock"
     },
     {
-      "id": "content-item_2026-12-18_12_alcoholless-runs-an-agent-as-another-user-on-the-mac_be649850",
+      "id": "content-item_2026-12-19_12_kern-runs-an-agent-s-code-and-browser-in-a-rootless-container_3e5fd2dd",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Alcoholless runs an agent as another user on the Mac",
-      "sourceUrl": "https://github.com/AkihiroSuda/alcless"
+      "title": "Kern runs an agent's code and browser in a rootless container",
+      "sourceUrl": "https://github.com/getkern/kern"
     },
     {
-      "id": "content-item_2026-12-18_13_google-publishes-skills-that-teach-agents-the-current-gemini-api_9846d6d6",
+      "id": "content-item_2026-12-19_13_nemo-guardrails-checks-a-tool-call-before-the-app-runs-it_5391b29a",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Google publishes skills that teach agents the current Gemini API",
-      "sourceUrl": "https://github.com/google-gemini/gemini-skills"
+      "title": "NeMo Guardrails checks a tool call before the app runs it",
+      "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-19_11_pipelock-inspects-an-agent-s-network-traffic-and-can-block-it_58c46b73",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/pipelab-org/pipelock",
+  "canonicalUrl": "https://github.com/pipelab-org/pipelock",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-18T20:08:38Z",
+  "createdAtUtc": "2026-12-18T20:08:38Z",
+  "updatedAtUtc": "2026-12-18T20:08:38Z",
+  "title": "Pipelock inspects an agent's network traffic and can block it",
+  "friendlyTitle": "Pipelock can block an agent's outbound traffic",
+  "summary": "Pipelock is an open-source proxy that scans an agent's traffic for secret leaks, prompt injection, and risky tool-call chains. GitHub lists 1,061 stars. The core licence is Apache-2.0. It can block or flag what it sees and write a signed receipt. That receipt can be checked offline. Multi-agent controls sit in a separate enterprise build under a different licence. It only sees traffic that is routed through it.",
+  "friendlySummary": "Pipelock scans an agent's network traffic and can block a risky call. GitHub lists 1,061 stars. The core licence is Apache-2.0. It writes a signed receipt you can check offline. It only sees traffic sent through it.",
+  "whyItMatters": "A team can put a check between an agent and the network and keep a receipt of the decision. Traffic that bypasses the proxy is not scanned. The open-source build covers one agent. The enterprise build is not part of that licence.",
+  "friendlyWhyItMatters": "You can stop a leak at the network edge, if the agent is routed through it. Traffic that goes around it is not checked.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-19"
+  }
+}
