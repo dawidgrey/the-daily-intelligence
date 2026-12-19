@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_03_curtis-and-kaine-file-a-bill-to-keep-ai-out-of-coverage-denials_1100cffa",
+  "sourceKind": "regulation",
+  "sourceName": "Senator John Curtis",
+  "sourceUrl": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-kaine-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage/",
+  "canonicalUrl": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-kaine-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "Curtis and Kaine file a bill to keep AI out of coverage denials",
+  "friendlyTitle": "A bill would keep AI off coverage denials",
+  "summary": "Senators John Curtis, a Utah Republican, and Tim Kaine, a Virginia Democrat, introduced the Doctors Not AI Act on 17 December. The bill would stop insurers from letting AI issue, dictate, or determine a coverage denial that requires clinical judgment, including on appeal. A licensed professional with relevant training would have to make that call and apply accepted standards of care. Insurers would have to say when AI was used, what it did, and which clinician was responsible.",
+  "friendlySummary": "Two senators introduced a bill to stop insurers from letting AI deny care that needs a clinical judgment. A licensed clinician would have to make that decision. The insurer would have to say when AI was used.",
+  "whyItMatters": "Patients would gain a named human on denials that turn on medical judgment. Insurers could still use AI as a support tool. The bill is not law. It does not cover every use of AI in health care, only adverse decisions that require clinical judgment.",
+  "friendlyWhyItMatters": "Patients would get a named person on those denials. Insurers could still use AI as a helper. The bill is not law.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}

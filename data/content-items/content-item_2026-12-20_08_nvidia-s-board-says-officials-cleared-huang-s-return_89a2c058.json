@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_08_nvidia-s-board-says-officials-cleared-huang-s-return_89a2c058",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/",
+  "canonicalUrl": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "Nvidia’s board says officials cleared Huang’s return",
+  "friendlyTitle": "Nvidia says officials cleared Huang’s return",
+  "summary": "Nvidia’s board told Senator Cory Booker, in a 16 December letter obtained by Reuters, that members spoke with senior officials between 12 and 16 November about national and economic security. Those officials included Director of National Intelligence Jay Clayton and Treasury Secretary Scott Bessent. The letter says that on 22 November, Cliff Sims, national security adviser to Vice President JD Vance, told board representatives that putting Jensen Huang back as chief executive posed no national security risk. Nvidia announced the return the next day.",
+  "friendlySummary": "Nvidia told Senator Cory Booker that Trump administration officials were consulted before Jensen Huang returned as chief executive. A Vance adviser told the board on 22 November that the return was not a national security risk. Nvidia announced the return the next day.",
+  "whyItMatters": "The letter puts the White House security staff inside the decision over who runs the main supplier of AI chips. Booker noted that the letter never mentions President Trump, who has said he made the deal. Booker asked for answers to 17 questions by 3 January, including whether officials suggested Huang would not face criminal liability. Reuters did not report an answer to that question. Senate Banking Chairman Tim Scott has asked several agencies to preserve records related to Nvidia and Megaspeed.",
+  "friendlyWhyItMatters": "Security officials had a say in who runs the main AI chip company. The letter does not mention President Trump. Booker has asked whether anyone promised Huang would not face charges. Reuters has not reported an answer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}

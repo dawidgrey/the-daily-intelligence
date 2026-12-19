@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-18T20:08:38Z",
+  "generatedAtUtc": "2026-12-19T20:10:05Z",
   "items": [
     {
-      "id": "content-item_2026-12-19_01_schumer-puts-ai-guardrails-at-the-top-of-the-next-congress_d034f10a",
+      "id": "content-item_2026-12-20_01_anthropic-will-block-public-research-on-training-language-models_1e81f7a8",
+      "sourceKind": "article",
+      "sourceName": "Anthropic",
+      "title": "Anthropic will block public research on training language models",
+      "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "id": "content-item_2026-12-20_02_house-democrats-publish-an-ai-bill-of-rights_2e626375",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Schumer puts AI guardrails at the top of the next Congress",
-      "sourceUrl": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/"
+      "sourceName": "House Democratic Leader",
+      "title": "House Democrats publish an AI Bill of Rights",
+      "sourceUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf"
     },
     {
-      "id": "content-item_2026-12-19_02_the-us-blacklists-a-megaspeed-unit-in-indonesia_38ef4230",
+      "id": "content-item_2026-12-20_03_curtis-and-kaine-file-a-bill-to-keep-ai-out-of-coverage-denials_1100cffa",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "The US blacklists a Megaspeed unit in Indonesia",
-      "sourceUrl": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/"
+      "sourceName": "Senator John Curtis",
+      "title": "Curtis and Kaine file a bill to keep AI out of coverage denials",
+      "sourceUrl": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-kaine-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage/"
     },
     {
-      "id": "content-item_2026-12-19_03_the-uk-tested-an-age-guessing-ai-on-children-s-photos_e390ab9a",
+      "id": "content-item_2026-12-20_04_angus-king-wants-developers-liable-for-some-ai-cyberattacks_dafa99c6",
       "sourceKind": "regulation",
-      "sourceName": "The Guardian",
-      "title": "The UK tested an age-guessing AI on children's photos",
-      "sourceUrl": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
+      "sourceName": "Maine Public",
+      "title": "Angus King wants developers liable for some AI cyberattacks",
+      "sourceUrl": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks"
     },
     {
-      "id": "content-item_2026-12-19_04_an-air-traffic-controller-asks-congress-to-review-an-faa-routing-tool_00668cf8",
+      "id": "content-item_2026-12-20_05_former-staff-say-openai-and-anthropic-loosened-safety-rules_4980d15e",
       "sourceKind": "article",
-      "sourceName": "Government Accountability Project",
-      "title": "An air-traffic controller asks Congress to review an FAA routing tool",
-      "sourceUrl": "https://whistleblower.org/wp-content/uploads/2026/12/Rejent-FAA-Disclosure.pdf"
+      "sourceName": "NPR",
+      "title": "Former staff say OpenAI and Anthropic loosened safety rules",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
     },
     {
-      "id": "content-item_2026-12-19_05_south-korea-plans-to-double-prison-terms-for-hacking_bd45ae55",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "South Korea plans to double prison terms for hacking",
-      "sourceUrl": "https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/"
-    },
-    {
-      "id": "content-item_2026-12-19_06_huawei-tells-suppliers-it-wants-more-than-2-million-ai-chips-in-2027_b20d8fd7",
+      "id": "content-item_2026-12-20_06_groups-ask-a-california-court-to-freeze-new-frontier-models_8d9fe3bd",
       "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Huawei tells suppliers it wants more than 2 million AI chips in 2027",
-      "sourceUrl": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+      "sourceName": "Axios",
+      "title": "Groups ask a California court to freeze new frontier models",
+      "sourceUrl": "https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction"
     },
     {
-      "id": "content-item_2026-12-19_07_a-deepmind-safety-researcher-quits-over-the-pace-of-ai_1f345144",
+      "id": "content-item_2026-12-20_07_pjm-says-data-center-demand-has-outrun-the-grid_c393b7b1",
       "sourceKind": "article",
-      "sourceName": "The Guardian",
-      "title": "A DeepMind safety researcher quits over the pace of AI",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      "sourceName": "PJM Interconnection",
+      "title": "PJM says data-center demand has outrun the grid",
+      "sourceUrl": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
     },
     {
-      "id": "content-item_2026-12-19_08_amazon-walmart-and-macy-s-pull-ai-chatbot-toys_056f282c",
-      "sourceKind": "article",
-      "sourceName": "AP",
-      "title": "Amazon, Walmart and Macy's pull AI chatbot toys",
-      "sourceUrl": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
-    },
-    {
-      "id": "content-item_2026-12-19_09_microsoft-moves-its-critical-encryption-deadline-to-the-end-of-2027_10349dc6",
+      "id": "content-item_2026-12-20_08_nvidia-s-board-says-officials-cleared-huang-s-return_89a2c058",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Microsoft moves its critical encryption deadline to the end of 2027",
-      "sourceUrl": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
+      "title": "Nvidia’s board says officials cleared Huang’s return",
+      "sourceUrl": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-19_10_sources-say-an-ai-assisted-hack-on-coles-was-wider-than-disclosed_fd11ffb4",
+      "id": "content-item_2026-12-20_09_openai-researchers-often-miss-what-their-agents-decided_1886c025",
+      "sourceKind": "research",
+      "sourceName": "OpenAI",
+      "title": "OpenAI researchers often miss what their agents decided",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    {
+      "id": "content-item_2026-12-20_10_skydive-can-use-the-web-as-the-person-at-the-keyboard_838cc0a3",
       "sourceKind": "article",
-      "sourceName": "ABC News",
-      "title": "Sources say an AI-assisted hack on Coles was wider than disclosed",
-      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+      "sourceName": "Axios",
+      "title": "Skydive can use the web as the person at the keyboard",
+      "sourceUrl": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"
     },
     {
-      "id": "content-item_2026-12-19_11_pipelock-inspects-an-agent-s-network-traffic-and-can-block-it_58c46b73",
+      "id": "content-item_2026-12-20_11_aura-scores-a-request-before-the-model-answers_cef585c9",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Pipelock inspects an agent's network traffic and can block it",
-      "sourceUrl": "https://github.com/pipelab-org/pipelock"
+      "title": "AURA scores a request before the model answers",
+      "sourceUrl": "https://github.com/kate8382/AURA"
     },
     {
-      "id": "content-item_2026-12-19_12_kern-runs-an-agent-s-code-and-browser-in-a-rootless-container_3e5fd2dd",
+      "id": "content-item_2026-12-20_12_any-guardrail-swaps-safety-models-behind-one-check_50d08574",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Kern runs an agent's code and browser in a rootless container",
-      "sourceUrl": "https://github.com/getkern/kern"
+      "title": "any-guardrail swaps safety models behind one check",
+      "sourceUrl": "https://github.com/mozilla-ai/any-guardrail"
     },
     {
-      "id": "content-item_2026-12-19_13_nemo-guardrails-checks-a-tool-call-before-the-app-runs-it_5391b29a",
+      "id": "content-item_2026-12-20_13_nebula-runs-an-agent-command-in-a-short-lived-virtual-machine_88191579",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "NeMo Guardrails checks a tool call before the app runs it",
-      "sourceUrl": "https://github.com/NVIDIA-NeMo/Guardrails"
+      "title": "Nebula runs an agent command in a short-lived virtual machine",
+      "sourceUrl": "https://github.com/Flux159/nebula"
     }
   ]
 }

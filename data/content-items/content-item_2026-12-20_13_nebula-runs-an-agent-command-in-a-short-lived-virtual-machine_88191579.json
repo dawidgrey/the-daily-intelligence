@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_13_nebula-runs-an-agent-command-in-a-short-lived-virtual-machine_88191579",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/Flux159/nebula",
+  "canonicalUrl": "https://github.com/Flux159/nebula",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "Nebula runs an agent command in a short-lived virtual machine",
+  "friendlyTitle": "Nebula runs a command in a small virtual machine",
+  "summary": "Nebula is an embeddable microVM and container runtime for macOS, Linux, and Windows. The command nebula sandbox run starts an isolated virtual machine, runs a command, and tears the machine down. An app can also ship a small container engine so existing containers run on a machine that does not have Docker installed. The project is in beta, and the README says interfaces may change between 0.x releases.",
+  "friendlySummary": "Nebula starts a small virtual machine, runs a command, and shuts the machine down. An app can ship that engine so containers run without a separate Docker install. It works on Mac, Linux, and Windows.",
+  "whyItMatters": "A desktop agent can run code in a virtual machine instead of on the host. The README’s timing figures, including about 250 milliseconds for a sandbox run, come from one Mac test. They are not a promise for every machine. Users still have to decide which commands are allowed to run.",
+  "friendlyWhyItMatters": "An agent’s code can stay off the main computer. The published speed numbers are from one Mac test. The software is still in beta.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}

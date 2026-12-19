@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_07_pjm-says-data-center-demand-has-outrun-the-grid_c393b7b1",
+  "sourceKind": "article",
+  "sourceName": "PJM Interconnection",
+  "sourceUrl": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
+  "canonicalUrl": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "PJM says data-center demand has outrun the grid",
+  "friendlyTitle": "The grid operator says demand has outrun supply",
+  "summary": "Mike Bryson, senior vice president of operations at PJM, said on 16 December that the grid operator for 67 million people must prepare for temporary, controlled customer outages until new generation and transmission catch up. He said the tightest near-term risk is in parts of Maryland, Washington, D.C., and Northern Virginia, and that it could appear as early as summer 2027. PJM wants a standing power to curtail new large users, including data centers, or to switch them to backup generators before homes are cut. About 400 projects, nearly 47 gigawatts, have signed connection agreements and are not yet online. Most of that capacity is solar.",
+  "friendlySummary": "PJM, which runs the grid for 67 million people, said the region must plan for short, controlled blackouts. The first risk is parts of Maryland, Washington, and Northern Virginia, as early as summer 2027. PJM wants the power to cut new large users, including data centers, before it cuts homes.",
+  "whyItMatters": "Data-center operators would lose guaranteed grid power in an emergency if states grant that curtailment tool. Households are the ones cut if the tool does not exist. Bryson called controlled outages a last resort, not a schedule. He said Department of Energy emergency orders already exist, and that they are not automatic or guaranteed. PJM cannot build the plants or the lines itself.",
+  "friendlyWhyItMatters": "Data centers would lose grid power first, if states allow it. Homes are at risk if that power is not granted. No blackout has been scheduled. PJM cannot build the power plants itself.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}

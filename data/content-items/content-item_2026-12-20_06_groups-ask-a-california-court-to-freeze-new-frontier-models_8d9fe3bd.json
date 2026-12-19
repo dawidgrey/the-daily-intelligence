@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_06_groups-ask-a-california-court-to-freeze-new-frontier-models_8d9fe3bd",
+  "sourceKind": "article",
+  "sourceName": "Axios",
+  "sourceUrl": "https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction",
+  "canonicalUrl": "https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "Groups ask a California court to freeze new frontier models",
+  "friendlyTitle": "Groups ask a court to freeze new models",
+  "summary": "Advocacy groups including Public Citizen asked a California court for a preliminary injunction against Anthropic, Google, Meta, OpenAI, and SpaceX. Former New Jersey attorney general Matthew Platkin, who filed the motion, said the companies would have to stop developing and releasing new frontier models, while still using what they had developed as of the 12 November complaint. Axios reported the order could force OpenAI to withdraw GPT-6.3 Astra, which was released on 11 December. The groups also want the court to halt further automation of AI research.",
+  "friendlySummary": "Advocacy groups asked a California court to stop five companies from building or releasing more advanced models. The request could also pull back GPT-6.3 Astra. The groups want the court to slow the use of AI to build more AI.",
+  "whyItMatters": "A granted order would shift the pace of new models from the companies to a judge. The court has not granted it. Axios said it is unclear how anyone would set the November baseline, test a new model against it, or enforce the line. The companies have said they support government oversight. This case is separate from the four-state lawsuit.",
+  "friendlyWhyItMatters": "The court has not agreed. It is not clear how a judge would measure which models count as newer. This case is separate from the four-state lawsuit.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}

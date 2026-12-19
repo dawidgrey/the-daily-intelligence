@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_02_house-democrats-publish-an-ai-bill-of-rights_2e626375",
+  "sourceKind": "regulation",
+  "sourceName": "House Democratic Leader",
+  "sourceUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
+  "canonicalUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "House Democrats publish an AI Bill of Rights",
+  "friendlyTitle": "House Democrats publish AI rights",
+  "summary": "Speaker-designate Hakeem Jeffries released a 10-part AI Bill of Rights from the House Democratic Commission on AI and the Innovation Economy. The framework says frontier models should face a mandatory review before deployment, and that developers must be able to slow, pause, or shut down models that pose unacceptable risk. It also says people should be able to demand a human decision when AI shapes a call on a job, housing, credit, education, or health care. Communities would be able to reject a data center. Jeffries said the House will vote on the resolution early in the 120th Congress.",
+  "friendlySummary": "House Democrats published a 10-part AI Bill of Rights. It calls for a review before the most powerful models are released. It also says people should be able to ask a human to decide on jobs, housing, credit, school, and health care. The House plans an early vote on the resolution.",
+  "whyItMatters": "Democrats would set the opening agenda for AI if they organize the House in January. Labs would face a pre-deployment review only if later bills become law. A resolution is not a statute. President Trump would still have to sign any binding bill. The document says states should keep the power to pass their own consumer rules.",
+  "friendlyWhyItMatters": "This sets the agenda. It is not a law yet. A later bill would still need the president’s signature.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}

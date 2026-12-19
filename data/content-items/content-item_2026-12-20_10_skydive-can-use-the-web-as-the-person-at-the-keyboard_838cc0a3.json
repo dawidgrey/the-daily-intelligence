@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-20_10_skydive-can-use-the-web-as-the-person-at-the-keyboard_838cc0a3",
+  "sourceKind": "article",
+  "sourceName": "Axios",
+  "sourceUrl": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+  "canonicalUrl": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-19T20:10:04Z",
+  "createdAtUtc": "2026-12-19T20:10:04Z",
+  "updatedAtUtc": "2026-12-19T20:10:04Z",
+  "title": "Skydive can use the web as the person at the keyboard",
+  "friendlyTitle": "Skydive can use the web as you",
+  "summary": "Axios reported that OpenAI’s Skydive computer-use agent shows up on websites as the logged-in person, not as a separate bot. In Ina Fried’s test, a $50 bank transfer still required her to log in and submit it herself. A colleague used Skydive to send money inside Bank of America’s site, order a cord on Amazon, and open New York Times stories. Amazon asked for a check that a human was present before one purchase continued. OpenAI has confirmed to VentureBeat that Skydive can see other windows on screen and does not offer a way to exclude individual apps.",
+  "friendlySummary": "OpenAI’s Skydive agent uses websites while signed in as the person, not as its own account. Axios saw it shop, open news stories, and move through a bank site. In one test the person still had to submit the transfer. Amazon sometimes asked for a human check.",
+  "whyItMatters": "Banks, employers, and publishers lose a clean way to tell a person from an agent on that person’s account. OpenAI, not the bank or the employer, chooses many of the pauses. Researchers at Virginia Tech and elsewhere showed that audio played on a video call could get Skydive to open a website without a spoken command from the owner. Axios did not report a completed theft. A fast agent is harder for a person to watch in real time.",
+  "friendlyWhyItMatters": "Sites that block bots may still treat Skydive as the customer. OpenAI decides many of the stops, not the bank or the employer. The agent can also see other windows on the screen.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-20"
+  }
+}
