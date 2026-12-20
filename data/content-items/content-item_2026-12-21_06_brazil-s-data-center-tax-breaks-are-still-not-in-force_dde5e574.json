@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_06_brazil-s-data-center-tax-breaks-are-still-not-in-force_dde5e574",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/americas/brazils-data-centers-face-15-billion-lost-investments-over-tax-incentive-delays-2026-12-18/",
+  "canonicalUrl": "https://www.reuters.com/world/americas/brazils-data-centers-face-15-billion-lost-investments-over-tax-incentive-delays-2026-12-18/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "Brazil's data-center tax breaks are still not in force",
+  "friendlyTitle": "Brazil's data-center tax break is stuck",
+  "summary": "Brazil's Redata law, signed in September, would cut taxes on data-center equipment. The federal government has not issued the rules that would let companies use it. Industry group Brasscom told Reuters that about $5 billion in projects left Brazil over six months, and that about $10 billion more could leave within three months. Brasscom president Affonso Nina said those were concrete projects, not estimates of interest. Officials are split over whether natural gas should count as a qualifying power source. The presidential chief of staff's office said the regulation is still under review.",
+  "friendlySummary": "Brazil passed a tax break for data-center equipment in September. The rules to use it are not out yet. An industry group says about $5 billion in projects already went elsewhere. It says about $10 billion more could follow.",
+  "whyItMatters": "The delay decides where the next large computing sites get built. Brasscom's dollar figures are the industry group's account, not a government total. The chief of staff has not set a date for the rules. The law itself is already on the books.",
+  "friendlyWhyItMatters": "Those dollar figures come from the industry group, not from the government. Officials still disagree about gas power. No start date has been set.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

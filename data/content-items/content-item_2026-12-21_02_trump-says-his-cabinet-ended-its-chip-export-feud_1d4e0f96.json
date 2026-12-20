@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_02_trump-says-his-cabinet-ended-its-chip-export-feud_1d4e0f96",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/",
+  "canonicalUrl": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "Trump says his cabinet ended its chip-export feud",
+  "friendlyTitle": "Trump says the chip fight is settled",
+  "summary": "President Donald Trump said Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent had met and straightened out their differences over Nvidia chip exports to China. He said he joined the Friday meeting with the two secretaries and White House chief of staff Stephen Miller. Bessent has said Treasury and others wanted Megaspeed on a trade blacklist for months, and that Commerce held that up. In testimony on Thursday, Lutnick said Bessent and US Trade Representative Jamieson Greer were responsible for the blacklist. Trump said the two men left the meeting with unity. He did not announce a new export rule.",
+  "friendlySummary": "Trump said his commerce and treasury secretaries had ended a public fight over Nvidia chip sales to China. He said he sat in on their Friday meeting. He did not announce a new export rule.",
+  "whyItMatters": "The fight is over which official decides which firms can move advanced chips. Trump's account says the dispute is settled inside the cabinet. It does not change the statute. The Senate passed a separate export-control package after the meeting.",
+  "friendlyWhyItMatters": "The argument is about which official controls the blacklist. A meeting does not change the law. The Senate later passed its own export bill.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

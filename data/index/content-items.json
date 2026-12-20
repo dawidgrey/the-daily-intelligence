@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-19T20:10:05Z",
+  "generatedAtUtc": "2026-12-20T20:11:20Z",
   "items": [
     {
-      "id": "content-item_2026-12-20_01_anthropic-will-block-public-research-on-training-language-models_1e81f7a8",
-      "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic will block public research on training language models",
-      "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-      "id": "content-item_2026-12-20_02_house-democrats-publish-an-ai-bill-of-rights_2e626375",
+      "id": "content-item_2026-12-21_01_the-senate-passed-a-chip-export-package_a3cc47c4",
       "sourceKind": "regulation",
-      "sourceName": "House Democratic Leader",
-      "title": "House Democrats publish an AI Bill of Rights",
-      "sourceUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf"
+      "sourceName": "Reuters",
+      "title": "The Senate passed a chip-export package",
+      "sourceUrl": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
     },
     {
-      "id": "content-item_2026-12-20_03_curtis-and-kaine-file-a-bill-to-keep-ai-out-of-coverage-denials_1100cffa",
+      "id": "content-item_2026-12-21_02_trump-says-his-cabinet-ended-its-chip-export-feud_1d4e0f96",
       "sourceKind": "regulation",
-      "sourceName": "Senator John Curtis",
-      "title": "Curtis and Kaine file a bill to keep AI out of coverage denials",
-      "sourceUrl": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-kaine-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage/"
+      "sourceName": "Reuters",
+      "title": "Trump says his cabinet ended its chip-export feud",
+      "sourceUrl": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
     },
     {
-      "id": "content-item_2026-12-20_04_angus-king-wants-developers-liable-for-some-ai-cyberattacks_dafa99c6",
+      "id": "content-item_2026-12-21_03_taiwan-will-investigate-firms-on-the-new-us-blacklist_652797ca",
       "sourceKind": "regulation",
-      "sourceName": "Maine Public",
-      "title": "Angus King wants developers liable for some AI cyberattacks",
-      "sourceUrl": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks"
+      "sourceName": "Reuters",
+      "title": "Taiwan will investigate firms on the new US blacklist",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
     },
     {
-      "id": "content-item_2026-12-20_05_former-staff-say-openai-and-anthropic-loosened-safety-rules_4980d15e",
-      "sourceKind": "article",
-      "sourceName": "NPR",
-      "title": "Former staff say OpenAI and Anthropic loosened safety rules",
-      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      "id": "content-item_2026-12-21_04_india-drafts-limits-on-ai-tools-for-children_1f15f6ba",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "India drafts limits on AI tools for children",
+      "sourceUrl": "https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/"
     },
     {
-      "id": "content-item_2026-12-20_06_groups-ask-a-california-court-to-freeze-new-frontier-models_8d9fe3bd",
-      "sourceKind": "article",
-      "sourceName": "Axios",
-      "title": "Groups ask a California court to freeze new frontier models",
-      "sourceUrl": "https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction"
+      "id": "content-item_2026-12-21_05_south-korea-wants-to-export-its-public-ai-stack_2b0886fd",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "South Korea wants to export its public AI stack",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-eyes-ai-exports-foreign-interest-grows-deputy-pm-says-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-20_07_pjm-says-data-center-demand-has-outrun-the-grid_c393b7b1",
-      "sourceKind": "article",
-      "sourceName": "PJM Interconnection",
-      "title": "PJM says data-center demand has outrun the grid",
-      "sourceUrl": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+      "id": "content-item_2026-12-21_06_brazil-s-data-center-tax-breaks-are-still-not-in-force_dde5e574",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Brazil's data-center tax breaks are still not in force",
+      "sourceUrl": "https://www.reuters.com/world/americas/brazils-data-centers-face-15-billion-lost-investments-over-tax-incentive-delays-2026-12-18/"
     },
     {
-      "id": "content-item_2026-12-20_08_nvidia-s-board-says-officials-cleared-huang-s-return_89a2c058",
+      "id": "content-item_2026-12-21_07_lenders-are-demanding-harder-terms-from-openai_74905577",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Nvidia’s board says officials cleared Huang’s return",
-      "sourceUrl": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/"
+      "title": "Lenders are demanding harder terms from OpenAI",
+      "sourceUrl": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
     },
     {
-      "id": "content-item_2026-12-20_09_openai-researchers-often-miss-what-their-agents-decided_1886c025",
-      "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "OpenAI researchers often miss what their agents decided",
-      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research/"
-    },
-    {
-      "id": "content-item_2026-12-20_10_skydive-can-use-the-web-as-the-person-at-the-keyboard_838cc0a3",
+      "id": "content-item_2026-12-21_08_meta-will-use-muse-chat-summaries-in-other-apps_8af200de",
       "sourceKind": "article",
-      "sourceName": "Axios",
-      "title": "Skydive can use the web as the person at the keyboard",
-      "sourceUrl": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"
+      "sourceName": "Meta",
+      "title": "Meta will use Muse chat summaries in other apps",
+      "sourceUrl": "https://muse.ai/blog/muse-interests-connector"
     },
     {
-      "id": "content-item_2026-12-20_11_aura-scores-a-request-before-the-model-answers_cef585c9",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "AURA scores a request before the model answers",
-      "sourceUrl": "https://github.com/kate8382/AURA"
+      "id": "content-item_2026-12-21_09_allstate-tells-investors-it-was-hit-by-ai-driven-attacks_ecce04d8",
+      "sourceKind": "article",
+      "sourceName": "Allstate Form 8-K",
+      "title": "Allstate tells investors it was hit by AI-driven attacks",
+      "sourceUrl": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611"
     },
     {
-      "id": "content-item_2026-12-20_12_any-guardrail-swaps-safety-models-behind-one-check_50d08574",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "any-guardrail swaps safety models behind one check",
-      "sourceUrl": "https://github.com/mozilla-ai/any-guardrail"
+      "id": "content-item_2026-12-21_10_faa-officials-want-ai-on-some-air-traffic-work_8d00d8f7",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "FAA officials want AI on some air-traffic work",
+      "sourceUrl": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/"
     },
     {
-      "id": "content-item_2026-12-20_13_nebula-runs-an-agent-command-in-a-short-lived-virtual-machine_88191579",
+      "id": "content-item_2026-12-21_11_shellfirm-stops-a-risky-command-before-it-runs_2084a21b",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Nebula runs an agent command in a short-lived virtual machine",
-      "sourceUrl": "https://github.com/Flux159/nebula"
+      "title": "shellfirm stops a risky command before it runs",
+      "sourceUrl": "https://github.com/kaplanelad/shellfirm"
+    },
+    {
+      "id": "content-item_2026-12-21_12_cubesandbox-runs-an-agent-in-its-own-virtual-machine_b1475d86",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "CubeSandbox runs an agent in its own virtual machine",
+      "sourceUrl": "https://github.com/TencentCloud/CubeSandbox"
+    },
+    {
+      "id": "content-item_2026-12-21_13_agentdog-checks-an-agent-trace-before-the-next-step_409e3663",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "AgentDoG checks an agent trace before the next step",
+      "sourceUrl": "https://github.com/AI45Lab/AgentDoG"
     }
   ]
 }

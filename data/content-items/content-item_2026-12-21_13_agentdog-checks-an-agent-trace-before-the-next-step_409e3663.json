@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_13_agentdog-checks-an-agent-trace-before-the-next-step_409e3663",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/AI45Lab/AgentDoG",
+  "canonicalUrl": "https://github.com/AI45Lab/AgentDoG",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "AgentDoG checks an agent trace before the next step",
+  "friendlyTitle": "AgentDoG reviews what an agent did",
+  "summary": "AgentDoG is a guardrail framework for long-running agent tasks. The repository has 1,139 stars. The README says AgentDoG2 audits a finished trace, AgentDoG-Jev classifies a trace in one pass, and AgentDoG-Step checks a pending tool call or reply. Weights are published for small Qwen and Llama models. The project also publishes trajectory benchmarks.",
+  "friendlySummary": "AgentDoG is a set of checks for long agent tasks. One check looks at a finished run. Another looks at the next tool call before it runs. The repository has 1,139 stars.",
+  "whyItMatters": "A team can score what an agent already did, or check the next tool call before it runs. The models do not install themselves in front of every agent. The README does not state a single accuracy figure for all three guards.",
+  "friendlyWhyItMatters": "A team can review an agent run, or stop a risky next step. It does not turn itself on inside every agent. The project does not give one accuracy number for all of its checks.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

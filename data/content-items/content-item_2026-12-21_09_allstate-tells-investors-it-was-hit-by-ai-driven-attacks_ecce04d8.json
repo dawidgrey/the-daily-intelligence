@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_09_allstate-tells-investors-it-was-hit-by-ai-driven-attacks_ecce04d8",
+  "sourceKind": "article",
+  "sourceName": "Allstate Form 8-K",
+  "sourceUrl": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611",
+  "canonicalUrl": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "Allstate tells investors it was hit by AI-driven attacks",
+  "friendlyTitle": "Allstate says AI-driven attacks hit its systems",
+  "summary": "Allstate filed a Form 8-K dated 15 December. It said that beginning on 18 November it saw suspicious activity it now believes was artificial-intelligence-driven cyberattacks. The company took some applications offline and suspended access to some systems. It said customer service, agent support, and new-business sales were disrupted for a time. It said affected customers would not lose coverage or incur late fees because of the outage. The investigation is ongoing. Based on what it knows now, Allstate does not believe the incident is reasonably likely to have a material effect on its finances. It has notified law enforcement and is answering regulators.",
+  "friendlySummary": "Allstate told investors it believes cyberattacks that used AI hit its systems starting 18 November. Some customer and sales tools went offline for a time. The company says people should not lose coverage or pay late fees because of that. The investigation is still open.",
+  "whyItMatters": "A large insurer is telling the market that it attributes an outage to AI-driven attacks. That belief is the company's, and the filing says the full scope is not yet known. Allstate's view that the financial hit is not material can change. The filing does not name an attacker.",
+  "friendlyWhyItMatters": "This is Allstate's own account, not a finished outside finding. The company says the money impact does not look large so far. That view can change. No attacker is named.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_01_the-senate-passed-a-chip-export-package_a3cc47c4",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+  "canonicalUrl": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "The Senate passed a chip-export package",
+  "friendlyTitle": "The Senate passed tighter chip-export rules",
+  "summary": "The US Senate passed export-control legislation early on Sunday. The bill would give Congress power over advanced chip exports, require businesses to track chips, and push US allies to restrict more sales of chipmaking equipment to China, including ASML's DUV immersion machines. It folds in versions of the AI Overwatch Act, the Chip Security Act, and the MATCH Act. Senator Jim Banks said the vote was unanimous. Senate Democratic leader Chuck Schumer said the legislation was aimed at Nvidia. The House is set to consider the bill on Monday. Nvidia did not immediately comment.",
+  "friendlySummary": "The Senate passed a bill to tighten exports of advanced AI chips. Companies would have to track those chips. Allies would be pushed to sell less chipmaking equipment to China. The House is due to take up the bill on Monday.",
+  "whyItMatters": "Chip exporters would answer to Congress as well as the Commerce Department, if the bill becomes law. The House has not voted. The president has not signed it. The package moved after an annual defense bill failed to pass.",
+  "friendlyWhyItMatters": "Congress would gain power over who gets the chips, if the bill becomes law. The House has not voted. The president has not signed it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

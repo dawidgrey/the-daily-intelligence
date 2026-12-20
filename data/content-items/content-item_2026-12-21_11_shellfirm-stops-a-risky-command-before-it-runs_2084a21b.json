@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_11_shellfirm-stops-a-risky-command-before-it-runs_2084a21b",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/kaplanelad/shellfirm",
+  "canonicalUrl": "https://github.com/kaplanelad/shellfirm",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "shellfirm stops a risky command before it runs",
+  "friendlyTitle": "shellfirm blocks risky agent commands",
+  "summary": "shellfirm is an Apache-2.0 tool that checks shell commands from people and from coding agents before they run. The repository has 957 stars. The README says it ships 532 built-in checks across 23 groups, and that a deny-list command is blocked outright. It can install hooks for Claude Code, Cursor, Codex CLI, Gemini CLI, and other agents. A team can put rules in the repository that personal settings cannot weaken.",
+  "friendlySummary": "shellfirm checks a terminal command before it runs. It works for people and for coding agents. The project lists 532 built-in checks. It has 957 GitHub stars.",
+  "whyItMatters": "An operator can make an agent stop, or ask, before a dangerous shell command. The hook sees the command text. A later process can still touch a file that text never named. The README says the PowerShell and Oils hooks are shipped but not yet tested end to end.",
+  "friendlyWhyItMatters": "You can make an agent stop before a dangerous command. It sees the command text, not every file a later program might open. Two of its shell hooks are not fully tested yet.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

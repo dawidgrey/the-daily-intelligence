@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_04_india-drafts-limits-on-ai-tools-for-children_1f15f6ba",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/",
+  "canonicalUrl": "https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "India drafts limits on AI tools for children",
+  "friendlyTitle": "India drafts child limits on AI chats",
+  "summary": "India's National Commission for Protection of Child Rights issued draft guidelines for public comment. The draft would not ban children from social media. It would require platforms to turn off algorithm-driven feeds, recommendation engines, and autoplay for users under 18. AI chatbots and companion services would be switched off for children aged 13 to 15. Platforms would have to check ages by more than self-declaration. Meta and Google did not immediately comment. If final rules are issued, companies would have three months to add age checks and six months to finish the first safety tests.",
+  "friendlySummary": "India's child-rights body published draft rules for social media and AI. The draft would not ban children from the apps. It would turn off recommendation feeds for anyone under 18. AI chatbots would be off for ages 13 to 15.",
+  "whyItMatters": "Platforms would lose the right to recommend content and run chatbots for large groups of Indian children, if the draft is adopted. The text is not a final rule. It does not copy Australia's under-16 social-media ban. Companies have not said whether they will comply or contest it.",
+  "friendlyWhyItMatters": "Companies would have to change the product for children in India, if the draft becomes a rule. It is not final. It is not a full ban.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}

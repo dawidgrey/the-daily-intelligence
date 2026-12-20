@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-21_08_meta-will-use-muse-chat-summaries-in-other-apps_8af200de",
+  "sourceKind": "article",
+  "sourceName": "Meta",
+  "sourceUrl": "https://muse.ai/blog/muse-interests-connector",
+  "canonicalUrl": "https://muse.ai/blog/muse-interests-connector",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-20T20:11:20Z",
+  "createdAtUtc": "2026-12-20T20:11:20Z",
+  "updatedAtUtc": "2026-12-20T20:11:20Z",
+  "title": "Meta will use Muse chat summaries in other apps",
+  "friendlyTitle": "Muse chats will feed Meta's other apps",
+  "summary": "Meta said on 18 December that Muse will roll out Interests, a connector that builds a summary of tastes and shopping preferences from chats. That summary, not the full conversation, is shared with other profiles on the same Meta account, including Instagram and Facebook. Meta said highly personal information is excluded. Interests is on by default for new Muse users who have other profiles on the account. Users can edit the summary, set rules, or turn the connector off. Meta said it will not use Interests to personalize ads before 31 March. The rollout covers most regions.",
+  "friendlySummary": "Meta will summarize what people tell Muse and share that summary with Instagram and Facebook. The full chat is not shared. New users who already have those apps get this turned on. Anyone can turn it off. Ads based on the summary will not start before 31 March.",
+  "whyItMatters": "Chat with Muse becomes an input to ads and recommendations on Meta's other apps, unless the user turns it off. The default is on for new users who already have those profiles. Meta's promise to exclude highly personal information is the company's own description. Ads using the summary are not supposed to start before 31 March.",
+  "friendlyWhyItMatters": "A chat with Muse can shape ads on Meta's other apps. The default is on for many new users. Meta decides what counts as too personal to share.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-21"
+  }
+}
