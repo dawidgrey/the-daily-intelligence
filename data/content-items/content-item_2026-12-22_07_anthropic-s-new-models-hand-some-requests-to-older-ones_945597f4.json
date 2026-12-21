@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-22_07_anthropic-s-new-models-hand-some-requests-to-older-ones_945597f4",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "canonicalUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-21T20:08:06Z",
+  "createdAtUtc": "2026-12-21T20:08:06Z",
+  "updatedAtUtc": "2026-12-21T20:08:06Z",
+  "title": "Anthropic's new models hand some requests to older ones",
+  "friendlyTitle": "New Claude models pass some requests down",
+  "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday. Safeguards cover biology, cybersecurity, cryptography, and pretraining of language models. Anthropic said everyday coding and ordinary machine learning are outside that research limit. In most covered cases, the safeguard sends the request to an earlier model. Anthropic said it held back the general release of Opus 5.6 to strengthen some of those protections. It said the filters are strict on purpose and may block useful work. It plans to narrow them as it cuts false alarms.",
+  "friendlySummary": "Anthropic released two new Claude models. Some requests about biology, cyber, cryptography, and language-model training are sent to an older model. Ordinary coding is not in that limit. Anthropic delayed the wide release of the larger model to tighten the filters. It says useful work may be blocked at first.",
+  "whyItMatters": "Users lose a direct answer from the new model on those requests. A Friday Anthropic post said the pretraining limit does not bind the company's own internal models. Monday's launch page does not say that exemption has ended. Anthropic has not said how often a real request will be redirected.",
+  "friendlyWhyItMatters": "Users do not get the new model for those requests. Anthropic's own internal models were exempted on Friday. Monday's page does not say that changed.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-22"
+  }
+}

@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-20T20:11:20Z",
+  "generatedAtUtc": "2026-12-21T20:08:07Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-22",
+      "slug": "2026-12-22",
+      "status": "published",
+      "publicationDateUtc": "2026-12-21T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "New York signed two AI disclosure laws",
+      "friendlyHeader": "New York signed AI disclosure laws",
+      "summary": "Governor Kathy Hochul signed laws that require a public summary of AI training data and a mark on AI-made images. A Senate chip bill would also reach Chinese firms' chips abroad. The House has not passed it. The largest labs spent the day deciding who may use the strongest models.",
+      "friendlySummary": "New York now wants a training summary and a mark on AI images. A US chip bill would go further. It is not law yet. The big labs are also choosing who gets their strongest models.",
+      "itemCount": 13,
+      "href": "issues/2026-12-22.html",
+      "dataUrl": "data/daily-publications/2026-12-22.json"
+    },
     {
       "id": "daily-publication_2026-12-21",
       "slug": "2026-12-21",

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-22_12_enclave-runs-a-coding-agent-behind-a-network-allowlist_6115baa9",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/eclipse-enclave/enclave",
+  "canonicalUrl": "https://github.com/eclipse-enclave/enclave",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-21T20:08:06Z",
+  "createdAtUtc": "2026-12-21T20:08:06Z",
+  "updatedAtUtc": "2026-12-21T20:08:06Z",
+  "title": "Enclave runs a coding agent behind a network allowlist",
+  "friendlyTitle": "Enclave keeps a coding agent on an allowlist",
+  "summary": "Eclipse Enclave runs Claude Code, Codex, Copilot, OpenCode, or Pi in a container for one session. The agent sees the project and any extra folders you mount. Other files on the computer stay out. Traffic goes through a gateway that allows only listed domains and records what it blocks. Secrets the gateway inserts are shown to the agent as placeholders. The usual backend is Docker or Podman, which share the computer's kernel. A separate-kernel option is described as experimental. Enclave refuses to run as root, and it refuses to mount your home directory.",
+  "friendlySummary": "Enclave runs a coding agent in a container. It can see the project you choose. Its network traffic must pass an allowlist. The usual setup shares the computer's kernel.",
+  "whyItMatters": "You can let an agent work without opening the whole computer or the whole network. A container is a weaker wall than a separate kernel. You still have to choose the allowlist.",
+  "friendlyWhyItMatters": "You can limit what the agent sees and where it connects. A container is not as strong as a separate machine. You still pick the list.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-22"
+  }
+}

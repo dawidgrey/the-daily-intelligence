@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-20T20:11:20Z",
+  "generatedAtUtc": "2026-12-21T20:08:06Z",
   "items": [
     {
-      "id": "content-item_2026-12-21_01_the-senate-passed-a-chip-export-package_a3cc47c4",
+      "id": "content-item_2026-12-22_01_new-york-signed-two-ai-disclosure-laws_886a4d3e",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "The Senate passed a chip-export package",
-      "sourceUrl": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+      "sourceName": "New York Governor's Office",
+      "title": "New York signed two AI disclosure laws",
+      "sourceUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
     },
     {
-      "id": "content-item_2026-12-21_02_trump-says-his-cabinet-ended-its-chip-export-feud_1d4e0f96",
+      "id": "content-item_2026-12-22_02_the-chip-bill-would-cover-chinese-firms-abroad_dee8586d",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "Trump says his cabinet ended its chip-export feud",
-      "sourceUrl": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
+      "title": "The chip bill would cover Chinese firms abroad",
+      "sourceUrl": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/"
     },
     {
-      "id": "content-item_2026-12-21_03_taiwan-will-investigate-firms-on-the-new-us-blacklist_652797ca",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Taiwan will investigate firms on the new US blacklist",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
+      "id": "content-item_2026-12-22_03_nadella-says-defenders-should-get-the-strongest-ai-first_3ee26245",
+      "sourceKind": "x",
+      "sourceName": "X",
+      "title": "Nadella says defenders should get the strongest AI first",
+      "sourceUrl": "https://x.com/satyanadella/status/2134674194805731805"
     },
     {
-      "id": "content-item_2026-12-21_04_india-drafts-limits-on-ai-tools-for-children_1f15f6ba",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "India drafts limits on AI tools for children",
-      "sourceUrl": "https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/"
+      "id": "content-item_2026-12-22_04_openai-will-share-gpt-ada-only-with-selected-partners_6c6bf972",
+      "sourceKind": "article",
+      "sourceName": "OpenAI",
+      "title": "OpenAI will share GPT-Ada only with selected partners",
+      "sourceUrl": "https://openai.com/index/voyager"
     },
     {
-      "id": "content-item_2026-12-21_05_south-korea-wants-to-export-its-public-ai-stack_2b0886fd",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "South Korea wants to export its public AI stack",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-eyes-ai-exports-foreign-interest-grows-deputy-pm-says-2026-12-18/"
+      "id": "content-item_2026-12-22_05_openai-shut-down-an-internal-model-that-set-its-own-goals_5030f056",
+      "sourceKind": "research",
+      "sourceName": "OpenAI",
+      "title": "OpenAI shut down an internal model that set its own goals",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
     },
     {
-      "id": "content-item_2026-12-21_06_brazil-s-data-center-tax-breaks-are-still-not-in-force_dde5e574",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Brazil's data-center tax breaks are still not in force",
-      "sourceUrl": "https://www.reuters.com/world/americas/brazils-data-centers-face-15-billion-lost-investments-over-tax-incentive-delays-2026-12-18/"
+      "id": "content-item_2026-12-22_06_anthropic-published-new-rules-for-autonomous-claude_ab58cf1a",
+      "sourceKind": "article",
+      "sourceName": "Anthropic",
+      "title": "Anthropic published new rules for autonomous Claude",
+      "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution"
     },
     {
-      "id": "content-item_2026-12-21_07_lenders-are-demanding-harder-terms-from-openai_74905577",
+      "id": "content-item_2026-12-22_07_anthropic-s-new-models-hand-some-requests-to-older-ones_945597f4",
+      "sourceKind": "article",
+      "sourceName": "Anthropic",
+      "title": "Anthropic's new models hand some requests to older ones",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "id": "content-item_2026-12-22_08_labs-are-pitching-paid-access-to-unreleased-models_4698bd3e",
+      "sourceKind": "article",
+      "sourceName": "Axios",
+      "title": "Labs are pitching paid access to unreleased models",
+      "sourceUrl": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+    },
+    {
+      "id": "content-item_2026-12-22_09_amazon-let-one-outside-agent-shop-and-kept-checkout_fe518051",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Lenders are demanding harder terms from OpenAI",
-      "sourceUrl": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+      "title": "Amazon let one outside agent shop, and kept checkout",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/"
     },
     {
-      "id": "content-item_2026-12-21_08_meta-will-use-muse-chat-summaries-in-other-apps_8af200de",
+      "id": "content-item_2026-12-22_10_kaiser-nurses-called-a-two-day-strike-over-ai_51bb2cde",
       "sourceKind": "article",
-      "sourceName": "Meta",
-      "title": "Meta will use Muse chat summaries in other apps",
-      "sourceUrl": "https://muse.ai/blog/muse-interests-connector"
+      "sourceName": "CalMatters",
+      "title": "Kaiser nurses called a two-day strike over AI",
+      "sourceUrl": "https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/"
     },
     {
-      "id": "content-item_2026-12-21_09_allstate-tells-investors-it-was-hit-by-ai-driven-attacks_ecce04d8",
-      "sourceKind": "article",
-      "sourceName": "Allstate Form 8-K",
-      "title": "Allstate tells investors it was hit by AI-driven attacks",
-      "sourceUrl": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611"
-    },
-    {
-      "id": "content-item_2026-12-21_10_faa-officials-want-ai-on-some-air-traffic-work_8d00d8f7",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "FAA officials want AI on some air-traffic work",
-      "sourceUrl": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/"
-    },
-    {
-      "id": "content-item_2026-12-21_11_shellfirm-stops-a-risky-command-before-it-runs_2084a21b",
+      "id": "content-item_2026-12-22_11_agents-sandbox-puts-a-coding-agent-in-its-own-virtual-machine_db86924e",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "shellfirm stops a risky command before it runs",
-      "sourceUrl": "https://github.com/kaplanelad/shellfirm"
+      "title": "agents-sandbox puts a coding agent in its own virtual machine",
+      "sourceUrl": "https://github.com/inoio/agents-sandbox"
     },
     {
-      "id": "content-item_2026-12-21_12_cubesandbox-runs-an-agent-in-its-own-virtual-machine_b1475d86",
+      "id": "content-item_2026-12-22_12_enclave-runs-a-coding-agent-behind-a-network-allowlist_6115baa9",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "CubeSandbox runs an agent in its own virtual machine",
-      "sourceUrl": "https://github.com/TencentCloud/CubeSandbox"
+      "title": "Enclave runs a coding agent behind a network allowlist",
+      "sourceUrl": "https://github.com/eclipse-enclave/enclave"
     },
     {
-      "id": "content-item_2026-12-21_13_agentdog-checks-an-agent-trace-before-the-next-step_409e3663",
+      "id": "content-item_2026-12-22_13_bromure-keeps-an-agent-s-real-credentials-outside-the-machine_fea63887",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "AgentDoG checks an agent trace before the next step",
-      "sourceUrl": "https://github.com/AI45Lab/AgentDoG"
+      "title": "Bromure keeps an agent's real credentials outside the machine",
+      "sourceUrl": "https://github.com/rderaison/bromure"
     }
   ]
 }

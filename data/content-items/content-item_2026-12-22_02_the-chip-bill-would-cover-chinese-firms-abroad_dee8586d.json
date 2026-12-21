@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-22_02_the-chip-bill-would-cover-chinese-firms-abroad_dee8586d",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+  "canonicalUrl": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-21T20:08:06Z",
+  "createdAtUtc": "2026-12-21T20:08:06Z",
+  "updatedAtUtc": "2026-12-21T20:08:06Z",
+  "title": "The chip bill would cover Chinese firms abroad",
+  "friendlyTitle": "The chip bill would reach firms abroad",
+  "summary": "The US Senate passed an export-control bill on Sunday. Reuters says it would make Washington reject licenses for the most powerful AI chips when the buyer operates in China. The bill does not name chip models. Reuters says the thresholds would cover Nvidia's B200 and B300 and comparable AMD chips. Overseas units of firms on a Pentagon list, including Alibaba, Tencent, Baidu, and Huawei, would be blocked from those chips. For other Chinese firms abroad, the default would be to refuse the license. A sale could still be approved. The House has not passed the bill.",
+  "friendlySummary": "The Senate passed a bill to block the strongest AI chips for companies operating in China. Foreign units of Alibaba, Tencent, Baidu, and Huawei would be included. The bill does not name chip models. The House has not passed it.",
+  "whyItMatters": "Chinese technology groups would lose a route to advanced chips through foreign units, if the bill becomes law. Nvidia and AMD would lose some export sales they can still seek. Sales of the H200 to China could still be approved, with shipment limits and advance notice to Congress. Extra limits on remote access depend on thresholds the Commerce Department has not set. The House has not voted. The president has not signed the bill.",
+  "friendlyWhyItMatters": "Those firms would lose an overseas path to the chips, if the bill becomes law. Some chips could still be approved. The House has not voted.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-22"
+  }
+}

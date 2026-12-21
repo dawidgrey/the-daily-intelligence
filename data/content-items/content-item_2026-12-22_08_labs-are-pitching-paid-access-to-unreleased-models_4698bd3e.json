@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-22_08_labs-are-pitching-paid-access-to-unreleased-models_4698bd3e",
+  "sourceKind": "article",
+  "sourceName": "Axios",
+  "sourceUrl": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+  "canonicalUrl": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-21T20:08:06Z",
+  "createdAtUtc": "2026-12-21T20:08:06Z",
+  "updatedAtUtc": "2026-12-21T20:08:06Z",
+  "title": "Labs are pitching paid access to unreleased models",
+  "friendlyTitle": "Labs pitched access to unreleased models",
+  "summary": "Axios reported that OpenAI and Anthropic have offered partners paid access to frontier models that are not publicly released. Sources told Axios that some talks involved sums in the hundreds of millions of dollars. The same sources said the terms differ by partner and by use. Axios said one person pitched by OpenAI heard that rivals could pay for access if that person declined. OpenAI told Axios that its commitment to broadly available AI has not changed. Axios did not report a signed contract.",
+  "friendlySummary": "Axios says OpenAI and Anthropic have offered to sell access to models the public cannot use. Some talks involved very large sums. The terms differ by customer. No signed deal was reported.",
+  "whyItMatters": "The labs would decide who can buy capability the public cannot. A customer who refuses could fall behind a rival that pays, if that pitch was real. Axios is relying on unnamed sources. No completed deal was disclosed.",
+  "friendlyWhyItMatters": "The labs would choose who can buy the strongest models. The report comes from unnamed sources. A deal may never be signed.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-22"
+  }
+}
