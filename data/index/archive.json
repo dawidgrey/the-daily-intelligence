@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-21T20:08:07Z",
+  "generatedAtUtc": "2026-12-22T20:08:31Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2026-12-23",
+      "slug": "2026-12-23",
+      "status": "published",
+      "publicationDateUtc": "2026-12-22T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "Japan plans to police foreign use of its computers",
+      "friendlyHeader": "Japan wants a say over foreign use of its computers",
+      "summary": "Japan wants a law next year on overseas use of computing power in its data centres. Reuters says Congress has now passed a US chip-export bill that would pressure the Netherlands and Japan. The European Commission says it is ready to protect its interests. These reports do not say the US president has signed the bill.",
+      "friendlySummary": "Japan plans a law on overseas use of its data-centre computers. A US chip-export bill has now passed Congress. Europe says it may hit back. These reports do not say the US president has signed it.",
+      "itemCount": 13,
+      "href": "issues/2026-12-23.html",
+      "dataUrl": "data/daily-publications/2026-12-23.json"
+    },
     {
       "id": "daily-publication_2026-12-22",
       "slug": "2026-12-22",

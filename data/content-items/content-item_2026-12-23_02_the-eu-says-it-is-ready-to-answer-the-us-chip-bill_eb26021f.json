@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_02_the-eu-says-it-is-ready-to-answer-the-us-chip-bill_eb26021f",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
+  "canonicalUrl": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "The EU says it is ready to answer the US chip bill",
+  "friendlyTitle": "Europe says it may answer the US chip bill",
+  "summary": "The European Commission said on Tuesday it is ready to protect EU interests after Congress passed the MATCH Act. Spokesman Olof Gill said EU officials will talk with the US administration and Congress. Trade commissioner Maros Sefcovic is expected in Washington in January. Reuters says the bill would push the Netherlands and Japan to tighten export controls or face US limits on their chipmaking tools, including ASML's immersion DUV machines. The Dutch government has called the legislation unnecessary and ill-advised. The Commission did not name the steps it would take.",
+  "friendlySummary": "The EU says it is ready to defend its interests after Congress passed a chip-export bill. The bill would pressure the Netherlands and Japan to tighten their own controls. Europe has not said what it will do.",
+  "whyItMatters": "Dutch and Japanese tool makers could lose US market access if their governments do not tighten controls. China would face a tighter ring around chip equipment if those allies comply. The Commission has not said what it will do. This report does not say the US president has signed the bill.",
+  "friendlyWhyItMatters": "Dutch and Japanese tool makers could lose US sales if their governments do not tighten controls. This report does not say the US president has signed the bill.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}

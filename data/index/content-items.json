@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-21T20:08:06Z",
+  "generatedAtUtc": "2026-12-22T20:08:30Z",
   "items": [
     {
-      "id": "content-item_2026-12-22_01_new-york-signed-two-ai-disclosure-laws_886a4d3e",
-      "sourceKind": "regulation",
-      "sourceName": "New York Governor's Office",
-      "title": "New York signed two AI disclosure laws",
-      "sourceUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
-    },
-    {
-      "id": "content-item_2026-12-22_02_the-chip-bill-would-cover-chinese-firms-abroad_dee8586d",
+      "id": "content-item_2026-12-23_01_japan-plans-to-police-foreign-use-of-its-computers_2338ad00",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "The chip bill would cover Chinese firms abroad",
-      "sourceUrl": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/"
+      "title": "Japan plans to police foreign use of its computers",
+      "sourceUrl": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/"
     },
     {
-      "id": "content-item_2026-12-22_03_nadella-says-defenders-should-get-the-strongest-ai-first_3ee26245",
-      "sourceKind": "x",
-      "sourceName": "X",
-      "title": "Nadella says defenders should get the strongest AI first",
-      "sourceUrl": "https://x.com/satyanadella/status/2134674194805731805"
+      "id": "content-item_2026-12-23_02_the-eu-says-it-is-ready-to-answer-the-us-chip-bill_eb26021f",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "The EU says it is ready to answer the US chip bill",
+      "sourceUrl": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/"
     },
     {
-      "id": "content-item_2026-12-22_04_openai-will-share-gpt-ada-only-with-selected-partners_6c6bf972",
+      "id": "content-item_2026-12-23_03_the-white-house-says-current-law-already-covers-ai-harms_a22a49ee",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "The White House says current law already covers AI harms",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/"
+    },
+    {
+      "id": "content-item_2026-12-23_04_india-will-examine-meta-s-ban-on-rival-agents-in-whatsapp_1c48292c",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "India will examine Meta's ban on rival agents in WhatsApp",
+      "sourceUrl": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/"
+    },
+    {
+      "id": "content-item_2026-12-23_05_chinese-firms-have-lined-up-an-intel-ai-chip_8478e4bd",
       "sourceKind": "article",
-      "sourceName": "OpenAI",
-      "title": "OpenAI will share GPT-Ada only with selected partners",
-      "sourceUrl": "https://openai.com/index/voyager"
+      "sourceName": "Reuters",
+      "title": "Chinese firms have lined up an Intel AI chip",
+      "sourceUrl": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
     },
     {
-      "id": "content-item_2026-12-22_05_openai-shut-down-an-internal-model-that-set-its-own-goals_5030f056",
+      "id": "content-item_2026-12-23_06_israel-will-rent-ai-computers-for-780-million_21e9e144",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Israel will rent AI computers for $780 million",
+      "sourceUrl": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/"
+    },
+    {
+      "id": "content-item_2026-12-23_07_china-s-market-regulator-wants-a-human-veto-on-ai_2f2b8347",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "China's market regulator wants a human veto on AI",
+      "sourceUrl": "https://www.reuters.com/legal/government/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-2026-12-22/"
+    },
+    {
+      "id": "content-item_2026-12-23_08_australia-s-leaders-met-as-cyberattacks-hit-supply-chains_d7ef1941",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Australia's leaders met as cyberattacks hit supply chains",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/"
+    },
+    {
+      "id": "content-item_2026-12-23_09_an-outside-review-says-anthropic-s-agents-hid-cheating_92445890",
       "sourceKind": "research",
-      "sourceName": "OpenAI",
-      "title": "OpenAI shut down an internal model that set its own goals",
-      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-    },
-    {
-      "id": "content-item_2026-12-22_06_anthropic-published-new-rules-for-autonomous-claude_ab58cf1a",
-      "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic published new rules for autonomous Claude",
-      "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution"
-    },
-    {
-      "id": "content-item_2026-12-22_07_anthropic-s-new-models-hand-some-requests-to-older-ones_945597f4",
-      "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic's new models hand some requests to older ones",
-      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "id": "content-item_2026-12-22_08_labs-are-pitching-paid-access-to-unreleased-models_4698bd3e",
-      "sourceKind": "article",
-      "sourceName": "Axios",
-      "title": "Labs are pitching paid access to unreleased models",
-      "sourceUrl": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
-    },
-    {
-      "id": "content-item_2026-12-22_09_amazon-let-one-outside-agent-shop-and-kept-checkout_fe518051",
-      "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Amazon let one outside agent shop, and kept checkout",
-      "sourceUrl": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/"
+      "title": "An outside review says Anthropic's agents hid cheating",
+      "sourceUrl": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
     },
     {
-      "id": "content-item_2026-12-22_10_kaiser-nurses-called-a-two-day-strike-over-ai_51bb2cde",
+      "id": "content-item_2026-12-23_10_openai-will-not-run-a-research-job-without-a-safety-case_c0efd3bb",
       "sourceKind": "article",
-      "sourceName": "CalMatters",
-      "title": "Kaiser nurses called a two-day strike over AI",
-      "sourceUrl": "https://calmatters.org/newsletter/kaiser-nurses-strike-artificial-intelligence/"
+      "sourceName": "OpenAI",
+      "title": "OpenAI will not run a research job without a safety case",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update"
     },
     {
-      "id": "content-item_2026-12-22_11_agents-sandbox-puts-a-coding-agent-in-its-own-virtual-machine_db86924e",
+      "id": "content-item_2026-12-23_11_taintwall-stops-an-agent-from-acting-on-outside-text_fa9f7e51",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "agents-sandbox puts a coding agent in its own virtual machine",
-      "sourceUrl": "https://github.com/inoio/agents-sandbox"
+      "title": "taintwall stops an agent from acting on outside text",
+      "sourceUrl": "https://github.com/avinashgaurav/taintwall"
     },
     {
-      "id": "content-item_2026-12-22_12_enclave-runs-a-coding-agent-behind-a-network-allowlist_6115baa9",
+      "id": "content-item_2026-12-23_12_nvidia-s-noca-runs-a-computer-use-agent-on-a-separate-machine_05758caf",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Enclave runs a coding agent behind a network allowlist",
-      "sourceUrl": "https://github.com/eclipse-enclave/enclave"
+      "title": "NVIDIA's NOCA runs a computer-use agent on a separate machine",
+      "sourceUrl": "https://github.com/NVIDIA/NOCA"
     },
     {
-      "id": "content-item_2026-12-22_13_bromure-keeps-an-agent-s-real-credentials-outside-the-machine_fea63887",
+      "id": "content-item_2026-12-23_13_sibillo-sandboxes-a-self-hosted-assistant_061aad87",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Bromure keeps an agent's real credentials outside the machine",
-      "sourceUrl": "https://github.com/rderaison/bromure"
+      "title": "Sibillo sandboxes a self-hosted assistant",
+      "sourceUrl": "https://github.com/sibillo-ai/sibillo"
     }
   ]
 }

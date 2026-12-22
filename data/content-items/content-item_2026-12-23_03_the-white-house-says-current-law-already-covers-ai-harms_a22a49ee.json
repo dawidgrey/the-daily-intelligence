@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_03_the-white-house-says-current-law-already-covers-ai-harms_a22a49ee",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+  "canonicalUrl": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "The White House says current law already covers AI harms",
+  "friendlyTitle": "The White House says old laws already cover AI",
+  "summary": "A White House AI task force said on Tuesday that existing US law already protects Americans from AI harms. Reuters is reporting a White House post, not the full memo. The post said AI developers are responsible for harms caused by their products. It said current authorities cover model use, data-centre operations, and cybercrime. It also said agencies should consider updating old rules or writing new ones, especially to protect young people. The post used the administration's phrase \"super intelligence.\"",
+  "friendlySummary": "A White House task force said current US law already covers AI harms. It said developers are responsible for damage from their products. Agencies may still update old rules, especially for young people.",
+  "whyItMatters": "Companies stay under today's consumer, safety, and cyber laws instead of a new AI statute. People who wanted a dedicated AI law do not get one from this memo. Agencies could still rewrite old rules. Reuters does not quote the memo in full.",
+  "friendlyWhyItMatters": "There is no new AI law in this step. Reuters is describing a White House post, not the full memo.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}

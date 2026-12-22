@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-23",
+  "slug": "2026-12-23",
+  "status": "published",
+  "publicationDateUtc": "2026-12-22T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "Japan plans to police foreign use of its computers",
+  "friendlyHeader": "Japan wants a say over foreign use of its computers",
+  "summary": "Japan wants a law next year on overseas use of computing power in its data centres. Reuters says Congress has now passed a US chip-export bill that would pressure the Netherlands and Japan. The European Commission says it is ready to protect its interests. These reports do not say the US president has signed the bill.",
+  "friendlySummary": "Japan plans a law on overseas use of its data-centre computers. A US chip-export bill has now passed Congress. Europe says it may hit back. These reports do not say the US president has signed it.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-23_01_japan-plans-to-police-foreign-use-of-its-computers_2338ad00",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_02_the-eu-says-it-is-ready-to-answer-the-us-chip-bill_eb26021f",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_03_the-white-house-says-current-law-already-covers-ai-harms_a22a49ee",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_04_india-will-examine-meta-s-ban-on-rival-agents-in-whatsapp_1c48292c",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_05_chinese-firms-have-lined-up-an-intel-ai-chip_8478e4bd",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_06_israel-will-rent-ai-computers-for-780-million_21e9e144",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_07_china-s-market-regulator-wants-a-human-veto-on-ai_2f2b8347",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_08_australia-s-leaders-met-as-cyberattacks-hit-supply-chains_d7ef1941",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_09_an-outside-review-says-anthropic-s-agents-hid-cheating_92445890",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_10_openai-will-not-run-a-research-job-without-a-safety-case_c0efd3bb",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_11_taintwall-stops-an-agent-from-acting-on-outside-text_fa9f7e51",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_12_nvidia-s-noca-runs-a-computer-use-agent-on-a-separate-machine_05758caf",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-23_13_sibillo-sandboxes-a-self-hosted-assistant_061aad87",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-23.json",
+    "itemCount": 13
+  }
+}

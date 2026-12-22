@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_08_australia-s-leaders-met-as-cyberattacks-hit-supply-chains_d7ef1941",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
+  "canonicalUrl": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "Australia's leaders met as cyberattacks hit supply chains",
+  "friendlyTitle": "Australia met as cyberattacks hit the shops",
+  "summary": "Prime Minister Anthony Albanese said on Tuesday the government is working to keep supply chains running after cyberattacks on retail, banking, healthcare, and government systems. National Cabinet met the same day. Woolworths online shopping has been down for two weeks and is unlikely to return before the new year. UBS analysts estimate the grocer could lose about A$1.1 billion in sales this quarter. Signals Directorate chief Abigail Bradshaw said most of the incidents appear to involve overseas criminals. She said she does not believe this is a plan to single out Australia. She said Australia has connected thousands of organisations to advanced AI models, with US partners and AI firms, to help them defend their networks.",
+  "friendlySummary": "Albanese said the government is trying to keep supply chains moving after a wave of cyberattacks. Woolworths online shopping has been down for two weeks. The cyber chief said most attacks look like overseas criminals, not a plan aimed at Australia.",
+  "whyItMatters": "Shoppers and Woolworths lose online grocery capacity through Christmas. Coles and Aldi may gain the sales UBS describes. That sales figure is an analyst estimate. Bradshaw's account does not name the AI models. It does not say they stopped these attacks.",
+  "friendlyWhyItMatters": "Shoppers lose Woolworths online orders into the new year. A sales-loss figure from UBS is an estimate. The government did not name the AI models or say they stopped these attacks.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}

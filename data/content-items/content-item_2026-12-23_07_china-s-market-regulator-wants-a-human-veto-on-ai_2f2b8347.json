@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_07_china-s-market-regulator-wants-a-human-veto-on-ai_2f2b8347",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/government/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-2026-12-22/",
+  "canonicalUrl": "https://www.reuters.com/legal/government/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-2026-12-22/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "China's market regulator wants a human veto on AI",
+  "friendlyTitle": "China wants a person who can stop market AI",
+  "summary": "China's securities regulator wants tighter checks on AI in the markets, the China Securities Journal reported. Liu Tiebin, a technology-supervision official at the China Securities Regulatory Commission, spoke at an industry conference. He said a security review should come before an AI agent is deployed or upgraded in core operations. He said people should keep a veto over AI decisions, and that standards holding humans accountable should not be weakened. He also called for a crackdown on illegal AI stock tips and false information. The report is of a speech. It is not a published rule.",
+  "friendlySummary": "A Chinese markets official said AI agents in core market systems should pass a security review. He said people should be able to veto AI decisions. He also wants a crackdown on fake AI stock tips. This was a conference speech, not a new rule.",
+  "whyItMatters": "Firms that want AI agents in trading and market systems would need a human who can stop them, if regulators turn the speech into a rule. Investors would keep a person between a model and a market decision. That rule has not been issued.",
+  "friendlyWhyItMatters": "Firms could lose the right to let an agent act alone in core market work. No rule has been issued yet.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}

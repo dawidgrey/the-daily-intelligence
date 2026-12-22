@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_11_taintwall-stops-an-agent-from-acting-on-outside-text_fa9f7e51",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/avinashgaurav/taintwall",
+  "canonicalUrl": "https://github.com/avinashgaurav/taintwall",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "taintwall stops an agent from acting on outside text",
+  "friendlyTitle": "taintwall makes risky agent actions wait",
+  "summary": "taintwall sits between an agent and its tools. After the agent reads an email, a web page, or a ticket, a risky tool call waits for a person. The approval is tied to a hash of that exact call. The project says version 0.2 is MIT-licensed and needs Node 20 or later. On a scripted AgentDojo test, the attacker's action ran 609 of 609 times with no defense and 0 of 609 times with taintwall. With nobody approving, 57 of 97 tasks could not finish. A test with a real model is still to come. GitHub listed 0 stars.",
+  "friendlySummary": "taintwall sits between an agent and its tools. After the agent reads outside text, a risky action waits for a person. In a scripted test, attacks that always worked were stopped. With no one to approve, many tasks could not finish.",
+  "whyItMatters": "A developer can make send, write, and other lasting actions wait after untrusted text. The model can still be fooled. It cannot complete those actions alone. The guard does not judge attacks by itself. A tool marked as a plain read will still run if it can secretly send data.",
+  "friendlyWhyItMatters": "You can stop an agent from sending or changing things on its own after it reads an email or a page. The wait is the protection, not a detector. A tool you mark as safe will still run.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}

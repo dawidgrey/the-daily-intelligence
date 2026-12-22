@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_12_nvidia-s-noca-runs-a-computer-use-agent-on-a-separate-machine_05758caf",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/NVIDIA/NOCA",
+  "canonicalUrl": "https://github.com/NVIDIA/NOCA",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "NVIDIA's NOCA runs a computer-use agent on a separate machine",
+  "friendlyTitle": "NOCA runs a computer-use agent off to the side",
+  "summary": "NVIDIA Open Computer Agent is a research toolkit for desktop, browser, and terminal tasks. The agent runs in an OpenShell sandbox. The computer it controls is a separate machine. The command-line tool keeps model-provider credentials out of the sandbox. Tool approvals can be turned on so a person can inspect actions. The license is Apache 2.0. GitHub listed 8,256 stars. NVIDIA calls the project experimental.",
+  "friendlySummary": "NVIDIA's NOCA runs an agent in a sandbox and points it at a separate computer. Login keys for the model stay outside the sandbox. A person can be asked to approve tools. NVIDIA calls it experimental.",
+  "whyItMatters": "A lab can study an agent that clicks, browses, and types without putting that agent on the operator's own machine. The operator can require approval before a tool runs. The target machine is still controlled through the user's session. Results depend on the model and the setup.",
+  "friendlyWhyItMatters": "A lab can test an agent that uses a desktop without putting it on the operator's own machine. The machine it controls can still be changed. Results depend on the model.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}

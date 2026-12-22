@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-23_06_israel-will-rent-ai-computers-for-780-million_21e9e144",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/",
+  "canonicalUrl": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-22T20:08:30Z",
+  "createdAtUtc": "2026-12-22T20:08:30Z",
+  "updatedAtUtc": "2026-12-22T20:08:30Z",
+  "title": "Israel will rent AI computers for $780 million",
+  "friendlyTitle": "Israel will rent AI computers",
+  "summary": "Israel signed a six-year deal worth 2.6 billion shekels, about $780 million, with Nebius. The cloud firm will supply AI infrastructure and computing power. Israel's National AI Directorate and the Finance Ministry said the first Nvidia chips are expected in November 2027. They will be offered to universities, the public sector, and industry. The state does not buy the chips or build the sites.",
+  "friendlySummary": "Israel signed a six-year, $780 million deal with Nebius for AI computing. The first Nvidia chips are expected in November 2027. Universities, government, and industry can use them. Israel is not buying the chips itself.",
+  "whyItMatters": "Israeli researchers and firms gain a state-backed route to Nvidia computers they do not have to own. Nebius gains a government customer. The chips are not due until November 2027. The announcement does not say how access will be divided.",
+  "friendlyWhyItMatters": "Israeli users gain rented access. Nebius gains the contract. The announcement does not say who gets how much.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-23"
+  }
+}
