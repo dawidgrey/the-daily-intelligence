@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-22T20:08:47Z",
+  "generatedAtUtc": "2026-12-23T20:06:37Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-24",
+      "slug": "2026-12-24",
+      "status": "published",
+      "publicationDateUtc": "2026-12-23T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "China weighs a rare-earth answer to the US chip bill",
+      "friendlyHeader": "China may cut rare earths over a US chip bill",
+      "summary": "China is considering wider rare-earth export limits if the US chip-export bill becomes law. One option under discussion is an outright ban. President Trump has until 1 January to sign the bill, veto it, or let it become law without his signature. Reuters could not determine whether Beijing has chosen a measure.",
+      "friendlySummary": "China is looking at tighter rare-earth exports if a US chip bill becomes law. A full ban is one option. Trump has until 1 January to sign, veto, or do nothing. Beijing has not chosen a step yet.",
+      "itemCount": 13,
+      "href": "issues/2026-12-24.html",
+      "dataUrl": "data/daily-publications/2026-12-24.json"
+    },
     {
       "id": "daily-publication_2026-12-23",
       "slug": "2026-12-23",

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-24_05_a-dutch-court-will-rule-on-meta-s-smart-glasses_de26e91c",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/asia-pacific/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-2026-12-23/",
+  "canonicalUrl": "https://www.reuters.com/world/asia-pacific/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-2026-12-23/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-23T20:06:36Z",
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "title": "A Dutch court will rule on Meta's smart glasses",
+  "friendlyTitle": "A Dutch court will rule on Meta's glasses",
+  "summary": "An Amsterdam court is set to rule on 24 December on a bid to stop Meta selling its camera glasses in the Netherlands. Digital rights groups say the glasses make secret filming too easy. They want sales halted until the glasses cannot record people without permission. Meta says a light shows when the glasses are recording, and that the wearer is responsible for misuse. EssilorLuxottica, Meta's eyewear partner, called a ban disproportionate.",
+  "friendlySummary": "An Amsterdam court is due to decide whether Meta can keep selling its camera glasses in the Netherlands. Rights groups want sales stopped until the glasses cannot film people without permission. Meta says a light shows when they record.",
+  "whyItMatters": "Meta could lose sales in one European market if the court stops them. People in public places would gain a court-ordered limit on those glasses. No order has been made. Dutch and German privacy watchdogs have said getting permission from everyone in a public place is nearly impossible. Reuters says it is not clear that rival glasses from Alibaba or Xiaomi are even sold in the Netherlands.",
+  "friendlyWhyItMatters": "Meta could lose that market if the court agrees. No order has been made. Getting permission from everyone in public is a hard test.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-24"
+  }
+}

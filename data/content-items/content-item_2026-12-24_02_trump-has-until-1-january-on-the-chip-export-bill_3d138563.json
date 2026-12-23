@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-24_02_trump-has-until-1-january-on-the-chip-export-bill_3d138563",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+  "canonicalUrl": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-23T20:06:36Z",
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "title": "Trump has until 1 January on the chip-export bill",
+  "friendlyTitle": "Trump has until 1 January on the chip bill",
+  "summary": "Congress sent President Trump the chip-export bill on 21 December. His deadline to sign or veto it is 1 January. If he does nothing by then, the bill becomes law without his signature. Reuters says the Senate is holding short sessions, so a pocket veto is not available. Reuters also says the Wall Street Journal reported that Trump criticised the bill and said the US should sell China chips that are not the most advanced.",
+  "friendlySummary": "Trump must sign or veto the chip-export bill by 1 January. If he does nothing, it becomes law. Reuters says a newspaper reported that he criticised the bill.",
+  "whyItMatters": "Congress would gain more say over AI-chip exports if the bill becomes law. Nvidia and allied tool makers would face tighter tracking and pressure on China sales. A veto can still be overridden by a two-thirds vote in both chambers. Both chambers passed the bill unanimously. If Congress does not override before 3 January, the bill dies and would have to start again.",
+  "friendlyWhyItMatters": "Congress would get more control of AI-chip exports if the bill stands. A veto can still be beaten. If that vote does not happen before 3 January, the bill dies.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-24"
+  }
+}

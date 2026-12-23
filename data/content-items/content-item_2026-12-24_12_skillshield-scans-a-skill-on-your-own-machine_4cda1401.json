@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-24_12_skillshield-scans-a-skill-on-your-own-machine_4cda1401",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/skillshield-hq/skillshield",
+  "canonicalUrl": "https://github.com/skillshield-hq/skillshield",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-23T20:06:36Z",
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "title": "SkillShield scans a skill on your own machine",
+  "friendlyTitle": "SkillShield checks a skill on your machine",
+  "summary": "SkillShield is a local scanner for agent skills and saved MCP tool listings. It looks for known prompt-injection, data-theft and malicious-payload patterns. The README says it has 45 rules, runs on Python 3.10 or later, and is MIT-licensed. A scan of a local file does not use the network. A scan exits with an error when a file is rated high or critical, so it can fail a build. GitHub listed 491 stars. The pre-commit example in the README uses version 1.5.0.",
+  "friendlySummary": "SkillShield scans a skill file for known injection and data-theft patterns. A local scan stays on your machine. It can fail a build on a high or critical hit. GitHub listed 491 stars.",
+  "whyItMatters": "Someone can check a skill file before an agent reads it, without sending that file out. The tool matches known patterns. It does not judge what a skill will do in use. A skill written to evade those patterns can pass.",
+  "friendlyWhyItMatters": "You can look at a skill before an agent reads it. It only catches known patterns. A skill written to dodge those patterns can still pass.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-24"
+  }
+}

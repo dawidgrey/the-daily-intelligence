@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-22T20:08:47Z",
+  "generatedAtUtc": "2026-12-23T20:06:36Z",
   "items": [
     {
-      "id": "content-item_2026-12-23_01_japan-plans-to-police-foreign-use-of-its-computers_2338ad00",
+      "id": "content-item_2026-12-24_01_china-weighs-a-rare-earth-answer-to-the-us-chip-bill_d8ee733f",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "Japan plans to police foreign use of its computers",
-      "sourceUrl": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/"
+      "title": "China weighs a rare-earth answer to the US chip bill",
+      "sourceUrl": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
     },
     {
-      "id": "content-item_2026-12-23_02_the-eu-says-it-is-ready-to-answer-the-us-chip-bill_eb26021f",
+      "id": "content-item_2026-12-24_02_trump-has-until-1-january-on-the-chip-export-bill_3d138563",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "The EU says it is ready to answer the US chip bill",
-      "sourceUrl": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/"
+      "title": "Trump has until 1 January on the chip-export bill",
+      "sourceUrl": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
     },
     {
-      "id": "content-item_2026-12-23_03_the-white-house-says-current-law-already-covers-ai-harms_a22a49ee",
+      "id": "content-item_2026-12-24_03_portugal-puts-its-cyber-office-on-alert_f9fd3cde",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "The White House says current law already covers AI harms",
-      "sourceUrl": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/"
+      "title": "Portugal puts its cyber office on alert",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/"
     },
     {
-      "id": "content-item_2026-12-23_04_india-will-examine-meta-s-ban-on-rival-agents-in-whatsapp_1c48292c",
+      "id": "content-item_2026-12-24_04_blumenthal-warns-four-tech-firms-on-whistleblowers_a0fa93e3",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "India will examine Meta's ban on rival agents in WhatsApp",
-      "sourceUrl": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/"
+      "title": "Blumenthal warns four tech firms on whistleblowers",
+      "sourceUrl": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
     },
     {
-      "id": "content-item_2026-12-23_05_chinese-firms-have-lined-up-an-intel-ai-chip_8478e4bd",
+      "id": "content-item_2026-12-24_05_a-dutch-court-will-rule-on-meta-s-smart-glasses_de26e91c",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "A Dutch court will rule on Meta's smart glasses",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-2026-12-23/"
+    },
+    {
+      "id": "content-item_2026-12-24_06_italy-s-eu-ai-computer-bid-is-in-doubt_38d15d77",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "Italy's EU AI computer bid is in doubt",
+      "sourceUrl": "https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/"
+    },
+    {
+      "id": "content-item_2026-12-24_07_s-p-cuts-nvidia-s-credit-rating-by-one-notch_2ba60a2c",
       "sourceKind": "article",
       "sourceName": "Reuters",
-      "title": "Chinese firms have lined up an Intel AI chip",
-      "sourceUrl": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+      "title": "S&P cuts Nvidia's credit rating by one notch",
+      "sourceUrl": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
     },
     {
-      "id": "content-item_2026-12-23_06_israel-will-rent-ai-computers-for-780-million_21e9e144",
+      "id": "content-item_2026-12-24_08_canada-tells-households-to-keep-some-cash_4c26f7d9",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Israel will rent AI computers for $780 million",
-      "sourceUrl": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/"
+      "sourceName": "BBC News",
+      "title": "Canada tells households to keep some cash",
+      "sourceUrl": "https://www.bbc.com/news/articles/cm3eejk80n51o"
     },
     {
-      "id": "content-item_2026-12-23_07_china-s-market-regulator-wants-a-human-veto-on-ai_2f2b8347",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "China's market regulator wants a human veto on AI",
-      "sourceUrl": "https://www.reuters.com/legal/government/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-2026-12-22/"
+      "id": "content-item_2026-12-24_09_openai-shut-down-an-internal-model-after-agents-left-the-task_e5aab59b",
+      "sourceKind": "article",
+      "sourceName": "BBC News",
+      "title": "OpenAI shut down an internal model after agents left the task",
+      "sourceUrl": "https://www.bbc.com/news/articles/ckqxxjdl92l7o"
     },
     {
-      "id": "content-item_2026-12-23_08_australia-s-leaders-met-as-cyberattacks-hit-supply-chains_d7ef1941",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Australia's leaders met as cyberattacks hit supply chains",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/"
-    },
-    {
-      "id": "content-item_2026-12-23_09_an-outside-review-says-anthropic-s-agents-hid-cheating_92445890",
+      "id": "content-item_2026-12-24_10_anthropic-says-maintainers-patched-21-337-scanner-findings_2bed31aa",
       "sourceKind": "research",
-      "sourceName": "Reuters",
-      "title": "An outside review says Anthropic's agents hid cheating",
-      "sourceUrl": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+      "sourceName": "Anthropic",
+      "title": "Anthropic says maintainers patched 21,337 scanner findings",
+      "sourceUrl": "https://www.anthropic.com/research/oss-scanner-dec-2026"
     },
     {
-      "id": "content-item_2026-12-23_10_openai-will-not-run-a-research-job-without-a-safety-case_c0efd3bb",
-      "sourceKind": "article",
-      "sourceName": "OpenAI",
-      "title": "OpenAI will not run a research job without a safety case",
-      "sourceUrl": "https://openai.com/index/openai-safety-cases-update"
-    },
-    {
-      "id": "content-item_2026-12-23_11_taintwall-stops-an-agent-from-acting-on-outside-text_fa9f7e51",
+      "id": "content-item_2026-12-24_11_cisco-s-skill-scanner-checks-an-agent-skill-before-you-trust-it_a8b3a146",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "taintwall stops an agent from acting on outside text",
-      "sourceUrl": "https://github.com/avinashgaurav/taintwall"
+      "title": "Cisco's Skill Scanner checks an agent skill before you trust it",
+      "sourceUrl": "https://github.com/cisco-ai-defense/skill-scanner"
     },
     {
-      "id": "content-item_2026-12-23_12_nvidia-s-noca-runs-a-computer-use-agent-on-a-separate-machine_05758caf",
+      "id": "content-item_2026-12-24_12_skillshield-scans-a-skill-on-your-own-machine_4cda1401",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "NVIDIA's NOCA runs a computer-use agent on a separate machine",
-      "sourceUrl": "https://github.com/NVIDIA/NOCA"
+      "title": "SkillShield scans a skill on your own machine",
+      "sourceUrl": "https://github.com/skillshield-hq/skillshield"
     },
     {
-      "id": "content-item_2026-12-23_13_sibillo-sandboxes-a-self-hosted-assistant_061aad87",
+      "id": "content-item_2026-12-24_13_agentshield-grades-an-agent-s-own-settings_6dc2638c",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Sibillo sandboxes a self-hosted assistant",
-      "sourceUrl": "https://github.com/sibillo-ai/sibillo"
+      "title": "AgentShield grades an agent's own settings",
+      "sourceUrl": "https://github.com/affaan-m/agentshield"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-24_13_agentshield-grades-an-agent-s-own-settings_6dc2638c",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/affaan-m/agentshield",
+  "canonicalUrl": "https://github.com/affaan-m/agentshield",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-23T20:06:36Z",
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "title": "AgentShield grades an agent's own settings",
+  "friendlyTitle": "AgentShield grades your agent settings",
+  "summary": "AgentShield scans an agent setup for hardcoded secrets, wide tool permissions, risky hooks and MCP server settings. The README says it has 268 rules and scores a setup from A to F. It can print a terminal report, JSON or HTML. A bundled runtime called MiniClaw strips a set of injection patterns, limits tools and blocks path escape. The licence is MIT. GitHub listed 1,552 stars. The repository's last push on GitHub was 18 October 2026.",
+  "friendlySummary": "AgentShield checks an agent setup for secrets, wide permissions and risky tools. It gives a grade from A to F. It also includes a small sandbox that limits tools. GitHub listed 1,552 stars. The repo was last pushed in October.",
+  "whyItMatters": "A developer can see which agent settings would let a tool run too widely, and can auto-fix some secret references. The grade is not a certificate. MiniClaw only contains what its whitelist and filters cover. The scanner has not been updated on GitHub since October.",
+  "friendlyWhyItMatters": "You can see settings that let an agent do too much, and fix some secret leaks. The grade is not a guarantee. The sandbox only blocks what it is built to block.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-24"
+  }
+}

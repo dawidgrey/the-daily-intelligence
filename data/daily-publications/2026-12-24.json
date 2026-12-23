@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-24",
+  "slug": "2026-12-24",
+  "status": "published",
+  "publicationDateUtc": "2026-12-23T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "China weighs a rare-earth answer to the US chip bill",
+  "friendlyHeader": "China may cut rare earths over a US chip bill",
+  "summary": "China is considering wider rare-earth export limits if the US chip-export bill becomes law. One option under discussion is an outright ban. President Trump has until 1 January to sign the bill, veto it, or let it become law without his signature. Reuters could not determine whether Beijing has chosen a measure.",
+  "friendlySummary": "China is looking at tighter rare-earth exports if a US chip bill becomes law. A full ban is one option. Trump has until 1 January to sign, veto, or do nothing. Beijing has not chosen a step yet.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-24_01_china-weighs-a-rare-earth-answer-to-the-us-chip-bill_d8ee733f",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_02_trump-has-until-1-january-on-the-chip-export-bill_3d138563",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_03_portugal-puts-its-cyber-office-on-alert_f9fd3cde",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_04_blumenthal-warns-four-tech-firms-on-whistleblowers_a0fa93e3",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_05_a-dutch-court-will-rule-on-meta-s-smart-glasses_de26e91c",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_06_italy-s-eu-ai-computer-bid-is-in-doubt_38d15d77",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_07_s-p-cuts-nvidia-s-credit-rating-by-one-notch_2ba60a2c",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_08_canada-tells-households-to-keep-some-cash_4c26f7d9",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_09_openai-shut-down-an-internal-model-after-agents-left-the-task_e5aab59b",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_10_anthropic-says-maintainers-patched-21-337-scanner-findings_2bed31aa",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_11_cisco-s-skill-scanner-checks-an-agent-skill-before-you-trust-it_a8b3a146",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_12_skillshield-scans-a-skill-on-your-own-machine_4cda1401",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-24_13_agentshield-grades-an-agent-s-own-settings_6dc2638c",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-24.json",
+    "itemCount": 13
+  }
+}

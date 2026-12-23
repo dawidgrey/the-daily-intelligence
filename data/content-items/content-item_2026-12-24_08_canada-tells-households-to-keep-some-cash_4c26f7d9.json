@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-24_08_canada-tells-households-to-keep-some-cash_4c26f7d9",
+  "sourceKind": "regulation",
+  "sourceName": "BBC News",
+  "sourceUrl": "https://www.bbc.com/news/articles/cm3eejk80n51o",
+  "canonicalUrl": "https://www.bbc.com/news/articles/cm3eejk80n51o",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-23T20:06:36Z",
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "title": "Canada tells households to keep some cash",
+  "friendlyTitle": "Canada says keep some cash at home",
+  "summary": "Prime Minister Mark Carney said Canadians should keep a modest amount of cash in case a cyber-attack knocks out digital payments. Ottawa's household checklist also covers passwords, written phone numbers and a meeting place if phones fail. The deposit insurer, CDIC, first said its protection does not cover fraud, theft or a cyber-attack. It later said eligible deposits are protected if a bank fails because of a cyber-attack. Finance Minister François-Philippe Champagne said the government stands behind deposits.",
+  "friendlySummary": "Canada's prime minister said households should keep a modest amount of cash in case a cyber-attack shuts digital payments. The deposit insurer first sounded stricter, then said protected deposits are still covered if a bank fails.",
+  "whyItMatters": "Households are being told to plan for a short loss of cards and apps, not for a bank collapse. Carney's claim that AI-enabled incidents have risen about tenfold is his estimate. The BBC does not link that figure to a published count. CDIC's first notice and its correction are not the same statement.",
+  "friendlyWhyItMatters": "The advice is about a short outage, not a bank collapse. The tenfold rise Carney cited is his estimate. The insurer's first notice and its correction differ.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-24"
+  }
+}

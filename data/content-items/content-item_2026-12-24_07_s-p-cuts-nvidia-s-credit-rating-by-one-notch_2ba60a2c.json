@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-24_07_s-p-cuts-nvidia-s-credit-rating-by-one-notch_2ba60a2c",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+  "canonicalUrl": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-23T20:06:36Z",
+  "createdAtUtc": "2026-12-23T20:06:36Z",
+  "updatedAtUtc": "2026-12-23T20:06:36Z",
+  "title": "S&P cuts Nvidia's credit rating by one notch",
+  "friendlyTitle": "S&P lowers Nvidia's credit rating",
+  "summary": "S&P Global Ratings cut Nvidia's long-term credit rating from AA to AA- on Tuesday. It kept a negative outlook. S&P cited weak senior oversight while Nvidia faces investigations into possible breaches of US export rules. S&P said both ratings still mean a very strong ability to pay. Nvidia has said the control weaknesses did not cause wrong numbers in its accounts. None of the investigations has established a violation.",
+  "friendlySummary": "S&P cut Nvidia's long-term credit rating by one notch, to AA-. It cited weak oversight while export investigations are open. No investigation has established a violation. The outlook stays negative.",
+  "whyItMatters": "Lenders and customers get a formal mark against Nvidia's governance while export cases are open. Nvidia keeps a high investment-grade rating. S&P said further cuts could raise borrowing costs. It also said it is too early to judge a board committee Nvidia set up in November for export compliance.",
+  "friendlyWhyItMatters": "Nvidia still has a high rating. Another cut could make borrowing cost more. S&P says it is too early to judge Nvidia's new export committee.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-24"
+  }
+}
