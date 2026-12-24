@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_11_invariant-can-block-an-agent-tool-call-that-breaks-a-rule_66864d75",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/invariantlabs-ai/invariant",
+  "canonicalUrl": "https://github.com/invariantlabs-ai/invariant",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "Invariant can block an agent tool call that breaks a rule",
+  "friendlyTitle": "Invariant can stop a bad tool call",
+  "summary": "Invariant Guardrails checks messages and tool calls against rules you write. It can sit in front of a model or a tool server and stop a call that matches a rule. The same check can run inside your own program, on your machine. A rule only catches the patterns you describe.",
+  "friendlySummary": "Invariant checks an agent's messages and tool calls against rules you write. It can stop a call that breaks a rule. The check can run on your own machine.",
+  "whyItMatters": "An operator can refuse a risky sequence, such as sending email after a web page is fetched, without rewriting the agent. The block depends on the rule. It does not, by itself, lock the computer the agent runs on.",
+  "friendlyWhyItMatters": "You can block a risky step without rewriting the agent. The rule only catches what you wrote. It does not lock the whole computer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

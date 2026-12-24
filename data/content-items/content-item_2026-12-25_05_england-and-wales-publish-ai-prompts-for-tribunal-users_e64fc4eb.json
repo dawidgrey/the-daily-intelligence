@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_05_england-and-wales-publish-ai-prompts-for-tribunal-users_e64fc4eb",
+  "sourceKind": "regulation",
+  "sourceName": "Courts and Tribunals Judiciary",
+  "sourceUrl": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+  "canonicalUrl": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "England and Wales publish AI prompts for tribunal users",
+  "friendlyTitle": "UK tribunals publish prompts for AI",
+  "summary": "The Employment Tribunals for England and Wales published prompts for people who use an AI tool on a case. The page is dated 21 December 2026. The prompts sit alongside presidential guidance on AI in those proceedings. Users are told to remove names and places before pasting a case into a public tool. One prompt tells the tool to fix spelling in a witness statement and not to add facts.",
+  "friendlySummary": "Employment tribunals in England and Wales published prompts for people using AI on a case. Users must hide names and places on a public tool. A witness statement should keep the person's own words.",
+  "whyItMatters": "People without lawyers get an official pattern for using AI, and a limit on what that use may change. The page says no prompt guarantees a correct answer. It says the tool cannot give legal advice. A user may be asked at a hearing to confirm that AI did not generate the substance of a witness statement.",
+  "friendlyWhyItMatters": "The court is allowing the tool and limiting what it may change. The page says the answers can be wrong. It says the tool is not a lawyer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

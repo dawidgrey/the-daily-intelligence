@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_06_altman-asks-for-a-federal-agency-over-the-strongest-models_a62b1041",
+  "sourceKind": "x",
+  "sourceName": "X",
+  "sourceUrl": "https://x.com/sama/status/2135841878721589325",
+  "canonicalUrl": "https://x.com/sama/status/2135841878721589325",
+  "credit": "@sama",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "Altman asks for a federal agency over the strongest models",
+  "friendlyTitle": "Altman wants a federal AI agency",
+  "summary": "Sam Altman wrote on Wednesday that models are now smarter than people in some important ways. He said that shift needs the attention of the federal government. He proposed an agency with two jobs: limit serious harms, and keep access to the technology wide. He said it should cover only the handful of companies building the most advanced systems, and only systems that could cause catastrophic harm.",
+  "friendlySummary": "Sam Altman said the strongest models now need a US agency. He wants it to limit serious harm and keep the technology widely available. He said it should cover only a few companies.",
+  "whyItMatters": "OpenAI is asking Washington to set a ceiling on how capable those systems can be. Altman said the ceiling could rise over time. He said OpenAI has already slowed its own capability gains. That slowdown is his statement, not an outside measurement. The post is not a bill. He said other forms of legislation could also work.",
+  "friendlyWhyItMatters": "OpenAI is asking government to cap how capable those systems can be. The post is not a law. His claim that OpenAI has already slowed down is his own.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

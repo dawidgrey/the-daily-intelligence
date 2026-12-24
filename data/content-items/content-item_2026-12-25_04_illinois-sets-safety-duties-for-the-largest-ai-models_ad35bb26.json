@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_04_illinois-sets-safety-duties-for-the-largest-ai-models_ad35bb26",
+  "sourceKind": "regulation",
+  "sourceName": "Illinois General Assembly",
+  "sourceUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114",
+  "canonicalUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "Illinois sets safety duties for the largest AI models",
+  "friendlyTitle": "Illinois sets rules for the biggest AI models",
+  "summary": "Illinois enacted the Artificial Intelligence Safety Measures Act. The Act takes effect on 1 January 2027. From that date, a large frontier developer may not develop, deploy, or operate a frontier model in the state without a current disclosure on file and the required fee. A developer must tell the state within 72 hours of forming a reasonable belief that a critical safety incident occurred. The deadline is 24 hours if the incident poses an imminent risk of death or serious injury.",
+  "friendlySummary": "A new Illinois law takes effect on 1 January 2027. The biggest model makers must file a disclosure before they run a frontier model in the state. They must report a serious safety incident within 72 hours, or within 24 hours if death or serious injury is imminent.",
+  "whyItMatters": "The largest model makers pick up a state filing duty and a short clock for serious incidents. A large frontier developer is one with more than $500 million in annual revenue. A frontier model, in this Act, is a general model trained with more than 10 to the 26th operations. The duty to publish a safety framework starts later, on 1 January 2028. A developer can rely on a designated federal standard instead, if it actually meets that standard.",
+  "friendlyWhyItMatters": "The rule hits firms with more than $500 million in revenue, not every AI company. A separate duty to publish a safety framework starts on 1 January 2028. A firm can follow a listed federal standard instead, if it meets it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_08_entrepreneur-asks-a-court-to-reject-meta-s-fair-use-defence_e3fe243a",
+  "sourceKind": "article",
+  "sourceName": "CourtListener",
+  "sourceUrl": "https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/",
+  "canonicalUrl": "https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "Entrepreneur asks a court to reject Meta's fair-use defence",
+  "friendlyTitle": "Entrepreneur asks a court to rule against Meta",
+  "summary": "Entrepreneur Media filed an unredacted brief in federal court in California on 23 December. The brief asks the judge to rule that Meta's copying was not fair use. Entrepreneur says Meta's own material shows staff knew AI answers could draw readers away from publishers. The hearing is set for 25 February 2027.",
+  "friendlySummary": "Entrepreneur asked a US court to say Meta's copying was not fair use. It says Meta staff knew AI answers could pull readers off publisher sites. The hearing is on 25 February 2027.",
+  "whyItMatters": "Publishers are asking a court to decide who keeps the value of the works used in training. The staff comments are Entrepreneur's account of Meta documents, not findings by the judge. The motion is not decided. The brief also says Meta uploaded works to other file-sharing users. That too is an allegation, not a ruling.",
+  "friendlyWhyItMatters": "The judge has not ruled. The staff comments are Entrepreneur's reading of Meta's papers. They are not a court finding.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

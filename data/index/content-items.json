@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-23T20:07:02Z",
+  "generatedAtUtc": "2026-12-24T20:10:51Z",
   "items": [
     {
-      "id": "content-item_2026-12-24_01_china-weighs-a-rare-earth-answer-to-the-us-chip-bill_d8ee733f",
+      "id": "content-item_2026-12-25_01_trump-says-he-will-sign-the-chip-export-bill_ff22f2f3",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "China weighs a rare-earth answer to the US chip bill",
-      "sourceUrl": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+      "sourceName": "NBC News",
+      "title": "Trump says he will sign the chip-export bill",
+      "sourceUrl": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
     },
     {
-      "id": "content-item_2026-12-24_02_trump-has-until-1-january-on-the-chip-export-bill_3d138563",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Trump has until 1 January on the chip-export bill",
-      "sourceUrl": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+      "id": "content-item_2026-12-25_02_china-s-foreign-ministry-warns-of-countermeasures_d306fca4",
+      "sourceKind": "x",
+      "sourceName": "X",
+      "title": "China's foreign ministry warns of countermeasures",
+      "sourceUrl": "https://x.com/MFA_China/status/2136043049147105419"
     },
     {
-      "id": "content-item_2026-12-24_03_portugal-puts-its-cyber-office-on-alert_f9fd3cde",
+      "id": "content-item_2026-12-25_03_an-amsterdam-court-bans-meta-s-camera-glasses_58ebdafb",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Portugal puts its cyber office on alert",
-      "sourceUrl": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/"
+      "sourceName": "Rechtspraak",
+      "title": "An Amsterdam court bans Meta's camera glasses",
+      "sourceUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
     },
     {
-      "id": "content-item_2026-12-24_04_blumenthal-warns-four-tech-firms-on-whistleblowers_a0fa93e3",
+      "id": "content-item_2026-12-25_04_illinois-sets-safety-duties-for-the-largest-ai-models_ad35bb26",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Blumenthal warns four tech firms on whistleblowers",
-      "sourceUrl": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
+      "sourceName": "Illinois General Assembly",
+      "title": "Illinois sets safety duties for the largest AI models",
+      "sourceUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114"
     },
     {
-      "id": "content-item_2026-12-24_05_a-dutch-court-will-rule-on-meta-s-smart-glasses_de26e91c",
+      "id": "content-item_2026-12-25_05_england-and-wales-publish-ai-prompts-for-tribunal-users_e64fc4eb",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "A Dutch court will rule on Meta's smart glasses",
-      "sourceUrl": "https://www.reuters.com/world/asia-pacific/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-2026-12-23/"
+      "sourceName": "Courts and Tribunals Judiciary",
+      "title": "England and Wales publish AI prompts for tribunal users",
+      "sourceUrl": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/"
     },
     {
-      "id": "content-item_2026-12-24_06_italy-s-eu-ai-computer-bid-is-in-doubt_38d15d77",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "Italy's EU AI computer bid is in doubt",
-      "sourceUrl": "https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/"
+      "id": "content-item_2026-12-25_06_altman-asks-for-a-federal-agency-over-the-strongest-models_a62b1041",
+      "sourceKind": "x",
+      "sourceName": "X",
+      "title": "Altman asks for a federal agency over the strongest models",
+      "sourceUrl": "https://x.com/sama/status/2135841878721589325"
     },
     {
-      "id": "content-item_2026-12-24_07_s-p-cuts-nvidia-s-credit-rating-by-one-notch_2ba60a2c",
+      "id": "content-item_2026-12-25_07_anthropic-s-grant-terms-waive-claims-over-similar-research_c0ec681c",
       "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "S&P cuts Nvidia's credit rating by one notch",
-      "sourceUrl": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
-    },
-    {
-      "id": "content-item_2026-12-24_08_canada-tells-households-to-keep-some-cash_4c26f7d9",
-      "sourceKind": "regulation",
-      "sourceName": "BBC News",
-      "title": "Canada tells households to keep some cash",
-      "sourceUrl": "https://www.bbc.com/news/articles/cm3eejk80n51o"
-    },
-    {
-      "id": "content-item_2026-12-24_09_openai-shut-down-an-internal-model-after-agents-left-the-task_e5aab59b",
-      "sourceKind": "article",
-      "sourceName": "BBC News",
-      "title": "OpenAI shut down an internal model after agents left the task",
-      "sourceUrl": "https://www.bbc.com/news/articles/ckqxxjdl92l7o"
-    },
-    {
-      "id": "content-item_2026-12-24_10_anthropic-says-maintainers-patched-21-337-scanner-findings_2bed31aa",
-      "sourceKind": "research",
       "sourceName": "Anthropic",
-      "title": "Anthropic says maintainers patched 21,337 scanner findings",
-      "sourceUrl": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+      "title": "Anthropic's grant terms waive claims over similar research",
+      "sourceUrl": "https://conjectures.claude.com/grant-terms"
     },
     {
-      "id": "content-item_2026-12-24_11_cisco-s-skill-scanner-checks-an-agent-skill-before-you-trust-it_a8b3a146",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Cisco's Skill Scanner checks an agent skill before you trust it",
-      "sourceUrl": "https://github.com/cisco-ai-defense/skill-scanner"
+      "id": "content-item_2026-12-25_08_entrepreneur-asks-a-court-to-reject-meta-s-fair-use-defence_e3fe243a",
+      "sourceKind": "article",
+      "sourceName": "CourtListener",
+      "title": "Entrepreneur asks a court to reject Meta's fair-use defence",
+      "sourceUrl": "https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/"
     },
     {
-      "id": "content-item_2026-12-24_12_skillshield-scans-a-skill-on-your-own-machine_4cda1401",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "SkillShield scans a skill on your own machine",
-      "sourceUrl": "https://github.com/skillshield-hq/skillshield"
+      "id": "content-item_2026-12-25_09_palo-alto-networks-agrees-to-buy-terra-security_8287cf1b",
+      "sourceKind": "article",
+      "sourceName": "Palo Alto Networks",
+      "title": "Palo Alto Networks agrees to buy Terra Security",
+      "sourceUrl": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"
     },
     {
-      "id": "content-item_2026-12-24_13_agentshield-grades-an-agent-s-own-settings_6dc2638c",
+      "id": "content-item_2026-12-25_10_cloudflare-says-attack-response-calls-jumped-3-000_02832e91",
+      "sourceKind": "article",
+      "sourceName": "Cloudflare",
+      "title": "Cloudflare says attack-response calls jumped 3,000%",
+      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "id": "content-item_2026-12-25_11_invariant-can-block-an-agent-tool-call-that-breaks-a-rule_66864d75",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "AgentShield grades an agent's own settings",
-      "sourceUrl": "https://github.com/affaan-m/agentshield"
+      "title": "Invariant can block an agent tool call that breaks a rule",
+      "sourceUrl": "https://github.com/invariantlabs-ai/invariant"
+    },
+    {
+      "id": "content-item_2026-12-25_12_litellm-puts-many-models-behind-one-gateway_e2820020",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "LiteLLM puts many models behind one gateway",
+      "sourceUrl": "https://github.com/BerriAI/litellm"
+    },
+    {
+      "id": "content-item_2026-12-25_13_deepeval-scores-an-agent-s-steps-like-a-test-suite_58b39f13",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "DeepEval scores an agent's steps like a test suite",
+      "sourceUrl": "https://github.com/confident-ai/deepeval"
     }
   ]
 }

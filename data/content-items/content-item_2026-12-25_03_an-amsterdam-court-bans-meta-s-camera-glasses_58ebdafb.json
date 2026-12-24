@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_03_an-amsterdam-court-bans-meta-s-camera-glasses_58ebdafb",
+  "sourceKind": "regulation",
+  "sourceName": "Rechtspraak",
+  "sourceUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+  "canonicalUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "An Amsterdam court bans Meta's camera glasses",
+  "friendlyTitle": "A Dutch court bans Meta's camera glasses",
+  "summary": "The preliminary-relief judge of the Amsterdam court banned sales of Meta's camera glasses in the Netherlands on 24 December. Meta also may not process or use recordings of people who live in the Netherlands to train AI models. The court said it is plausible the glasses are used to film people without them noticing. A penalty of €100,000 a day starts on 18 January 2027 if Meta breaks the orders, up to €10 million.",
+  "friendlySummary": "An Amsterdam judge banned sales of Meta's camera glasses in the Netherlands. Meta also may not use those recordings of Dutch residents to train AI. Fines can start on 18 January 2027.",
+  "whyItMatters": "Meta loses the right to sell those glasses in one European market for now. People in public places get a court limit on that product. The claims against Luxottica were rejected. This is a preliminary order, not a final trial judgment. The court cited media reports of secret filming. It did not say it had proved each of those reports.",
+  "friendlyWhyItMatters": "Meta cannot sell the glasses there for now. The order is temporary. The case against the glasses maker Luxottica was thrown out.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

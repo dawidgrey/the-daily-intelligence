@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_12_litellm-puts-many-models-behind-one-gateway_e2820020",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/BerriAI/litellm",
+  "canonicalUrl": "https://github.com/BerriAI/litellm",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "LiteLLM puts many models behind one gateway",
+  "friendlyTitle": "LiteLLM is one door to many models",
+  "summary": "LiteLLM is an open-source gateway for calling more than 100 model providers through one OpenAI-style interface. The proxy can issue virtual keys, track spend, and apply guardrails. The README says the gateway's 95th-percentile latency is 8 milliseconds at 1,000 requests a second, and points to its own benchmarks.",
+  "friendlySummary": "LiteLLM lets an app call many AI providers through one interface. The gateway can track spending and apply checks. The speed claim is the project's own benchmark.",
+  "whyItMatters": "A team can switch providers without giving every app a direct key to each lab. Guardrails here are checks at the gateway. They are not a sandbox around the computer an agent controls.",
+  "friendlyWhyItMatters": "A team can change providers without handing out every lab key. The checks sit at the gateway. They do not box in the agent's computer.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}

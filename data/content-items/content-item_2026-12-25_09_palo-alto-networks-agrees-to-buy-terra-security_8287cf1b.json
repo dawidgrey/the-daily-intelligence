@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-25_09_palo-alto-networks-agrees-to-buy-terra-security_8287cf1b",
+  "sourceKind": "article",
+  "sourceName": "Palo Alto Networks",
+  "sourceUrl": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+  "canonicalUrl": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-24T20:10:51Z",
+  "createdAtUtc": "2026-12-24T20:10:51Z",
+  "updatedAtUtc": "2026-12-24T20:10:51Z",
+  "title": "Palo Alto Networks agrees to buy Terra Security",
+  "friendlyTitle": "Palo Alto agrees to buy Terra Security",
+  "summary": "Palo Alto Networks said on 23 December that it intends to buy Terra Security. Terra runs groups of agents that test a customer's systems for weaknesses an attacker could use. Palo Alto said Terra will be added to its Cortex platform and its Unit 42 services. It expects the deal to close in its fiscal third quarter of 2027.",
+  "friendlySummary": "Palo Alto Networks said it will buy Terra Security. Terra uses AI agents to test whether a company's systems can be broken into. The deal is aimed at defenders.",
+  "whyItMatters": "A large security vendor would own a tool that attacks like an adversary, and sell that testing to defenders. The deal is not closed. The press release does not state a price. Closing still depends on the usual conditions.",
+  "friendlyWhyItMatters": "The purchase is not finished. The company did not say the price. It still needs the usual closing steps.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-25"
+  }
+}
