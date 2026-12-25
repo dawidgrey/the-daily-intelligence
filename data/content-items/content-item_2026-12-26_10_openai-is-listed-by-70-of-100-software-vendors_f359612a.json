@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_10_openai-is-listed-by-70-of-100-software-vendors_f359612a",
+  "sourceKind": "article",
+  "sourceName": "Subprocessor Index",
+  "sourceUrl": "https://saassubprocessors.com/",
+  "canonicalUrl": "https://saassubprocessors.com/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "OpenAI is listed by 70 of 100 software vendors",
+  "friendlyTitle": "OpenAI is on 70 of 100 software lists",
+  "summary": "A new public index read the subprocessor pages of 100 business-software vendors. OpenAI appears on 70 of those lists. Anthropic appears on 55. Google Cloud and Amazon Web Services each appear on 88. The baseline was taken on 25 December. The counts leave out a vendor's own affiliates.",
+  "friendlySummary": "A new index read the public supplier lists of 100 business apps. OpenAI is on 70. Anthropic is on 55.",
+  "whyItMatters": "Customer data in those apps can sit with a model company, not only with the app the customer bought. The count is what each vendor published. A missing name does not prove a firm is unused. Pages that need JavaScript, a login, or that block automated reads are not in this baseline. Change history starts with the next daily check. The site says this is not legal advice.",
+  "friendlyWhyItMatters": "Customer data can reach a model company through an app. A missing name does not prove the firm is unused. Locked pages were not counted. This is not legal advice.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

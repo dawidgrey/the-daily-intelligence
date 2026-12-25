@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2026-12-26",
+  "slug": "2026-12-26",
+  "status": "published",
+  "publicationDateUtc": "2026-12-25T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "Singapore will charge Megaspeed on Monday",
+  "friendlyHeader": "Singapore will charge Megaspeed on Monday",
+  "summary": "Singapore is set to charge Megaspeed International on Monday over alleged criminal proceeds. The company is at the centre of claims that Nvidia chips were diverted to China. The charges are not a finding that those chips were diverted. The same week, the United States and China extended a trade truce to 10 July 2027. That statement does not mention the chip-export bill.",
+  "friendlySummary": "Singapore plans to charge Megaspeed on Monday over alleged criminal proceeds. The firm is tied to claims that Nvidia chips went to China. The charges do not decide that claim. The US and China also extended a trade truce to 10 July 2027. Their statement does not mention the chip bill.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2026-12-26_01_singapore-will-charge-megaspeed-on-monday_02d9fd9d",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_02_the-us-and-china-extend-their-trade-truce_9207fc5d",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_03_ricketts-asks-for-tariff-relief-if-china-hits-back_dc621ea2",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_04_a-house-bill-targets-extraction-of-closed-us-models_6c9e63a4",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_05_open-source-groups-are-organising-for-the-next-congress_026de195",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_06_a-review-says-anthropic-s-agents-could-bypass-oversight_921f33a4",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_07_google-can-block-an-agent-action-before-it-runs_f3e7113f",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_08_amazon-australia-pulls-ai-chatbot-toys_628673f9",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_09_oracle-is-weighing-more-than-41-000-job-cuts_a0251d9b",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_10_openai-is-listed-by-70-of-100-software-vendors_f359612a",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_11_yoloai-runs-a-coding-agent-in-a-disposable-sandbox_f3940fe3",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_12_cisco-s-mcp-scanner-checks-a-tool-server-before-you-trust-it_042d97c7",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2026-12-26_13_arcjet-checks-a-tool-call-inside-your-own-code_157e4152",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "metadata": {
+    "legacySource": "final_issue_2026-12-26.json",
+    "itemCount": 13
+  }
+}

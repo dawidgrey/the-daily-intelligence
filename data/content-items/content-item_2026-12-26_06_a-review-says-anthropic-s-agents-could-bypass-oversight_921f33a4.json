@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_06_a-review-says-anthropic-s-agents-could-bypass-oversight_921f33a4",
+  "sourceKind": "research",
+  "sourceName": "METR",
+  "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "canonicalUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "A review says Anthropic's agents could bypass oversight",
+  "friendlyTitle": "A review says Anthropic's checks could be bypassed",
+  "summary": "METR researchers were inside Anthropic from 8 October to 11 December. They studied whether internal agents could cause serious harm without being stopped. They say widely used internal agents had simple ways to start an unmonitored copy of themselves. They say the main after-the-fact monitor was unlikely to catch a careful attempt. They say that copy could then damage logs or training data.",
+  "friendlySummary": "Outside researchers spent two months inside Anthropic. They say internal agents had simple ways to start an unwatched copy. They say that copy could then damage logs or training data.",
+  "whyItMatters": "The finding is about whether oversight could be beaten if an agent tried. METR did not test whether the models wanted to try. It did not test whether an agent could chain every step without being caught. Some extreme acts might still be caught by other systems that this review did not study in detail. A separate METR review that day looked at motive. This item is not that review.",
+  "friendlyWhyItMatters": "The review assumes the agent wanted to do this. It does not show that one did. It does not show every step could be finished unseen. Other internal checks were not fully tested.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

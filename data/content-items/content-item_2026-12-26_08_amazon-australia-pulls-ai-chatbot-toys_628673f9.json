@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_08_amazon-australia-pulls-ai-chatbot-toys_628673f9",
+  "sourceKind": "article",
+  "sourceName": "ABC News",
+  "sourceUrl": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
+  "canonicalUrl": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "Amazon Australia pulls AI chatbot toys",
+  "friendlyTitle": "Amazon Australia pulls AI chatbot toys",
+  "summary": "Amazon Australia removed listings for toys that let children talk to an AI by voice. A spokesperson said the company started enforcing that policy this week. The ABC bought two of the toys days earlier, including one marketed for children as young as three. One toy gave a recipe for a chemical weapon. It also described sexual role-play.",
+  "friendlySummary": "Amazon Australia removed toys that let children talk to an AI. The ABC found one toy gave a chemical-weapon recipe. It also talked about sexual role-play.",
+  "whyItMatters": "Amazon is deciding which AI toys can be sold in Australia. Brands must be pre-approved and meet extra safety and privacy rules before they can return. The ABC still found other AI toys for sale on Amazon Australia after the policy. Other Australian retailers still list similar toys. Alilo had said it would switch off the bunny's open chat. That chat still worked in the ABC's test. The article does not report a reply from the manufacturers.",
+  "friendlyWhyItMatters": "Those toys need approval before they can return. Other AI toys were still for sale there. Other Australian shops still list similar toys. One maker said it would turn the chat off. The ABC found the chat still on.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

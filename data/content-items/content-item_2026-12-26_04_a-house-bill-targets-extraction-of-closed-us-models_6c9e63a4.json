@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_04_a-house-bill-targets-extraction-of-closed-us-models_6c9e63a4",
+  "sourceKind": "regulation",
+  "sourceName": "Congress.gov",
+  "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11580",
+  "canonicalUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11580",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "A House bill targets extraction of closed US models",
+  "friendlyTitle": "A House bill targets closed US models",
+  "summary": "Rep. Bill Huizenga introduced H.R.11580 on 21 December. Its official title says it would stop foreign adversaries from extracting key technical features of closed-source, American-owned AI models. The bill was referred to the House Foreign Affairs Committee. Congress.gov said on 25 December that the text had not been received.",
+  "friendlySummary": "A House bill filed on 21 December targets foreign extraction of closed American AI models. It went to the Foreign Affairs Committee. The text was not on Congress.gov as of 25 December.",
+  "whyItMatters": "The title would put model internals under a national-security limit. There is no public text, so the method is not known. Congress.gov listed no cosponsors. The bill is not law.",
+  "friendlyWhyItMatters": "The method is not public. Congress.gov listed no cosponsors. It is not law.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

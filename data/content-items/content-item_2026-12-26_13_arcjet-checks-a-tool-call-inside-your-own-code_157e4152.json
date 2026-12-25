@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_13_arcjet-checks-a-tool-call-inside-your-own-code_157e4152",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/arcjet/arcjet-js",
+  "canonicalUrl": "https://github.com/arcjet/arcjet-js",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "Arcjet checks a tool call inside your own code",
+  "friendlyTitle": "Arcjet checks a tool call in your code",
+  "summary": "Arcjet's JavaScript packages can look for prompt injection, redact sensitive data, and decide a tool call before the app runs it. The guard package is for agents and MCP handlers that are not a normal web request. You call the check from your own code.",
+  "friendlySummary": "It can look for prompt injection and stop a tool call before your app runs it. You put the check in your own code.",
+  "whyItMatters": "The app, not the model, gets a yes or no before the action. Some protections run through Arcjet's service and need a key. A spoofed forwarding header can confuse the client IP if the proxy is not set to replace it. Hooks that install its editor skills are not a security boundary.",
+  "friendlyWhyItMatters": "Your app decides, not the model. Some checks need an Arcjet key. A faked IP header can mislead the web checks if your proxy is loose.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

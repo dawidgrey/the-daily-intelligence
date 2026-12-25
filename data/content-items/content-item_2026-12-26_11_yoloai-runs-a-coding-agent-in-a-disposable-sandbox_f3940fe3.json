@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_11_yoloai-runs-a-coding-agent-in-a-disposable-sandbox_f3940fe3",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/kstenerud/yoloai",
+  "canonicalUrl": "https://github.com/kstenerud/yoloai",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "yoloAI runs a coding agent in a disposable sandbox",
+  "friendlyTitle": "yoloAI sandboxes a coding agent",
+  "summary": "yoloAI gives a coding agent a copy of a project and lets it work there without permission prompts. The real project changes only if you apply a diff. For Claude, Gemini, and Codex, the API key can stay on the host while a local proxy adds it. Aider and OpenCode credentials are mounted as read-only files instead.",
+  "friendlySummary": "The agent works on a copy of your project. Your real files change only if you apply the diff. Some API keys can stay on your machine.",
+  "whyItMatters": "The person at the keyboard keeps the right to accept or reject the agent's edits. Network limits and VM isolation are settings, not the default. The project calls itself a public beta, and its interfaces can still change.",
+  "friendlyWhyItMatters": "You choose what to keep. A closed network and a virtual machine are options, not the default. The project is still a beta.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

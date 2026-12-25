@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_05_open-source-groups-are-organising-for-the-next-congress_026de195",
+  "sourceKind": "article",
+  "sourceName": "Semafor",
+  "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "canonicalUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "Open-source groups are organising for the next Congress",
+  "friendlyTitle": "Open-source groups are lining up for Congress",
+  "summary": "Semafor reported that researchers, nonprofits, and companies are discussing how to brief the incoming Congress on open-source AI. Conner Brown of the Finney Foundation said they are in coalition-building mode and has opened a Slack channel. People involved named Hugging Face, the DeFi Education Fund, the Open Intelligence Foundation, and Mozilla. Semafor says the groups especially oppose the TRACE Act.",
+  "friendlySummary": "Researchers and companies plan to brief the next Congress on open-source AI. Semafor says they want to push back on some bills. The report describes a Slack channel, not a formal charter.",
+  "whyItMatters": "The effort is aimed at bills those groups call misguided, and at the weight of OpenAI and Anthropic. Semafor describes the TRACE Act as a House bill that would make some platforms check who uploads or downloads certain models linked to US adversaries. The report does not include a published coalition charter. Scott Kupor, head of the Office of Personnel Management, wrote on Tuesday that open source checks concentrated power. Semafor says he sits on the White House Super Intelligence Force. His post does not say that.",
+  "friendlyWhyItMatters": "Semafor says they oppose a bill that would check who downloads some models. That description is Semafor's. The US personnel chief wrote that open source checks concentrated power. His post does not mention a White House AI role.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

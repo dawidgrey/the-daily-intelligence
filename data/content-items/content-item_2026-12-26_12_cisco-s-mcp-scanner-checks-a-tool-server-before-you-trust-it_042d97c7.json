@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-26_12_cisco-s-mcp-scanner-checks-a-tool-server-before-you-trust-it_042d97c7",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/cisco-ai-defense/mcp-scanner",
+  "canonicalUrl": "https://github.com/cisco-ai-defense/mcp-scanner",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-25T20:09:43Z",
+  "createdAtUtc": "2026-12-25T20:09:43Z",
+  "updatedAtUtc": "2026-12-25T20:09:43Z",
+  "title": "Cisco's MCP Scanner checks a tool server before you trust it",
+  "friendlyTitle": "Cisco's scanner checks a tool server first",
+  "summary": "Cisco's MCP Scanner inspects an MCP server's tools, prompts, and resources and reports security findings. It can use YARA rules, a language model, and Cisco's inspect API. A static mode can scan a saved file with no live connection.",
+  "friendlySummary": "It looks for risky tools, prompts, and files on an MCP server. It can also scan a saved file offline.",
+  "whyItMatters": "A team can reject a tool server before an agent is allowed to call it. The Cisco API, the model, and VirusTotal are optional. A protocol probe does not call tools. It also does not prove what a caller without a login can run. The scanner reports findings. It does not itself sit in the live tool path and block a call.",
+  "friendlyWhyItMatters": "You can refuse the server before an agent uses it. Some checks need an outside key. The scan reports problems. It does not block a live call by itself.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-26"
+  }
+}

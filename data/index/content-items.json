@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-24T20:10:51Z",
+  "generatedAtUtc": "2026-12-25T20:09:43Z",
   "items": [
     {
-      "id": "content-item_2026-12-25_01_trump-says-he-will-sign-the-chip-export-bill_ff22f2f3",
+      "id": "content-item_2026-12-26_01_singapore-will-charge-megaspeed-on-monday_02d9fd9d",
       "sourceKind": "regulation",
-      "sourceName": "NBC News",
-      "title": "Trump says he will sign the chip-export bill",
-      "sourceUrl": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+      "sourceName": "CNA",
+      "title": "Singapore will charge Megaspeed on Monday",
+      "sourceUrl": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
     },
     {
-      "id": "content-item_2026-12-25_02_china-s-foreign-ministry-warns-of-countermeasures_d306fca4",
+      "id": "content-item_2026-12-26_02_the-us-and-china-extend-their-trade-truce_9207fc5d",
       "sourceKind": "x",
       "sourceName": "X",
-      "title": "China's foreign ministry warns of countermeasures",
-      "sourceUrl": "https://x.com/MFA_China/status/2136043049147105419"
+      "title": "The US and China extend their trade truce",
+      "sourceUrl": "https://x.com/SecScottBessent/status/2135840599979045340"
     },
     {
-      "id": "content-item_2026-12-25_03_an-amsterdam-court-bans-meta-s-camera-glasses_58ebdafb",
+      "id": "content-item_2026-12-26_03_ricketts-asks-for-tariff-relief-if-china-hits-back_dc621ea2",
       "sourceKind": "regulation",
-      "sourceName": "Rechtspraak",
-      "title": "An Amsterdam court bans Meta's camera glasses",
-      "sourceUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+      "sourceName": "Semafor",
+      "title": "Ricketts asks for tariff relief if China hits back",
+      "sourceUrl": "https://www.semafor.com/article/12/23/2026/republican-senator-pushes-trade-carveout-designed-to-sway-trump-on-chip-controls"
     },
     {
-      "id": "content-item_2026-12-25_04_illinois-sets-safety-duties-for-the-largest-ai-models_ad35bb26",
+      "id": "content-item_2026-12-26_04_a-house-bill-targets-extraction-of-closed-us-models_6c9e63a4",
       "sourceKind": "regulation",
-      "sourceName": "Illinois General Assembly",
-      "title": "Illinois sets safety duties for the largest AI models",
-      "sourceUrl": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114"
+      "sourceName": "Congress.gov",
+      "title": "A House bill targets extraction of closed US models",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11580"
     },
     {
-      "id": "content-item_2026-12-25_05_england-and-wales-publish-ai-prompts-for-tribunal-users_e64fc4eb",
-      "sourceKind": "regulation",
-      "sourceName": "Courts and Tribunals Judiciary",
-      "title": "England and Wales publish AI prompts for tribunal users",
-      "sourceUrl": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/"
-    },
-    {
-      "id": "content-item_2026-12-25_06_altman-asks-for-a-federal-agency-over-the-strongest-models_a62b1041",
-      "sourceKind": "x",
-      "sourceName": "X",
-      "title": "Altman asks for a federal agency over the strongest models",
-      "sourceUrl": "https://x.com/sama/status/2135841878721589325"
-    },
-    {
-      "id": "content-item_2026-12-25_07_anthropic-s-grant-terms-waive-claims-over-similar-research_c0ec681c",
+      "id": "content-item_2026-12-26_05_open-source-groups-are-organising-for-the-next-congress_026de195",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic's grant terms waive claims over similar research",
-      "sourceUrl": "https://conjectures.claude.com/grant-terms"
+      "sourceName": "Semafor",
+      "title": "Open-source groups are organising for the next Congress",
+      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
     },
     {
-      "id": "content-item_2026-12-25_08_entrepreneur-asks-a-court-to-reject-meta-s-fair-use-defence_e3fe243a",
+      "id": "content-item_2026-12-26_06_a-review-says-anthropic-s-agents-could-bypass-oversight_921f33a4",
+      "sourceKind": "research",
+      "sourceName": "METR",
+      "title": "A review says Anthropic's agents could bypass oversight",
+      "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "id": "content-item_2026-12-26_07_google-can-block-an-agent-action-before-it-runs_f3e7113f",
       "sourceKind": "article",
-      "sourceName": "CourtListener",
-      "title": "Entrepreneur asks a court to reject Meta's fair-use defence",
-      "sourceUrl": "https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/"
+      "sourceName": "Google DeepMind",
+      "title": "Google can block an agent action before it runs",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
-      "id": "content-item_2026-12-25_09_palo-alto-networks-agrees-to-buy-terra-security_8287cf1b",
+      "id": "content-item_2026-12-26_08_amazon-australia-pulls-ai-chatbot-toys_628673f9",
       "sourceKind": "article",
-      "sourceName": "Palo Alto Networks",
-      "title": "Palo Alto Networks agrees to buy Terra Security",
-      "sourceUrl": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"
+      "sourceName": "ABC News",
+      "title": "Amazon Australia pulls AI chatbot toys",
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"
     },
     {
-      "id": "content-item_2026-12-25_10_cloudflare-says-attack-response-calls-jumped-3-000_02832e91",
+      "id": "content-item_2026-12-26_09_oracle-is-weighing-more-than-41-000-job-cuts_a0251d9b",
       "sourceKind": "article",
-      "sourceName": "Cloudflare",
-      "title": "Cloudflare says attack-response calls jumped 3,000%",
-      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+      "sourceName": "Computing",
+      "title": "Oracle is weighing more than 41,000 job cuts",
+      "sourceUrl": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge"
     },
     {
-      "id": "content-item_2026-12-25_11_invariant-can-block-an-agent-tool-call-that-breaks-a-rule_66864d75",
+      "id": "content-item_2026-12-26_10_openai-is-listed-by-70-of-100-software-vendors_f359612a",
+      "sourceKind": "article",
+      "sourceName": "Subprocessor Index",
+      "title": "OpenAI is listed by 70 of 100 software vendors",
+      "sourceUrl": "https://saassubprocessors.com/"
+    },
+    {
+      "id": "content-item_2026-12-26_11_yoloai-runs-a-coding-agent-in-a-disposable-sandbox_f3940fe3",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Invariant can block an agent tool call that breaks a rule",
-      "sourceUrl": "https://github.com/invariantlabs-ai/invariant"
+      "title": "yoloAI runs a coding agent in a disposable sandbox",
+      "sourceUrl": "https://github.com/kstenerud/yoloai"
     },
     {
-      "id": "content-item_2026-12-25_12_litellm-puts-many-models-behind-one-gateway_e2820020",
+      "id": "content-item_2026-12-26_12_cisco-s-mcp-scanner-checks-a-tool-server-before-you-trust-it_042d97c7",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "LiteLLM puts many models behind one gateway",
-      "sourceUrl": "https://github.com/BerriAI/litellm"
+      "title": "Cisco's MCP Scanner checks a tool server before you trust it",
+      "sourceUrl": "https://github.com/cisco-ai-defense/mcp-scanner"
     },
     {
-      "id": "content-item_2026-12-25_13_deepeval-scores-an-agent-s-steps-like-a-test-suite_58b39f13",
+      "id": "content-item_2026-12-26_13_arcjet-checks-a-tool-call-inside-your-own-code_157e4152",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "DeepEval scores an agent's steps like a test suite",
-      "sourceUrl": "https://github.com/confident-ai/deepeval"
+      "title": "Arcjet checks a tool call inside your own code",
+      "sourceUrl": "https://github.com/arcjet/arcjet-js"
     }
   ]
 }

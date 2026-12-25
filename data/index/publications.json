@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-24T20:10:52Z",
+  "generatedAtUtc": "2026-12-25T20:09:44Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-26",
+      "slug": "2026-12-26",
+      "status": "published",
+      "publicationDateUtc": "2026-12-25T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "Singapore will charge Megaspeed on Monday",
+      "friendlyHeader": "Singapore will charge Megaspeed on Monday",
+      "summary": "Singapore is set to charge Megaspeed International on Monday over alleged criminal proceeds. The company is at the centre of claims that Nvidia chips were diverted to China. The charges are not a finding that those chips were diverted. The same week, the United States and China extended a trade truce to 10 July 2027. That statement does not mention the chip-export bill.",
+      "friendlySummary": "Singapore plans to charge Megaspeed on Monday over alleged criminal proceeds. The firm is tied to claims that Nvidia chips went to China. The charges do not decide that claim. The US and China also extended a trade truce to 10 July 2027. Their statement does not mention the chip bill.",
+      "itemCount": 13,
+      "href": "issues/2026-12-26.html",
+      "dataUrl": "data/daily-publications/2026-12-26.json"
+    },
     {
       "id": "daily-publication_2026-12-25",
       "slug": "2026-12-25",
