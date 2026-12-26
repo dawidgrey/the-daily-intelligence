@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-27_09_small-open-models-are-falling-further-behind_a9af9ae6",
+  "sourceKind": "research",
+  "sourceName": "Epoch AI",
+  "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "canonicalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-26T20:13:09Z",
+  "createdAtUtc": "2026-12-26T20:13:09Z",
+  "updatedAtUtc": "2026-12-26T20:13:09Z",
+  "title": "Small open models are falling further behind",
+  "friendlyTitle": "Small open models are falling further behind",
+  "summary": "Epoch AI compared open-weight models under 40 billion parameters with the leading models on its capability index. The average lag since January 2024 is 11.2 months. The 90 percent range is 9.8 to 12.2 months. The gap between the two trend lines widened from 6.3 months in January 2024 to 16.2 months in December 2026.",
+  "friendlySummary": "Epoch says small open models trail the leaders by 11.2 months on average since 2024. The likely range is 9.8 to 12.2 months. The gap between the trends grew to 16.2 months by December 2026.",
+  "whyItMatters": "A laptop can run strong older systems. It does not match the current top. Epoch's scores are from the 21 December refit. On coding tests the lag is about five to seven months. On a factual-recall test it is about 28 months. Epoch's line that laptop-sized models reach a named top model around mid-2027 is a projection. It assumes this class of machine still fits the weights.",
+  "friendlyWhyItMatters": "A laptop can run older strong models, not the current top. Coding is closer than factual recall. A mid-2027 catch-up line is a projection. It assumes today's laptop class still fits the weights.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "research",
+    "legacyPublicationSlug": "2026-12-27"
+  }
+}

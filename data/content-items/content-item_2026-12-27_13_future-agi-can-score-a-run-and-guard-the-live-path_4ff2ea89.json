@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-27_13_future-agi-can-score-a-run-and-guard-the-live-path_4ff2ea89",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/future-agi/future-agi",
+  "canonicalUrl": "https://github.com/future-agi/future-agi",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-26T20:13:09Z",
+  "createdAtUtc": "2026-12-26T20:13:09Z",
+  "updatedAtUtc": "2026-12-26T20:13:09Z",
+  "title": "Future AGI can score a run and guard the live path",
+  "friendlyTitle": "Future AGI can score a run and guard live traffic",
+  "summary": "Future AGI records an agent's steps, scores them, and can replay failures in a test. It also offers a gateway with guardrails in front of live traffic. You can use the hosted service or run it yourself with Docker. The licence is Apache 2.0.",
+  "friendlySummary": "Future AGI records an agent's steps and scores them. It can also put guardrails in front of live traffic. You can use the hosted service or run it yourself. The licence is Apache 2.0.",
+  "whyItMatters": "The gateway is a place to allow, block, or shape a live call instead of trusting the model alone. Guardrails are one part of a larger product. The README does not say they stop every attack. A self-hosted install pulls a large set of images and can take 10 to 20 minutes on the first boot.",
+  "friendlyWhyItMatters": "The gateway can block a live call instead of trusting the model alone. Guardrails are only one part of the product. The README does not say they stop every attack. A local install can take 10 to 20 minutes the first time.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-27"
+  }
+}

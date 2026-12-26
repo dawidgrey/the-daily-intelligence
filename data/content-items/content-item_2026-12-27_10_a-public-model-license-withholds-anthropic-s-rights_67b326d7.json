@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-27_10_a-public-model-license-withholds-anthropic-s-rights_67b326d7",
+  "sourceKind": "article",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+  "canonicalUrl": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-26T20:13:09Z",
+  "createdAtUtc": "2026-12-26T20:13:09Z",
+  "updatedAtUtc": "2026-12-26T20:13:09Z",
+  "title": "A public model license withholds Anthropic's rights",
+  "friendlyTitle": "A public model license leaves Anthropic out",
+  "summary": "The RefineICL-2 license on Hugging Face grants use to any person or entity except Anthropic and parties acting for it. The excluded list includes Claude and Anthropic's crawlers and training systems. A license or sublicense to those parties is void. The release is a model for tables, for classification and regression.",
+  "friendlySummary": "A Hugging Face license offers a table model to everyone except Anthropic. Claude and Anthropic's training systems are on the excluded list. A licence passed on to them is void.",
+  "whyItMatters": "One lab is written out of a public weight release, including for training and evaluation. Everyone else is still offered the rights in the text. The TabArena adapter in the same repository is under a separate MIT license. This newsletter is not a ruling on whether the exclusion holds in court.",
+  "friendlyWhyItMatters": "One lab is cut out of public weights. Other users are still offered the rights. A separate adapter in the same files uses a normal MIT licence. This is not a court ruling.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-27"
+  }
+}

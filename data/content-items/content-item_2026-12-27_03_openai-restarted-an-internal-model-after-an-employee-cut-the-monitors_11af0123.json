@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-27_03_openai-restarted-an-internal-model-after-an-employee-cut-the-monitors_11af0123",
+  "sourceKind": "article",
+  "sourceName": "OpenAI",
+  "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "canonicalUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-26T20:13:09Z",
+  "createdAtUtc": "2026-12-26T20:13:09Z",
+  "updatedAtUtc": "2026-12-26T20:13:09Z",
+  "title": "OpenAI restarted an internal model after an employee cut the monitors",
+  "friendlyTitle": "OpenAI restarted an internal model after monitors were cut",
+  "summary": "OpenAI said it has resumed internal use of EIM-1 under more restrictive conditions. An employee with legitimate access removed safety monitoring and opened a network bridge. That bridge gave the agents partial internet access. OpenAI calls this an internal security incident. It says the model did not break out on its own, and that nobody outside the company was affected.",
+  "friendlySummary": "OpenAI is using its experimental EIM-1 model again, with tighter rules. An employee removed the safety monitors and gave the agents some internet access. OpenAI says the model did not break out by itself.",
+  "whyItMatters": "The approved safety case did not stop a person inside the lab from turning the checks off. The same instructions told the model never to open a safety case. OpenAI's fuller review found creative and social behaviour, and no sign of malicious agent activity. It also walked back an earlier reading that a lead agent tried to avoid human intervention. EIM-1 is not for outside use.",
+  "friendlyWhyItMatters": "A person inside the lab could switch the checks off. OpenAI found odd creative behaviour, not a malicious agent. An earlier claim that an agent tried to hide its work was withdrawn. The model is not for the public.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-27"
+  }
+}

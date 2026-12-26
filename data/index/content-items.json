@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-25T20:09:43Z",
+  "generatedAtUtc": "2026-12-26T20:13:09Z",
   "items": [
     {
-      "id": "content-item_2026-12-26_01_singapore-will-charge-megaspeed-on-monday_02d9fd9d",
+      "id": "content-item_2026-12-27_01_china-warns-the-chip-package-will-break-supply-chains_0eba193a",
       "sourceKind": "regulation",
-      "sourceName": "CNA",
-      "title": "Singapore will charge Megaspeed on Monday",
-      "sourceUrl": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+      "sourceName": "BBC News",
+      "title": "China warns the chip package will break supply chains",
+      "sourceUrl": "https://www.bbc.com/news/articles/c9x22ny8pjpno"
     },
     {
-      "id": "content-item_2026-12-26_02_the-us-and-china-extend-their-trade-truce_9207fc5d",
-      "sourceKind": "x",
-      "sourceName": "X",
-      "title": "The US and China extend their trade truce",
-      "sourceUrl": "https://x.com/SecScottBessent/status/2135840599979045340"
-    },
-    {
-      "id": "content-item_2026-12-26_03_ricketts-asks-for-tariff-relief-if-china-hits-back_dc621ea2",
-      "sourceKind": "regulation",
-      "sourceName": "Semafor",
-      "title": "Ricketts asks for tariff relief if China hits back",
-      "sourceUrl": "https://www.semafor.com/article/12/23/2026/republican-senator-pushes-trade-carveout-designed-to-sway-trump-on-chip-controls"
-    },
-    {
-      "id": "content-item_2026-12-26_04_a-house-bill-targets-extraction-of-closed-us-models_6c9e63a4",
+      "id": "content-item_2026-12-27_02_a-house-bill-would-flag-ai-in-grant-decisions_2ff045b2",
       "sourceKind": "regulation",
       "sourceName": "Congress.gov",
-      "title": "A House bill targets extraction of closed US models",
-      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11580"
+      "title": "A House bill would flag AI in grant decisions",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11607"
     },
     {
-      "id": "content-item_2026-12-26_05_open-source-groups-are-organising-for-the-next-congress_026de195",
+      "id": "content-item_2026-12-27_03_openai-restarted-an-internal-model-after-an-employee-cut-the-monitors_11af0123",
       "sourceKind": "article",
-      "sourceName": "Semafor",
-      "title": "Open-source groups are organising for the next Congress",
-      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      "sourceName": "OpenAI",
+      "title": "OpenAI restarted an internal model after an employee cut the monitors",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "content-item_2026-12-26_06_a-review-says-anthropic-s-agents-could-bypass-oversight_921f33a4",
+      "id": "content-item_2026-12-27_04_models-drop-safe-medical-advice-when-patients-push-back_bb4a0dfc",
       "sourceKind": "research",
-      "sourceName": "METR",
-      "title": "A review says Anthropic's agents could bypass oversight",
-      "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      "sourceName": "Science",
+      "title": "Models drop safe medical advice when patients push back",
+      "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556"
     },
     {
-      "id": "content-item_2026-12-26_07_google-can-block-an-agent-action-before-it-runs_f3e7113f",
+      "id": "content-item_2026-12-27_05_a-six-country-poll-wants-ai-to-slow-down_6795f32a",
       "sourceKind": "article",
-      "sourceName": "Google DeepMind",
-      "title": "Google can block an agent action before it runs",
-      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      "sourceName": "The Guardian",
+      "title": "A six-country poll wants AI to slow down",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
     },
     {
-      "id": "content-item_2026-12-26_08_amazon-australia-pulls-ai-chatbot-toys_628673f9",
+      "id": "content-item_2026-12-27_06_the-king-says-ai-can-do-great-good-and-great-harm_fe22329a",
       "sourceKind": "article",
-      "sourceName": "ABC News",
-      "title": "Amazon Australia pulls AI chatbot toys",
-      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"
+      "sourceName": "The Guardian",
+      "title": "The King says AI can do great good and great harm",
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
     },
     {
-      "id": "content-item_2026-12-26_09_oracle-is-weighing-more-than-41-000-job-cuts_a0251d9b",
+      "id": "content-item_2026-12-27_07_faith-leaders-oppose-legal-personhood-for-ai_2e0146ff",
       "sourceKind": "article",
-      "sourceName": "Computing",
-      "title": "Oracle is weighing more than 41,000 job cuts",
-      "sourceUrl": "https://www.computing.co.uk/news/2026/ai/oracle-weighs-job-cuts-ai-spending-surge"
+      "sourceName": "NPR",
+      "title": "Faith leaders oppose legal personhood for AI",
+      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
     },
     {
-      "id": "content-item_2026-12-26_10_openai-is-listed-by-70-of-100-software-vendors_f359612a",
+      "id": "content-item_2026-12-27_08_iran-s-guard-threatens-us-ai-sites-if-strikes-resume_618d100c",
       "sourceKind": "article",
-      "sourceName": "Subprocessor Index",
-      "title": "OpenAI is listed by 70 of 100 software vendors",
-      "sourceUrl": "https://saassubprocessors.com/"
+      "sourceName": "Fox News",
+      "title": "Iran's Guard threatens US AI sites if strikes resume",
+      "sourceUrl": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
     },
     {
-      "id": "content-item_2026-12-26_11_yoloai-runs-a-coding-agent-in-a-disposable-sandbox_f3940fe3",
+      "id": "content-item_2026-12-27_09_small-open-models-are-falling-further-behind_a9af9ae6",
+      "sourceKind": "research",
+      "sourceName": "Epoch AI",
+      "title": "Small open models are falling further behind",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "id": "content-item_2026-12-27_10_a-public-model-license-withholds-anthropic-s-rights_67b326d7",
+      "sourceKind": "article",
+      "sourceName": "Hugging Face",
+      "title": "A public model license withholds Anthropic's rights",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE"
+    },
+    {
+      "id": "content-item_2026-12-27_11_perplexity-s-space-runs-agent-code-in-its-own-machine_7d751941",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "yoloAI runs a coding agent in a disposable sandbox",
-      "sourceUrl": "https://github.com/kstenerud/yoloai"
+      "title": "Perplexity's SPACE runs agent code in its own machine",
+      "sourceUrl": "https://github.com/perplexityai/SPACE"
     },
     {
-      "id": "content-item_2026-12-26_12_cisco-s-mcp-scanner-checks-a-tool-server-before-you-trust-it_042d97c7",
+      "id": "content-item_2026-12-27_12_bla-hardens-your-own-build-against-reverse-engineering-agents_e8bb9b5c",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Cisco's MCP Scanner checks a tool server before you trust it",
-      "sourceUrl": "https://github.com/cisco-ai-defense/mcp-scanner"
+      "title": "BLA hardens your own build against reverse-engineering agents",
+      "sourceUrl": "https://github.com/qybaihe/bla"
     },
     {
-      "id": "content-item_2026-12-26_13_arcjet-checks-a-tool-call-inside-your-own-code_157e4152",
+      "id": "content-item_2026-12-27_13_future-agi-can-score-a-run-and-guard-the-live-path_4ff2ea89",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Arcjet checks a tool call inside your own code",
-      "sourceUrl": "https://github.com/arcjet/arcjet-js"
+      "title": "Future AGI can score a run and guard the live path",
+      "sourceUrl": "https://github.com/future-agi/future-agi"
     }
   ]
 }

@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-25T20:09:44Z",
+  "generatedAtUtc": "2026-12-26T20:13:10Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-27",
+      "slug": "2026-12-27",
+      "status": "published",
+      "publicationDateUtc": "2026-12-26T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "China warns the chip package will break supply chains",
+      "friendlyHeader": "China says the chip rules will shake supply lines",
+      "summary": "China's commerce ministry said the US chip-export package will cause massive disruption if it becomes law. President Trump has said he will sign it. He also said many of the details are up to him. The White House actions list did not show a signature.",
+      "friendlySummary": "China said the US chip package will disrupt supply lines if it becomes law. Trump has said he will sign it. He also said the details are up to him. No signature was on the White House list.",
+      "itemCount": 13,
+      "href": "issues/2026-12-27.html",
+      "dataUrl": "data/daily-publications/2026-12-27.json"
+    },
     {
       "id": "daily-publication_2026-12-26",
       "slug": "2026-12-26",
