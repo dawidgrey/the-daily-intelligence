@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-29_12_brig-runs-a-coding-agent-in-its-own-machine_b55c9238",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/brig-sh/brig",
+  "canonicalUrl": "https://github.com/brig-sh/brig",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-28T20:12:27Z",
+  "createdAtUtc": "2026-12-28T20:12:27Z",
+  "updatedAtUtc": "2026-12-28T20:12:27Z",
+  "title": "Brig runs a coding agent in its own machine",
+  "friendlyTitle": "Brig runs a coding agent in its own machine",
+  "summary": "Brig starts a coding agent inside a small virtual machine on your computer. The agent gets the one project you name. It does not see the rest of the disk, the keychain or the SSH agent.",
+  "friendlySummary": "Brig runs a coding agent in a small virtual machine on your computer. The agent sees only the project you name.",
+  "whyItMatters": "You can let an agent work without approving each command, inside that boundary. It can still change or delete files in the project, including git data. The machine can reach the internet unless you add a network policy. Intel Macs are not supported. The project is not at version 1.0.",
+  "friendlyWhyItMatters": "You can skip approving every command inside that box. The agent can still change files in the project. It can still use the internet unless you limit it. Intel Macs are not supported.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-29"
+  }
+}

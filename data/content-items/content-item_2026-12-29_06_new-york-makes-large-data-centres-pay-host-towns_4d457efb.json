@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-29_06_new-york-makes-large-data-centres-pay-host-towns_4d457efb",
+  "sourceKind": "regulation",
+  "sourceName": "Governor of New York",
+  "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+  "canonicalUrl": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-28T20:12:27Z",
+  "createdAtUtc": "2026-12-28T20:12:27Z",
+  "updatedAtUtc": "2026-12-28T20:12:27Z",
+  "title": "New York makes large data centres pay host towns",
+  "friendlyTitle": "New York makes big data centres pay local towns",
+  "summary": "Governor Kathy Hochul signed the Responsible Data Center Development Act on 24 December. Data centres of 20 megawatts or more must get at least 70 percent of their energy from renewable sources by 2040. The state is ending sales-tax breaks for centres of that size. Centres of 36 megawatts or more must hold public hearings and pay at least $1 million per megawatt into a community fund.",
+  "friendlySummary": "New York's governor signed a data-centre law on 24 December. Large sites must buy mostly renewable power by 2040. The biggest sites must pay host towns at least $1 million per megawatt.",
+  "whyItMatters": "Builders of large computing sites in New York take on local payments and lose state tax breaks and cheap hydropower. An extra pause on permits for centres of 36 megawatts or more starts only after the state finishes an environmental review. Hospitals, schools and other critical institutions are left free to build their own core systems.",
+  "friendlyWhyItMatters": "AI computing projects in New York get a higher local bill. A further permit pause starts only after an environmental review. Hospitals and schools are left out.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-29"
+  }
+}

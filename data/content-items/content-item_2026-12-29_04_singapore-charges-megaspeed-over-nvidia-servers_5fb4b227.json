@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-29_04_singapore-charges-megaspeed-over-nvidia-servers_5fb4b227",
+  "sourceKind": "regulation",
+  "sourceName": "Singapore Police Force",
+  "sourceUrl": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+  "canonicalUrl": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-28T20:12:27Z",
+  "createdAtUtc": "2026-12-28T20:12:27Z",
+  "updatedAtUtc": "2026-12-28T20:12:27Z",
+  "title": "Singapore charges Megaspeed over Nvidia servers",
+  "friendlyTitle": "Singapore charges Megaspeed over Nvidia servers",
+  "summary": "Singapore police charged Megaspeed International in court on 28 December. Two charges allege that it conspired with Aperia International to transfer 576 servers containing Nvidia chips to Superphi. Police put the value at about US$161.84 million. Megaspeed is the seventh company charged in the case.",
+  "friendlySummary": "Singapore police charged Megaspeed on 28 December. They allege it helped move 576 servers with Nvidia chips. Police put the value at about US$162 million.",
+  "whyItMatters": "The charges are about who moved advanced Nvidia hardware after it was bought. A Singapore court case now sits on that chain. The charges are allegations. Police said the investigations are continuing. Aperia was already charged over false statements made when the servers were purchased.",
+  "friendlyWhyItMatters": "The case is about who can pass on advanced chips after a sale. These are allegations. The investigation is still open.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-29"
+  }
+}

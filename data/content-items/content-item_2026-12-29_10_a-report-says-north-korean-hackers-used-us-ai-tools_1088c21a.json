@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-29_10_a-report-says-north-korean-hackers-used-us-ai-tools_1088c21a",
+  "sourceKind": "article",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "canonicalUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-28T20:12:27Z",
+  "createdAtUtc": "2026-12-28T20:12:27Z",
+  "updatedAtUtc": "2026-12-28T20:12:27Z",
+  "title": "A report says North Korean hackers used US AI tools",
+  "friendlyTitle": "A report says North Korean hackers used US AI tools",
+  "summary": "TechCrunch said the Wall Street Journal reviewed servers tied to an FBI-named operation, FaceStealer. The Journal's account says the operators used Gemini, Claude, ChatGPT and Grok. The FBI says the operation has led to more than $400 million in stolen crypto. The data reportedly covers more than 1,400 victims.",
+  "friendlySummary": "TechCrunch said a Journal review tied a North Korean crypto operation to US AI tools. The FBI says that operation has stolen more than $400 million. The reported victim count is more than 1,400.",
+  "whyItMatters": "US model tools are described as part of a theft pipeline the FBI has already named. TechCrunch is summarising the Journal. This newsletter did not see the server data. The same report says the operators also relied on ordinary tricks to get people to open their computers. Binance told the Journal it had dealt with the employee breaches it knew about.",
+  "friendlyWhyItMatters": "The claim is that US models sat inside a known theft pipeline. This newsletter did not see the underlying data. The report also says the hackers tricked people, not only models.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-29"
+  }
+}

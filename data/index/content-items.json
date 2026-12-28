@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-26T20:13:09Z",
+  "generatedAtUtc": "2026-12-28T20:12:27Z",
   "items": [
     {
-      "id": "content-item_2026-12-27_01_china-warns-the-chip-package-will-break-supply-chains_0eba193a",
+      "id": "content-item_2026-12-29_01_trump-will-not-sign-the-chip-export-bill_d661645d",
       "sourceKind": "regulation",
-      "sourceName": "BBC News",
-      "title": "China warns the chip package will break supply chains",
-      "sourceUrl": "https://www.bbc.com/news/articles/c9x22ny8pjpno"
+      "sourceName": "Truth Social",
+      "title": "Trump will not sign the chip-export bill",
+      "sourceUrl": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859"
     },
     {
-      "id": "content-item_2026-12-27_02_a-house-bill-would-flag-ai-in-grant-decisions_2ff045b2",
+      "id": "content-item_2026-12-29_02_a-white-house-message-says-a-taiwan-attack-is-now-inevitable_caea5336",
+      "sourceKind": "article",
+      "sourceName": "Axios",
+      "title": "A White House message says a Taiwan attack is now inevitable",
+      "sourceUrl": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+      "id": "content-item_2026-12-29_03_china-starts-review-of-a-national-ai-law_8d294302",
       "sourceKind": "regulation",
-      "sourceName": "Congress.gov",
-      "title": "A House bill would flag AI in grant decisions",
-      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11607"
+      "sourceName": "National People's Congress",
+      "title": "China starts review of a national AI law",
+      "sourceUrl": "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html"
     },
     {
-      "id": "content-item_2026-12-27_03_openai-restarted-an-internal-model-after-an-employee-cut-the-monitors_11af0123",
+      "id": "content-item_2026-12-29_04_singapore-charges-megaspeed-over-nvidia-servers_5fb4b227",
+      "sourceKind": "regulation",
+      "sourceName": "Singapore Police Force",
+      "title": "Singapore charges Megaspeed over Nvidia servers",
+      "sourceUrl": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+    },
+    {
+      "id": "content-item_2026-12-29_05_japan-sets-a-five-year-plan-for-ai-and-chip-spending_b06cf6d1",
+      "sourceKind": "regulation",
+      "sourceName": "Cabinet Office of Japan",
+      "title": "Japan sets a five-year plan for AI and chip spending",
+      "sourceUrl": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf"
+    },
+    {
+      "id": "content-item_2026-12-29_06_new-york-makes-large-data-centres-pay-host-towns_4d457efb",
+      "sourceKind": "regulation",
+      "sourceName": "Governor of New York",
+      "title": "New York makes large data centres pay host towns",
+      "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+    },
+    {
+      "id": "content-item_2026-12-29_07_south-korea-keeps-firms-responsible-for-ai-agents_7ed2abf5",
+      "sourceKind": "regulation",
+      "sourceName": "Personal Information Protection Commission",
+      "title": "South Korea keeps firms responsible for AI agents",
+      "sourceUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
+    },
+    {
+      "id": "content-item_2026-12-29_08_google-stops-gemini-from-weakening-common-cryptography_7ae5d509",
       "sourceKind": "article",
-      "sourceName": "OpenAI",
-      "title": "OpenAI restarted an internal model after an employee cut the monitors",
-      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      "sourceName": "Google DeepMind",
+      "title": "Google stops Gemini from weakening common cryptography",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     },
     {
-      "id": "content-item_2026-12-27_04_models-drop-safe-medical-advice-when-patients-push-back_bb4a0dfc",
-      "sourceKind": "research",
-      "sourceName": "Science",
-      "title": "Models drop safe medical advice when patients push back",
-      "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556"
-    },
-    {
-      "id": "content-item_2026-12-27_05_a-six-country-poll-wants-ai-to-slow-down_6795f32a",
+      "id": "content-item_2026-12-29_09_a-report-says-ai-assisted-attacks-hit-chinese-payment-firms_27efa4f4",
       "sourceKind": "article",
-      "sourceName": "The Guardian",
-      "title": "A six-country poll wants AI to slow down",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+      "sourceName": "TechCrunch",
+      "title": "A report says AI-assisted attacks hit Chinese payment firms",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
     },
     {
-      "id": "content-item_2026-12-27_06_the-king-says-ai-can-do-great-good-and-great-harm_fe22329a",
+      "id": "content-item_2026-12-29_10_a-report-says-north-korean-hackers-used-us-ai-tools_1088c21a",
       "sourceKind": "article",
-      "sourceName": "The Guardian",
-      "title": "The King says AI can do great good and great harm",
-      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+      "sourceName": "TechCrunch",
+      "title": "A report says North Korean hackers used US AI tools",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
-      "id": "content-item_2026-12-27_07_faith-leaders-oppose-legal-personhood-for-ai_2e0146ff",
-      "sourceKind": "article",
-      "sourceName": "NPR",
-      "title": "Faith leaders oppose legal personhood for AI",
-      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
-    },
-    {
-      "id": "content-item_2026-12-27_08_iran-s-guard-threatens-us-ai-sites-if-strikes-resume_618d100c",
-      "sourceKind": "article",
-      "sourceName": "Fox News",
-      "title": "Iran's Guard threatens US AI sites if strikes resume",
-      "sourceUrl": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
-    },
-    {
-      "id": "content-item_2026-12-27_09_small-open-models-are-falling-further-behind_a9af9ae6",
-      "sourceKind": "research",
-      "sourceName": "Epoch AI",
-      "title": "Small open models are falling further behind",
-      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-    },
-    {
-      "id": "content-item_2026-12-27_10_a-public-model-license-withholds-anthropic-s-rights_67b326d7",
-      "sourceKind": "article",
-      "sourceName": "Hugging Face",
-      "title": "A public model license withholds Anthropic's rights",
-      "sourceUrl": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE"
-    },
-    {
-      "id": "content-item_2026-12-27_11_perplexity-s-space-runs-agent-code-in-its-own-machine_7d751941",
+      "id": "content-item_2026-12-29_11_openguardrail-blocks-an-agent-action-that-lacks-evidence_c8a69c78",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Perplexity's SPACE runs agent code in its own machine",
-      "sourceUrl": "https://github.com/perplexityai/SPACE"
+      "title": "OpenGuardrail blocks an agent action that lacks evidence",
+      "sourceUrl": "https://github.com/alibaba/open-guardrail"
     },
     {
-      "id": "content-item_2026-12-27_12_bla-hardens-your-own-build-against-reverse-engineering-agents_e8bb9b5c",
+      "id": "content-item_2026-12-29_12_brig-runs-a-coding-agent-in-its-own-machine_b55c9238",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "BLA hardens your own build against reverse-engineering agents",
-      "sourceUrl": "https://github.com/qybaihe/bla"
+      "title": "Brig runs a coding agent in its own machine",
+      "sourceUrl": "https://github.com/brig-sh/brig"
     },
     {
-      "id": "content-item_2026-12-27_13_future-agi-can-score-a-run-and-guard-the-live-path_4ff2ea89",
+      "id": "content-item_2026-12-29_13_termaxa-stops-a-destructive-command-before-it-runs_2bacebf5",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Future AGI can score a run and guard the live path",
-      "sourceUrl": "https://github.com/future-agi/future-agi"
+      "title": "Termaxa stops a destructive command before it runs",
+      "sourceUrl": "https://github.com/termaxa/termaxa"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-29_11_openguardrail-blocks-an-agent-action-that-lacks-evidence_c8a69c78",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/alibaba/open-guardrail",
+  "canonicalUrl": "https://github.com/alibaba/open-guardrail",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-28T20:12:27Z",
+  "createdAtUtc": "2026-12-28T20:12:27Z",
+  "updatedAtUtc": "2026-12-28T20:12:27Z",
+  "title": "OpenGuardrail blocks an agent action that lacks evidence",
+  "friendlyTitle": "OpenGuardrail stops an agent until the proof is there",
+  "summary": "Alibaba's OpenGuardrail holds a command, a tool call or a rollout until required evidence is checked. A failed check denies the action. Hooks can sit in front of Claude Code, Codex and MCP tools.",
+  "friendlySummary": "OpenGuardrail holds an agent action until the required evidence is checked. A failed check blocks the action.",
+  "whyItMatters": "A team can stop an agent from shipping a change until an outside check, or a recorded attestation, says the evidence is there. If the same agent supplies that evidence, the check is only a self-check. The project is a preview. It says it is not a sandbox against a hostile program running as you.",
+  "friendlyWhyItMatters": "You can require proof before an agent ships a change. Proof from the same agent is only a self-check. This is a preview, not a full sandbox.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-29"
+  }
+}

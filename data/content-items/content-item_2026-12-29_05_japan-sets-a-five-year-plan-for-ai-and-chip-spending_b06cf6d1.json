@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-29_05_japan-sets-a-five-year-plan-for-ai-and-chip-spending_b06cf6d1",
+  "sourceKind": "regulation",
+  "sourceName": "Cabinet Office of Japan",
+  "sourceUrl": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf",
+  "canonicalUrl": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-28T20:12:27Z",
+  "createdAtUtc": "2026-12-28T20:12:27Z",
+  "updatedAtUtc": "2026-12-28T20:12:27Z",
+  "title": "Japan sets a five-year plan for AI and chip spending",
+  "friendlyTitle": "Japan sets a five-year plan for AI and chips",
+  "summary": "Japan's cabinet adopted the Japan Growth Strategy Execution Plan on 25 December. It treats the next five years as a period of concentrated investment across 17 fields. The plan puts combined public and private investment at about ¥160 trillion over that period. Semiconductors for physical intelligent systems are listed at ¥39.4 trillion of that. Vertical AI is listed at ¥7.7 trillion. Cloud, data centres and batteries are listed at ¥21.9 trillion.",
+  "friendlySummary": "Japan's cabinet adopted a five-year investment plan on 25 December. It puts public and private spending at about ¥160 trillion. Chips, industry AI, and data centres are named lines in that total.",
+  "whyItMatters": "The plan tells chip and AI firms where Tokyo expects the money to go. The ¥160 trillion figure is an estimate of public and private investment. It is not cash already spent. A special account for part of the public share still needs a bill in the next ordinary Diet session. The budget that would start the spending is still a draft.",
+  "friendlyWhyItMatters": "Firms can see where the state wants the money. The total is an estimate, not cash in hand. Part of the public funding still needs a new law. The budget is still a draft.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-29"
+  }
+}

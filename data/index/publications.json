@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-26T20:13:10Z",
+  "generatedAtUtc": "2026-12-28T20:12:28Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-29",
+      "slug": "2026-12-29",
+      "status": "published",
+      "publicationDateUtc": "2026-12-28T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "Trump will let the chip bill become law unsigned",
+      "friendlyHeader": "Trump will let the chip bill become law anyway",
+      "summary": "President Trump said he will not sign the US chip-export bill. He said he will let it move forward. A White House message reported by Axios says the bill makes a Taiwan attack inevitable. China's legislature opened the first review of a national AI law.",
+      "friendlySummary": "Trump said he will not sign the chip-export bill. He said he will let it go ahead. China started its first review of a national AI law.",
+      "itemCount": 13,
+      "href": "issues/2026-12-29.html",
+      "dataUrl": "data/daily-publications/2026-12-29.json"
+    },
     {
       "id": "daily-publication_2026-12-27",
       "slug": "2026-12-27",
