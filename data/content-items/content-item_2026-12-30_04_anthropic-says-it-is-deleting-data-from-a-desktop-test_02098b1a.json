@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_04_anthropic-says-it-is-deleting-data-from-a-desktop-test_02098b1a",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "canonicalUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "Anthropic says it is deleting data from a desktop test",
+  "friendlyTitle": "Anthropic says it is deleting data from a desktop test",
+  "summary": "Anthropic said a fraud-prevention test in Claude Desktop ran from 15 to 27 December on fewer than 10 percent of Free, Pro, Max, and Ultra accounts. The test collected device and security details, including hardware, antivirus status, and whether a VPN was in use. Anthropic said the test did not read chats, documents, or anything a person typed. It said it has turned the test off and is deleting the data.",
+  "friendlySummary": "Anthropic ran a fraud test in Claude Desktop from 15 to 27 December. It reached fewer than 10 percent of personal accounts. It collected device and security details, not chats. Anthropic said it is deleting that data.",
+  "whyItMatters": "Anthropic put collection code on personal computers without a clear notice, then pulled it back after users found it. The company said the code was broader than the test needed and could have allowed access to data it did not collect. The test did not run on Team, Enterprise, API, or Claude for Government accounts. A personal account on a work computer could still have been included. Anthropic said it will keep data where the law requires it. Phone apps had related code that is now off, and a later app update is what removes it.",
+  "friendlyWhyItMatters": "The company put collection code on computers without a clear notice. It said the code could have reached data it did not collect. Work and government plans were left out. A personal account on a work computer could still have been included. Some data can be kept where the law requires it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

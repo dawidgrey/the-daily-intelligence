@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_06_playstation-s-privacy-policy-allows-ai-training-on-personal-data_4c91acb2",
+  "sourceKind": "article",
+  "sourceName": "PlayStation",
+  "sourceUrl": "https://www.playstation.com/en-us/legal/privacy-policy/",
+  "canonicalUrl": "https://www.playstation.com/en-us/legal/privacy-policy/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "PlayStation's privacy policy allows AI training on personal data",
+  "friendlyTitle": "PlayStation's policy allows AI training on account data",
+  "summary": "PlayStation's privacy policy says Sony may use personal information to develop and train artificial intelligence and machine learning models. The policy covers account details and data collected automatically from consoles and games. The Verge reported that Sony emailed account holders around 26 December and said the updated policy took effect on 29 September 2026.",
+  "friendlySummary": "PlayStation's privacy policy says Sony may use personal information to train AI models. That includes account details and data from consoles and games. The Verge said Sony's email put the change on 29 September.",
+  "whyItMatters": "A console account is a long record of identity, purchases, and play. Sony's policy now names model training as a use of that record. For accounts in Australia, the policy says Sony Interactive Entertainment Europe Limited controls the personal information. This newsletter did not find a change log on the policy page it read. The September date comes from The Verge's account of Sony's email. The policy text this newsletter read does not show a separate switch for model training.",
+  "friendlyWhyItMatters": "A console account holds identity, purchases, and play. Sony now names model training as a use. Australian accounts are controlled by Sony's European company. The September date comes from The Verge's report of the email. The policy text we read has no separate switch for this training.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

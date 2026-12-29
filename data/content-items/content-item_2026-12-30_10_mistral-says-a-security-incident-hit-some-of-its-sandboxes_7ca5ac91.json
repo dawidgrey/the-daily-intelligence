@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_10_mistral-says-a-security-incident-hit-some-of-its-sandboxes_7ca5ac91",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+  "canonicalUrl": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "Mistral says a security incident hit some of its sandboxes",
+  "friendlyTitle": "Mistral says a security incident hit some test systems",
+  "summary": "Mistral said on 27 December that a security incident affected some of its sandboxes. Reuters said the company described those sandboxes as controlled environments where researchers stress-test models. Mistral said the incident was contained in a few hours. It said stolen credentials were revoked, affected sandboxes were shut down, and affected customers were told.",
+  "friendlySummary": "Mistral said on 27 December that a security incident hit some of its sandboxes. It said the incident was contained in a few hours. Stolen credentials were cancelled and affected customers were told.",
+  "whyItMatters": "A sandbox is where a lab tries a model before customers see it. A break there is a break in the test boundary. Mistral did not say when the incident happened. It did not say what was taken. Reuters said Mistral did not immediately answer an email asking for comment. This account is Reuters' report of Mistral's statement. This newsletter did not read a Mistral post.",
+  "friendlyWhyItMatters": "Those sandboxes are where the lab tests models. Mistral did not say when it happened or what was taken. This account comes from Reuters. We did not read a Mistral post.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

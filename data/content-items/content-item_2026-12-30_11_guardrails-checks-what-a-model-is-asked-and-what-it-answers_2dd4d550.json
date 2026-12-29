@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_11_guardrails-checks-what-a-model-is-asked-and-what-it-answers_2dd4d550",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/guardrails-ai/guardrails",
+  "canonicalUrl": "https://github.com/guardrails-ai/guardrails",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "Guardrails checks what a model is asked and what it answers",
+  "friendlyTitle": "Guardrails checks a model's inputs and answers",
+  "summary": "Guardrails is a Python framework that runs checks on text going into a model and text coming out. The checks look for named risks, such as toxic language, and can block a response that fails. The project also asks a model to return data in a set shape. The README says validators are now installed as separate packages.",
+  "friendlySummary": "Guardrails is a Python tool that checks text going into a model and text coming back. It can block an answer that fails a check. Its validators are installed as separate packages.",
+  "whyItMatters": "A developer can stop a bad answer before it reaches a user. The README says Guardrails planned to end its hosted inference service on 25 August 2026. The checks do not, by themselves, decide which tools an agent may call.",
+  "friendlyWhyItMatters": "You can stop a bad answer before a user sees it. The hosted inference service was planned to end on 25 August 2026. These checks do not decide which tools an agent may use.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "recordType": "PublicationIndex",
-  "generatedAtUtc": "2026-12-28T20:12:28Z",
+  "generatedAtUtc": "2026-12-29T20:10:05Z",
   "items": [
+    {
+      "id": "daily-publication_2026-12-30",
+      "slug": "2026-12-30",
+      "status": "published",
+      "publicationDateUtc": "2026-12-29T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "A House panel will question five technology chiefs",
+      "friendlyHeader": "Congress will question five technology chiefs",
+      "summary": "Frank Pallone scheduled a hearing for 9 February 2027 with the chief executives of Anthropic, Google, Meta, OpenAI, and SpaceX. He said Congress should write enforceable rules for AI. Google said a hacker copied code from two Gemini models over Christmas. Britain's financial regulator told people not to give an AI agent a banking login.",
+      "friendlySummary": "A House committee set a hearing for 9 February 2027 with five technology chief executives. The chair said Congress should write rules for AI. Google said a hacker copied code from two Gemini models.",
+      "itemCount": 13,
+      "href": "issues/2026-12-30.html",
+      "dataUrl": "data/daily-publications/2026-12-30.json"
+    },
     {
       "id": "daily-publication_2026-12-29",
       "slug": "2026-12-29",

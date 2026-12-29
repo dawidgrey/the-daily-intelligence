@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-28T20:12:27Z",
+  "generatedAtUtc": "2026-12-29T20:10:04Z",
   "items": [
     {
-      "id": "content-item_2026-12-29_01_trump-will-not-sign-the-chip-export-bill_d661645d",
+      "id": "content-item_2026-12-30_01_a-house-panel-will-question-five-technology-chiefs_7fff6788",
       "sourceKind": "regulation",
-      "sourceName": "Truth Social",
-      "title": "Trump will not sign the chip-export bill",
-      "sourceUrl": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859"
+      "sourceName": "House Energy and Commerce Committee Democrats",
+      "title": "A House panel will question five technology chiefs",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
     },
     {
-      "id": "content-item_2026-12-29_02_a-white-house-message-says-a-taiwan-attack-is-now-inevitable_caea5336",
+      "id": "content-item_2026-12-30_02_britain-s-finance-regulator-warns-people-off-ai-agent-logins_74873ce5",
+      "sourceKind": "regulation",
+      "sourceName": "Financial Conduct Authority",
+      "title": "Britain's finance regulator warns people off AI agent logins",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    },
+    {
+      "id": "content-item_2026-12-30_03_google-says-a-hacker-copied-code-from-two-gemini-models_4079601c",
       "sourceKind": "article",
-      "sourceName": "Axios",
-      "title": "A White House message says a Taiwan attack is now inevitable",
-      "sourceUrl": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+      "sourceName": "Google",
+      "title": "Google says a hacker copied code from two Gemini models",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "id": "content-item_2026-12-29_03_china-starts-review-of-a-national-ai-law_8d294302",
-      "sourceKind": "regulation",
-      "sourceName": "National People's Congress",
-      "title": "China starts review of a national AI law",
-      "sourceUrl": "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html"
-    },
-    {
-      "id": "content-item_2026-12-29_04_singapore-charges-megaspeed-over-nvidia-servers_5fb4b227",
-      "sourceKind": "regulation",
-      "sourceName": "Singapore Police Force",
-      "title": "Singapore charges Megaspeed over Nvidia servers",
-      "sourceUrl": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
-    },
-    {
-      "id": "content-item_2026-12-29_05_japan-sets-a-five-year-plan-for-ai-and-chip-spending_b06cf6d1",
-      "sourceKind": "regulation",
-      "sourceName": "Cabinet Office of Japan",
-      "title": "Japan sets a five-year plan for AI and chip spending",
-      "sourceUrl": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf"
-    },
-    {
-      "id": "content-item_2026-12-29_06_new-york-makes-large-data-centres-pay-host-towns_4d457efb",
-      "sourceKind": "regulation",
-      "sourceName": "Governor of New York",
-      "title": "New York makes large data centres pay host towns",
-      "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
-    },
-    {
-      "id": "content-item_2026-12-29_07_south-korea-keeps-firms-responsible-for-ai-agents_7ed2abf5",
-      "sourceKind": "regulation",
-      "sourceName": "Personal Information Protection Commission",
-      "title": "South Korea keeps firms responsible for AI agents",
-      "sourceUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
-    },
-    {
-      "id": "content-item_2026-12-29_08_google-stops-gemini-from-weakening-common-cryptography_7ae5d509",
+      "id": "content-item_2026-12-30_04_anthropic-says-it-is-deleting-data-from-a-desktop-test_02098b1a",
       "sourceKind": "article",
-      "sourceName": "Google DeepMind",
-      "title": "Google stops Gemini from weakening common cryptography",
-      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      "sourceName": "Anthropic",
+      "title": "Anthropic says it is deleting data from a desktop test",
+      "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
     },
     {
-      "id": "content-item_2026-12-29_09_a-report-says-ai-assisted-attacks-hit-chinese-payment-firms_27efa4f4",
+      "id": "content-item_2026-12-30_05_nvidia-customers-are-discussing-chips-from-google-and-amd_c55aac52",
       "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "A report says AI-assisted attacks hit Chinese payment firms",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      "sourceName": "Reuters",
+      "title": "Nvidia customers are discussing chips from Google and AMD",
+      "sourceUrl": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
     },
     {
-      "id": "content-item_2026-12-29_10_a-report-says-north-korean-hackers-used-us-ai-tools_1088c21a",
+      "id": "content-item_2026-12-30_06_playstation-s-privacy-policy-allows-ai-training-on-personal-data_4c91acb2",
       "sourceKind": "article",
-      "sourceName": "TechCrunch",
-      "title": "A report says North Korean hackers used US AI tools",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "sourceName": "PlayStation",
+      "title": "PlayStation's privacy policy allows AI training on personal data",
+      "sourceUrl": "https://www.playstation.com/en-us/legal/privacy-policy/"
     },
     {
-      "id": "content-item_2026-12-29_11_openguardrail-blocks-an-agent-action-that-lacks-evidence_c8a69c78",
+      "id": "content-item_2026-12-30_07_telecom-italia-steps-back-from-an-eu-ai-factory-bid_4c93bee9",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Telecom Italia steps back from an EU AI factory bid",
+      "sourceUrl": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/"
+    },
+    {
+      "id": "content-item_2026-12-30_08_south-korea-says-its-public-ai-service-is-giving-wrong-answers_517220d4",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "South Korea says its public AI service is giving wrong answers",
+      "sourceUrl": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+    },
+    {
+      "id": "content-item_2026-12-30_09_the-us-goods-trade-gap-hit-a-record-in-november_c70b2e0a",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "The US goods trade gap hit a record in November",
+      "sourceUrl": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+    },
+    {
+      "id": "content-item_2026-12-30_10_mistral-says-a-security-incident-hit-some-of-its-sandboxes_7ca5ac91",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "Mistral says a security incident hit some of its sandboxes",
+      "sourceUrl": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+    },
+    {
+      "id": "content-item_2026-12-30_11_guardrails-checks-what-a-model-is-asked-and-what-it-answers_2dd4d550",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "OpenGuardrail blocks an agent action that lacks evidence",
-      "sourceUrl": "https://github.com/alibaba/open-guardrail"
+      "title": "Guardrails checks what a model is asked and what it answers",
+      "sourceUrl": "https://github.com/guardrails-ai/guardrails"
     },
     {
-      "id": "content-item_2026-12-29_12_brig-runs-a-coding-agent-in-its-own-machine_b55c9238",
+      "id": "content-item_2026-12-30_12_e2b-runs-agent-code-in-a-separate-sandbox_a55be193",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Brig runs a coding agent in its own machine",
-      "sourceUrl": "https://github.com/brig-sh/brig"
+      "title": "E2B runs agent code in a separate sandbox",
+      "sourceUrl": "https://github.com/e2b-dev/e2b"
     },
     {
-      "id": "content-item_2026-12-29_13_termaxa-stops-a-destructive-command-before-it-runs_2bacebf5",
+      "id": "content-item_2026-12-30_13_promptfoo-tests-an-agent-s-prompts-before-you-ship-them_bfbf32c9",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Termaxa stops a destructive command before it runs",
-      "sourceUrl": "https://github.com/termaxa/termaxa"
+      "title": "Promptfoo tests an agent's prompts before you ship them",
+      "sourceUrl": "https://github.com/promptfoo/promptfoo"
     }
   ]
 }

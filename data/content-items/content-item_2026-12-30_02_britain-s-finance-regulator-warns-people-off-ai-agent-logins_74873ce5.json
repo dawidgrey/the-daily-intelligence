@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_02_britain-s-finance-regulator-warns-people-off-ai-agent-logins_74873ce5",
+  "sourceKind": "regulation",
+  "sourceName": "Financial Conduct Authority",
+  "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+  "canonicalUrl": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "Britain's finance regulator warns people off AI agent logins",
+  "friendlyTitle": "Britain tells people not to share bank logins with agents",
+  "summary": "The Financial Conduct Authority said on 29 December that people should not share banking passwords or login details with an AI agent. In a survey, 12 percent of UK adults said they would let an agent invest £100 without approving every trade. The regulator said an agent can pay bills or make purchases, which is different from a tool that only answers questions.",
+  "friendlySummary": "Britain's finance regulator said on 29 December not to give an AI agent a banking password. In a survey, 12 percent of adults said they would let an agent invest £100 without approving every trade.",
+  "whyItMatters": "The warning puts the duty on the person who hands over access, before any new ban. The 12 percent figure is what people said they would allow in a hypothetical. It is not a count of trades already made. The survey had 667 adults. Eight percent would allow investing inside limits they set, and 4 percent would allow it with no limits. The FCA said protection if money is lost depends on the firm and the case.",
+  "friendlyWhyItMatters": "This is a warning, not a new ban. The 12 percent is what people said they would allow. It is not a count of real trades. The survey had 667 people. Protection if money is lost depends on the firm.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

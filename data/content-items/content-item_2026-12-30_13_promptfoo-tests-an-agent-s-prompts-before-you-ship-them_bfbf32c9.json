@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_13_promptfoo-tests-an-agent-s-prompts-before-you-ship-them_bfbf32c9",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/promptfoo/promptfoo",
+  "canonicalUrl": "https://github.com/promptfoo/promptfoo",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "Promptfoo tests an agent's prompts before you ship them",
+  "friendlyTitle": "Promptfoo tests an agent before you ship it",
+  "summary": "Promptfoo is a command-line tool for evaluating prompts, agents, and retrieval systems. It can compare models and run a vulnerability scan against an application you choose. It can run those checks in a build pipeline. The README says Promptfoo is now part of OpenAI and remains open source under the MIT licence.",
+  "friendlySummary": "Promptfoo tests prompts and agents from the command line. It can scan an application you choose for weak spots. The project says it is now part of OpenAI and is still open source.",
+  "whyItMatters": "A team can fail a release when its own agent breaks a test. The README says evaluations run locally and that prompts do not leave the machine. The scanner is for systems you point it at. It is not a licence to probe someone else's service. Ownership by OpenAI does not change the MIT licence stated in the README.",
+  "friendlyWhyItMatters": "A team can block a release when its own agent fails a test. The README says the tests stay on your machine. Use it on systems you control. Being part of OpenAI does not change the open-source licence in the README.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

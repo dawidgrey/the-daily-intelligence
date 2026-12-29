@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_08_south-korea-says-its-public-ai-service-is-giving-wrong-answers_517220d4",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+  "canonicalUrl": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "South Korea says its public AI service is giving wrong answers",
+  "friendlyTitle": "South Korea says its public AI service is getting answers wrong",
+  "summary": "Lee Haimin, senior presidential secretary for AI, said on 28 December that the government is in an all-out effort to fix errors in AI for All. The free service is being built by consortia led by Kakao, SK Telecom, and KT. The science ministry said the model gave a wrong answer on whether 9.11 or 9.9 is higher. It also said the model tried to verify phone numbers before placing calls from a voice command.",
+  "friendlySummary": "A presidential aide said on 28 December that the government is rushing to fix AI for All. The free service is built by Kakao, SK Telecom, and KT. The science ministry said it failed a simple number comparison.",
+  "whyItMatters": "Seoul is putting a state-backed agent in front of the public while the model still fails basic checks. Lee said the service is not meant to block foreign providers. She said Saudi Arabia and the United Arab Emirates have asked about building their own systems with Korea. She said work on frontier models could start in the first half of next year, with a goal of matching Chinese open-weight models by the end of that year. She gave no user counts. Volunteers were still testing the model through 30 December.",
+  "friendlyWhyItMatters": "The state is offering the service while basic checks still fail. The aide said it is not meant to block foreign tools. She gave no user counts. Testing was still running through 30 December.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_12_e2b-runs-agent-code-in-a-separate-sandbox_a55be193",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/e2b-dev/e2b",
+  "canonicalUrl": "https://github.com/e2b-dev/e2b",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "E2B runs agent code in a separate sandbox",
+  "friendlyTitle": "E2B runs agent code in a separate sandbox",
+  "summary": "E2B is open-source infrastructure for running code that an AI system writes. The code runs in a sandbox in the cloud, through a Python or JavaScript kit. A separate desktop kit can launch programs and take screenshots inside that sandbox. The README also explains how to run the system on your own cloud account.",
+  "friendlySummary": "E2B runs code written by an AI system inside a cloud sandbox. You start it from Python or JavaScript. You can also host the system yourself.",
+  "whyItMatters": "Agent-written commands can run off the operator's own machine. The hosted path needs an E2B API key. Self-hosting is documented for AWS, Google Cloud, Azure, and a general Linux machine. A sandbox limits where code runs. It does not decide what the model is allowed to ask for.",
+  "friendlyWhyItMatters": "The commands do not have to run on your own computer. The hosted service needs an API key. A sandbox limits where code runs. It does not choose what the model may ask for.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}

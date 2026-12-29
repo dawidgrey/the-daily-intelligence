@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-30_09_the-us-goods-trade-gap-hit-a-record-in-november_c70b2e0a",
+  "sourceKind": "article",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+  "canonicalUrl": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-29T20:10:04Z",
+  "createdAtUtc": "2026-12-29T20:10:04Z",
+  "updatedAtUtc": "2026-12-29T20:10:04Z",
+  "title": "The US goods trade gap hit a record in November",
+  "friendlyTitle": "The US goods trade gap hit a record in November",
+  "summary": "The Census Bureau said the US goods trade deficit widened 8.7 percent in November to $162.7 billion. That passed the March 2025 record of $161.5 billion. Goods imports rose to a record $373.6 billion. Capital-goods imports rose 5.2 percent. Goods exports fell 3 percent to $210.9 billion.",
+  "friendlySummary": "The Census Bureau said the US goods trade deficit rose to $162.7 billion in November. That is a record. Capital-goods imports rose 5.2 percent.",
+  "whyItMatters": "The AI buildout shows up here as equipment crossing the border, not as a model release. Reuters tied the wider gap to imports of high-tech goods used in that buildout. This newsletter did not read the Census tables. A wider goods gap pulls against growth. The Atlanta Fed's tracker, using figures from before this release, had trade subtracting 2.38 percentage points from a 0.8 percent fourth-quarter pace. That tracker updates on 4 January.",
+  "friendlyWhyItMatters": "Reuters tied the gap to equipment for the AI buildout. We did not read the Census tables ourselves. A wider goods gap pulls against economic growth.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-30"
+  }
+}
