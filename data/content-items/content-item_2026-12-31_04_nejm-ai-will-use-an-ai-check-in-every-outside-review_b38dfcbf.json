@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_04_nejm-ai-will-use-an-ai-check-in-every-outside-review_b38dfcbf",
+  "sourceKind": "article",
+  "sourceName": "NEJM AI",
+  "sourceUrl": "https://ai.nejm.org/doi/full/10.1056/AIe2601578",
+  "canonicalUrl": "https://ai.nejm.org/doi/full/10.1056/AIe2601578",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "NEJM AI will use an AI check in every outside review",
+  "friendlyTitle": "NEJM AI will add an AI check to peer review",
+  "summary": "NEJM AI editor Isaac Kohane wrote that from 2027 the journal will send original research to at least one outside human reviewer. The handling editor will also prepare an AI-assisted review. The prior rule required at least two outside human reviews. The editorial was published on 23 December. It applies only to NEJM AI.",
+  "friendlySummary": "From 2027, NEJM AI will use at least one outside human reviewer plus an AI-assisted review. It used to require two outside human reviewers. The change applies only to this journal.",
+  "whyItMatters": "The journal is changing who must sign off before a clinical AI paper moves forward. Kohane wrote that AI may not recommend accept, reject, or revise. A named human editor decides. The editor is supposed to read the paper before using AI. Editors may use only licensed enterprise tools whose contracts forbid training on or keeping unpublished manuscripts. The editor-in-chief approves every acceptance. Kohane wrote that the journal expects faster decisions. It set no deadline.",
+  "friendlyWhyItMatters": "A person still makes the decision. The AI is not allowed to recommend accept or reject. Editors must read the paper first. The journal expects faster decisions. It set no deadline.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

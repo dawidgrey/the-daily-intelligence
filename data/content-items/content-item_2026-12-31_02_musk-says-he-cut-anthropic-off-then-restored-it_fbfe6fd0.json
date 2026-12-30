@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_02_musk-says-he-cut-anthropic-off-then-restored-it_fbfe6fd0",
+  "sourceKind": "x",
+  "sourceName": "X",
+  "sourceUrl": "https://x.com/elonmusk/status/2138338069463912780",
+  "canonicalUrl": "https://x.com/elonmusk/status/2138338069463912780",
+  "credit": "elonmusk",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "Musk says he cut Anthropic off, then restored it",
+  "friendlyTitle": "Musk says he cut Anthropic off, then restored it",
+  "summary": "Elon Musk posted on 30 December that he, not Anthropic, briefly cut Anthropic's tools off at SpaceX and Tesla. He said the dispute was about data he called tainted. He said any SpaceX or Tesla data touched by Anthropic, OpenAI, or Google does not become that company's property. He said the dispute was resolved and that he restored access within a few days.",
+  "friendlySummary": "Elon Musk posted that he briefly cut Anthropic's tools off at SpaceX and Tesla. He said he restored access within a few days. He said the Anthropic examples in Grok's training were tiny.",
+  "whyItMatters": "Musk is claiming the right to use another lab's model on his own engineering data without giving that lab a claim on the result. He said Grok is trained on about 130 trillion tokens and that the Anthropic coding examples were microscopic. He did not publish a count of those examples. He said Tesla signed a long-term Anthropic agreement last week. Anthropic has not answered that post in a statement this newsletter has read.",
+  "friendlyWhyItMatters": "He is arguing that using another company's model does not give that company his data. He gave no count of the Anthropic examples. He said Tesla signed a long-term deal last week. This newsletter has not read an Anthropic reply.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

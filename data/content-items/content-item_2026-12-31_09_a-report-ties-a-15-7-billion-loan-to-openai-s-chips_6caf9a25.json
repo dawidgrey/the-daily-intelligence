@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_09_a-report-ties-a-15-7-billion-loan-to-openai-s-chips_6caf9a25",
+  "sourceKind": "article",
+  "sourceName": "CNBC",
+  "sourceUrl": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+  "canonicalUrl": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "A report ties a $15.7 billion loan to OpenAI's chips",
+  "friendlyTitle": "A report ties a $15.7 billion loan to OpenAI's chips",
+  "summary": "CNBC said The Information reported that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's Jalapeño chips. Two people familiar with the deal were cited. Under that account, Oracle would buy the chips and lease them to OpenAI. CNBC said Oracle and Broadcom filings show matching loan terms.",
+  "friendlySummary": "CNBC said The Information reported a loan of up to $15.7 billion from Broadcom to Oracle. The reported purpose is buying OpenAI's Jalapeño chips. Oracle would then lease the chips to OpenAI.",
+  "whyItMatters": "A custom chip leased back to its designer is a shift in who owns the computers that run OpenAI's models. CNBC said the filings do not name the other company or identify the chips. CNBC said Oracle can draw the money through 29 March 2029 at a fixed 5.5 percent rate, and that nothing had been borrowed under the agreement as of 30 November. The Information said the purchase could be larger than the loan. CNBC said it had asked Oracle, Broadcom, and OpenAI for comment. The page this newsletter read does not include their replies. This newsletter did not read the filings or The Information article.",
+  "friendlyWhyItMatters": "That would move ownership of the computers toward Oracle. CNBC said the filings do not name the chips or the other company. No reply from the companies was on the page we read. We did not read the filings ourselves.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

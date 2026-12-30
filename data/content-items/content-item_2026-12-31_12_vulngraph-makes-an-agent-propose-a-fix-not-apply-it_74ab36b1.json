@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_12_vulngraph-makes-an-agent-propose-a-fix-not-apply-it_74ab36b1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/vulngraph/vulngraph",
+  "canonicalUrl": "https://github.com/vulngraph/vulngraph",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "Vulngraph makes an agent propose a fix, not apply it",
+  "friendlyTitle": "Vulngraph lets an agent propose a fix, not apply it",
+  "summary": "Vulngraph is a self-hosted map of a cloud's servers, accounts, permissions, code, and findings. People use a web page. Agents use a scoped connection and never receive the cloud credentials. The README says an agent can investigate and propose a fix. A person approves, denies, or asks for changes.",
+  "friendlySummary": "Vulngraph builds a map of your cloud, code, and accounts. An agent can study the map and suggest a fix. A person has to approve it.",
+  "whyItMatters": "The graph can show which exposed system can actually reach an administrator role, so a team fixes that path first. An approved AWS fix runs once, in a session limited to that action on that resource, for 15 minutes. The project is pre-1.0, so its interfaces may change. By default the worker sends package names and versions to one public vulnerability service, and monitored domains to another. The inventory, checks, and scores work without a language model.",
+  "friendlyWhyItMatters": "The agent does not get your cloud passwords. An approved cloud fix is limited to one action and 15 minutes. The software is still pre-1.0. By default it sends some package and domain data to two outside services.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

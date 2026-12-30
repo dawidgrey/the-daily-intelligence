@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_05_india-s-central-bank-orders-cyberattack-drills_7400c4ec",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+  "canonicalUrl": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "India's central bank orders cyberattack drills",
+  "friendlyTitle": "India's central bank orders cyberattack drills",
+  "summary": "Reuters reported that the Reserve Bank of India sent banks a written advisory last week. Three people familiar with it said banks must simulate more than two dozen cyberattack and fraud scenarios. The scenarios cover customer credentials, one-time passwords, and major payment systems. Banks must send results within 10 days of finishing the tests, one of the people said.",
+  "friendlySummary": "Reuters said India's central bank told banks to run more than two dozen cyberattack drills. Banks must report the results within 10 days. The account comes from three unnamed people.",
+  "whyItMatters": "A drill with a deadline turns a voluntary security exercise into something the central bank can check. The three people asked not to be named because the advisory was confidential. The Reserve Bank did not immediately respond to Reuters. Reuters said the government told parliament on Tuesday that regulated firms reported 384 cyber incidents this year, with losses of 4.19 billion rupees. This newsletter did not read that parliamentary record. The sources tied the order to AI-assisted threats. The article does not quote the advisory itself.",
+  "friendlyWhyItMatters": "The drills are now mandatory, not optional. The central bank did not answer Reuters. This newsletter did not read the advisory. The loss figures come from what Reuters said the government told parliament.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-29T20:10:04Z",
+  "generatedAtUtc": "2026-12-30T20:09:08Z",
   "items": [
     {
-      "id": "content-item_2026-12-30_01_a-house-panel-will-question-five-technology-chiefs_7fff6788",
-      "sourceKind": "regulation",
-      "sourceName": "House Energy and Commerce Committee Democrats",
-      "title": "A House panel will question five technology chiefs",
-      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
-    },
-    {
-      "id": "content-item_2026-12-30_02_britain-s-finance-regulator-warns-people-off-ai-agent-logins_74873ce5",
-      "sourceKind": "regulation",
-      "sourceName": "Financial Conduct Authority",
-      "title": "Britain's finance regulator warns people off AI agent logins",
-      "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
-    },
-    {
-      "id": "content-item_2026-12-30_03_google-says-a-hacker-copied-code-from-two-gemini-models_4079601c",
+      "id": "content-item_2026-12-31_01_a-report-says-spacex-trained-grok-on-claude_38596d06",
       "sourceKind": "article",
-      "sourceName": "Google",
-      "title": "Google says a hacker copied code from two Gemini models",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      "sourceName": "Reuters",
+      "title": "A report says SpaceX trained Grok on Claude",
+      "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
     },
     {
-      "id": "content-item_2026-12-30_04_anthropic-says-it-is-deleting-data-from-a-desktop-test_02098b1a",
+      "id": "content-item_2026-12-31_02_musk-says-he-cut-anthropic-off-then-restored-it_fbfe6fd0",
+      "sourceKind": "x",
+      "sourceName": "X",
+      "title": "Musk says he cut Anthropic off, then restored it",
+      "sourceUrl": "https://x.com/elonmusk/status/2138338069463912780"
+    },
+    {
+      "id": "content-item_2026-12-31_03_south-korea-will-allocate-33-000-advanced-chips_09c929a5",
+      "sourceKind": "regulation",
+      "sourceName": "Ministry of Science and ICT",
+      "title": "South Korea will allocate 33,000 advanced chips",
+      "sourceUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053"
+    },
+    {
+      "id": "content-item_2026-12-31_04_nejm-ai-will-use-an-ai-check-in-every-outside-review_b38dfcbf",
+      "sourceKind": "article",
+      "sourceName": "NEJM AI",
+      "title": "NEJM AI will use an AI check in every outside review",
+      "sourceUrl": "https://ai.nejm.org/doi/full/10.1056/AIe2601578"
+    },
+    {
+      "id": "content-item_2026-12-31_05_india-s-central-bank-orders-cyberattack-drills_7400c4ec",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "India's central bank orders cyberattack drills",
+      "sourceUrl": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/"
+    },
+    {
+      "id": "content-item_2026-12-31_06_china-s-biggest-banks-resume-manual-payment-checks_d3370262",
+      "sourceKind": "regulation",
+      "sourceName": "Reuters",
+      "title": "China's biggest banks resume manual payment checks",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/"
+    },
+    {
+      "id": "content-item_2026-12-31_07_a-source-says-anthropic-stopped-break-in-attempts_3ea13b90",
+      "sourceKind": "article",
+      "sourceName": "Reuters",
+      "title": "A source says Anthropic stopped break-in attempts",
+      "sourceUrl": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    },
+    {
+      "id": "content-item_2026-12-31_08_anthropic-keeps-opus-5-6-prompts-for-30-days_cd010951",
       "sourceKind": "article",
       "sourceName": "Anthropic",
-      "title": "Anthropic says it is deleting data from a desktop test",
-      "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "title": "Anthropic keeps Opus 5.6 prompts for 30 days",
+      "sourceUrl": "https://support.claude.com/en/articles/15425695-covered-models"
     },
     {
-      "id": "content-item_2026-12-30_05_nvidia-customers-are-discussing-chips-from-google-and-amd_c55aac52",
+      "id": "content-item_2026-12-31_09_a-report-ties-a-15-7-billion-loan-to-openai-s-chips_6caf9a25",
       "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Nvidia customers are discussing chips from Google and AMD",
-      "sourceUrl": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+      "sourceName": "CNBC",
+      "title": "A report ties a $15.7 billion loan to OpenAI's chips",
+      "sourceUrl": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
     },
     {
-      "id": "content-item_2026-12-30_06_playstation-s-privacy-policy-allows-ai-training-on-personal-data_4c91acb2",
+      "id": "content-item_2026-12-31_10_mathematicians-say-claude-is-blocking-ordinary-maths_5998c93a",
       "sourceKind": "article",
-      "sourceName": "PlayStation",
-      "title": "PlayStation's privacy policy allows AI training on personal data",
-      "sourceUrl": "https://www.playstation.com/en-us/legal/privacy-policy/"
+      "sourceName": "The Verge",
+      "title": "Mathematicians say Claude is blocking ordinary maths",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
     },
     {
-      "id": "content-item_2026-12-30_07_telecom-italia-steps-back-from-an-eu-ai-factory-bid_4c93bee9",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Telecom Italia steps back from an EU AI factory bid",
-      "sourceUrl": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/"
-    },
-    {
-      "id": "content-item_2026-12-30_08_south-korea-says-its-public-ai-service-is-giving-wrong-answers_517220d4",
-      "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "South Korea says its public AI service is giving wrong answers",
-      "sourceUrl": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
-    },
-    {
-      "id": "content-item_2026-12-30_09_the-us-goods-trade-gap-hit-a-record-in-november_c70b2e0a",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "The US goods trade gap hit a record in November",
-      "sourceUrl": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
-    },
-    {
-      "id": "content-item_2026-12-30_10_mistral-says-a-security-incident-hit-some-of-its-sandboxes_7ca5ac91",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "Mistral says a security incident hit some of its sandboxes",
-      "sourceUrl": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
-    },
-    {
-      "id": "content-item_2026-12-30_11_guardrails-checks-what-a-model-is-asked-and-what-it-answers_2dd4d550",
+      "id": "content-item_2026-12-31_11_cynative-runs-security-questions-in-a-read-only-sandbox_5e0594c1",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Guardrails checks what a model is asked and what it answers",
-      "sourceUrl": "https://github.com/guardrails-ai/guardrails"
+      "title": "Cynative runs security questions in a read-only sandbox",
+      "sourceUrl": "https://github.com/cynative/cynative"
     },
     {
-      "id": "content-item_2026-12-30_12_e2b-runs-agent-code-in-a-separate-sandbox_a55be193",
+      "id": "content-item_2026-12-31_12_vulngraph-makes-an-agent-propose-a-fix-not-apply-it_74ab36b1",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "E2B runs agent code in a separate sandbox",
-      "sourceUrl": "https://github.com/e2b-dev/e2b"
+      "title": "Vulngraph makes an agent propose a fix, not apply it",
+      "sourceUrl": "https://github.com/vulngraph/vulngraph"
     },
     {
-      "id": "content-item_2026-12-30_13_promptfoo-tests-an-agent-s-prompts-before-you-ship-them_bfbf32c9",
+      "id": "content-item_2026-12-31_13_agentjail-checks-a-tool-call-before-it-runs_56158a28",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Promptfoo tests an agent's prompts before you ship them",
-      "sourceUrl": "https://github.com/promptfoo/promptfoo"
+      "title": "AgentJail checks a tool call before it runs",
+      "sourceUrl": "https://github.com/LuD1161/agentjail"
     }
   ]
 }

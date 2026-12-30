@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_11_cynative-runs-security-questions-in-a-read-only-sandbox_5e0594c1",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/cynative/cynative",
+  "canonicalUrl": "https://github.com/cynative/cynative",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "Cynative runs security questions in a read-only sandbox",
+  "friendlyTitle": "Cynative asks security questions in a read-only sandbox",
+  "summary": "Cynative is an open-source tool for asking security questions about your own cloud, code, and Kubernetes. The README says the default connector policy is read-only. Research code runs in a sandbox that has no access to the host. A gate checks the cloud permissions a call needs before a credential is attached.",
+  "friendlySummary": "Cynative lets a model inspect your own cloud and code. The default is read-only. The research code runs in a sandbox, away from your computer.",
+  "whyItMatters": "A security team can point a model at its own accounts without handing the model a general admin key. The README says the model can be one you choose, and that an install can stay inside your own cloud. The default AWS policy denies reading secret values even though some identity systems class that call as a read. The sandbox limits the research script. It does not, by itself, stop a bad connector policy if you change the default.",
+  "friendlyWhyItMatters": "The model does not start with an admin key. You choose the model. A stricter sandbox does not help if you loosen the permission policy yourself.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

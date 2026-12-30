@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_10_mathematicians-say-claude-is-blocking-ordinary-maths_5998c93a",
+  "sourceKind": "article",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "Mathematicians say Claude is blocking ordinary maths",
+  "friendlyTitle": "Mathematicians say Claude is blocking ordinary maths",
+  "summary": "The Verge reported on 23 December that mathematicians say Claude Opus 5.6 and Sonnet 5.6 refuse a wide range of ordinary mathematics. Anthropic has said the new safeguards are conservative and may block valuable work. The company said the checks will trigger for most research in cryptography, number theory, complexity theory, and quantum algorithms. It said they will also trigger for some work in algebraic geometry and combinatorics.",
+  "friendlySummary": "The Verge said mathematicians cannot get Opus 5.6 to do a lot of ordinary maths. Anthropic said its new safety checks are deliberately strict. Those checks cover most work in several branches of mathematics.",
+  "whyItMatters": "Anthropic is deciding which fields a paying researcher can still pursue on its newest public models. The Verge said Opus 5.5 and Sonnet 5.5 remain available with the older checks. Jasper Dekoninck told The Verge that in a preliminary test Opus 5.6 refused about half of the questions in a broad maths benchmark. Anthropic declined to comment beyond its launch post. The company said it would rather start too strict and narrow the checks later. It gave no date for that narrowing.",
+  "friendlyWhyItMatters": "Anthropic is choosing which research its newest public models will do. Older Claude models still use the old checks. Anthropic gave no date for loosening the new ones. It declined to add to its launch post.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}

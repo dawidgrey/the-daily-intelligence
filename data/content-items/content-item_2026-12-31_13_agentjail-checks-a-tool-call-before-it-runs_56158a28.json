@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2026-12-31_13_agentjail-checks-a-tool-call-before-it-runs_56158a28",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/LuD1161/agentjail",
+  "canonicalUrl": "https://github.com/LuD1161/agentjail",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-30T20:09:08Z",
+  "createdAtUtc": "2026-12-30T20:09:08Z",
+  "updatedAtUtc": "2026-12-30T20:09:08Z",
+  "title": "AgentJail checks a tool call before it runs",
+  "friendlyTitle": "AgentJail checks a tool call before it runs",
+  "summary": "AgentJail is a local policy check for Claude Code, Codex, and Cursor. Supported tool calls are allowed, denied, or sent to a person before they run. The README says the hooks alone are cooperative checks. Launching the agent with agentjail run adds an operating-system sandbox for the filesystem.",
+  "friendlySummary": "AgentJail checks tool calls from Claude Code, Codex, and Cursor on your own machine. A call can be allowed, blocked, or sent to you first. The extra filesystem sandbox starts only when you launch the agent through AgentJail.",
+  "whyItMatters": "A team can stop a coding agent from touching a listed file or command while the policy daemon is up. The README says the operating-system sandbox is what enforces filesystem limits when the hook path is bypassed. The documented platforms are macOS and Linux. The README's highlighted release is v1.8.0, dated 3 September 2026. Network capture is optional and is not on unless you ask for it.",
+  "friendlyWhyItMatters": "The hooks can stop a listed command while the checker is running. The operating-system sandbox is the stronger file limit. It is documented for Mac and Linux. Network capture stays off unless you turn it on.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2026-12-31"
+  }
+}
