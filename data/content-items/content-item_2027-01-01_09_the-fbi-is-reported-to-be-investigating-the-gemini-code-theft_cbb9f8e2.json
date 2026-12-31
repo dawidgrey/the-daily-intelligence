@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_09_the-fbi-is-reported-to-be-investigating-the-gemini-code-theft_cbb9f8e2",
+  "sourceKind": "article",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "canonicalUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "The FBI is reported to be investigating the Gemini code theft",
+  "friendlyTitle": "The FBI is reported to be on the Gemini code theft",
+  "summary": "The Verge said the Financial Times reported that the FBI is investigating the theft of code from Gemini 4 Hydrogen and Gemini 4 Carbon. The Verge said Google's own post put the intrusion on 24 and 25 December, in a standalone cloud testing environment, using employee credentials. Google said copies of code were taken. Google said it has seen no sign of tampering, insider involvement, or access to customer, user, or training data.",
+  "friendlySummary": "The Verge said the FBI is investigating stolen code from two Gemini models. It cited the Financial Times. Google said the intruder got copies of code, not customer data.",
+  "whyItMatters": "A criminal inquiry would put a US agency on the loss of model code, not only Google's own security team. The Financial Times account is from a person familiar with the matter. Google did not tell The Verge exactly what was copied. Google said it has seen no sign that other models, including unreleased ones, were reached. The Verge said talk that the model weights were stolen is not confirmed. The Verge also said Google called the events material cybersecurity incidents in an SEC filing.",
+  "friendlyWhyItMatters": "A US criminal inquiry would sit on top of Google's own response. The Times account is from one unnamed person. Google has not said exactly what was copied. Stolen model weights are not confirmed.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

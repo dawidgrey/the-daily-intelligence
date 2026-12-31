@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-30T20:09:08Z",
+  "generatedAtUtc": "2026-12-31T20:09:38Z",
   "items": [
     {
-      "id": "content-item_2026-12-31_01_a-report-says-spacex-trained-grok-on-claude_38596d06",
-      "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "A report says SpaceX trained Grok on Claude",
-      "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
-    },
-    {
-      "id": "content-item_2026-12-31_02_musk-says-he-cut-anthropic-off-then-restored-it_fbfe6fd0",
-      "sourceKind": "x",
-      "sourceName": "X",
-      "title": "Musk says he cut Anthropic off, then restored it",
-      "sourceUrl": "https://x.com/elonmusk/status/2138338069463912780"
-    },
-    {
-      "id": "content-item_2026-12-31_03_south-korea-will-allocate-33-000-advanced-chips_09c929a5",
+      "id": "content-item_2027-01-01_01_five-us-agencies-name-the-encryption-to-replace-first_ca3d1452",
       "sourceKind": "regulation",
-      "sourceName": "Ministry of Science and ICT",
-      "title": "South Korea will allocate 33,000 advanced chips",
-      "sourceUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148979053"
+      "sourceName": "National Security Agency",
+      "title": "Five US agencies name the encryption to replace first",
+      "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
     },
     {
-      "id": "content-item_2026-12-31_04_nejm-ai-will-use-an-ai-check-in-every-outside-review_b38dfcbf",
-      "sourceKind": "article",
-      "sourceName": "NEJM AI",
-      "title": "NEJM AI will use an AI check in every outside review",
-      "sourceUrl": "https://ai.nejm.org/doi/full/10.1056/AIe2601578"
+      "id": "content-item_2027-01-01_02_south-korea-says-public-staff-may-hang-up-on-ai-agents_4b22da8d",
+      "sourceKind": "regulation",
+      "sourceName": "Ministry of the Interior and Safety",
+      "title": "South Korea says public staff may hang up on AI agents",
+      "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796022"
     },
     {
-      "id": "content-item_2026-12-31_05_india-s-central-bank-orders-cyberattack-drills_7400c4ec",
+      "id": "content-item_2027-01-01_03_a-report-says-the-faa-can-take-up-to-10-of-an-air-traffic-ai-firm_43ddacb9",
       "sourceKind": "regulation",
       "sourceName": "Reuters",
-      "title": "India's central bank orders cyberattack drills",
-      "sourceUrl": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/"
+      "title": "A report says the FAA can take up to 10% of an air-traffic AI firm",
+      "sourceUrl": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
     },
     {
-      "id": "content-item_2026-12-31_06_china-s-biggest-banks-resume-manual-payment-checks_d3370262",
+      "id": "content-item_2027-01-01_04_ipswich-approved-a-large-data-centre-without-formal-public-notice_db3cb72e",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "China's biggest banks resume manual payment checks",
-      "sourceUrl": "https://www.reuters.com/legal/litigation/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say-2026-12-30/"
+      "sourceName": "ABC News",
+      "title": "Ipswich approved a large data centre without formal public notice",
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-30/ipswich-ai-data-centre-approved/107545030"
     },
     {
-      "id": "content-item_2026-12-31_07_a-source-says-anthropic-stopped-break-in-attempts_3ea13b90",
+      "id": "content-item_2027-01-01_05_nvidia-plans-to-keep-ownership-of-systems-it-places-with-regional-clouds_d836160c",
       "sourceKind": "article",
-      "sourceName": "Reuters",
-      "title": "A source says Anthropic stopped break-in attempts",
-      "sourceUrl": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+      "sourceName": "House Intelligence Committee statement",
+      "title": "Nvidia plans to keep ownership of systems it places with regional clouds",
+      "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf"
     },
     {
-      "id": "content-item_2026-12-31_08_anthropic-keeps-opus-5-6-prompts-for-30-days_cd010951",
+      "id": "content-item_2027-01-01_06_a-test-says-chatgpt-desktop-uploaded-local-code-with-privacy-settings-of_4ec13791",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic keeps Opus 5.6 prompts for 30 days",
-      "sourceUrl": "https://support.claude.com/en/articles/15425695-covered-models"
+      "sourceName": "Mooth",
+      "title": "A test says ChatGPT Desktop uploaded local code with privacy settings off",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
-      "id": "content-item_2026-12-31_09_a-report-ties-a-15-7-billion-loan-to-openai-s-chips_6caf9a25",
+      "id": "content-item_2027-01-01_07_two-subscribers-sue-anthropic-over-a-claude-desktop-device-check_1d5db5f4",
       "sourceKind": "article",
-      "sourceName": "CNBC",
-      "title": "A report ties a $15.7 billion loan to OpenAI's chips",
-      "sourceUrl": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+      "sourceName": "Hall Attorneys",
+      "title": "Two subscribers sue Anthropic over a Claude Desktop device check",
+      "sourceUrl": "https://www.hallattorneys.com/news/anthropic-class-action"
     },
     {
-      "id": "content-item_2026-12-31_10_mathematicians-say-claude-is-blocking-ordinary-maths_5998c93a",
+      "id": "content-item_2027-01-01_08_openai-s-hardware-lead-will-not-rule-out-a-chip-factory_0b6c5c9f",
+      "sourceKind": "article",
+      "sourceName": "Semafor",
+      "title": "OpenAI's hardware lead will not rule out a chip factory",
+      "sourceUrl": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
+    },
+    {
+      "id": "content-item_2027-01-01_09_the-fbi-is-reported-to-be-investigating-the-gemini-code-theft_cbb9f8e2",
       "sourceKind": "article",
       "sourceName": "The Verge",
-      "title": "Mathematicians say Claude is blocking ordinary maths",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      "title": "The FBI is reported to be investigating the Gemini code theft",
+      "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
-      "id": "content-item_2026-12-31_11_cynative-runs-security-questions-in-a-read-only-sandbox_5e0594c1",
-      "sourceKind": "github",
-      "sourceName": "GitHub",
-      "title": "Cynative runs security questions in a read-only sandbox",
-      "sourceUrl": "https://github.com/cynative/cynative"
+      "id": "content-item_2027-01-01_10_woolworths-puts-its-december-cyber-outage-at-a-1-billion_bc7ab0c3",
+      "sourceKind": "article",
+      "sourceName": "BBC",
+      "title": "Woolworths puts its December cyber outage at A$1 billion",
+      "sourceUrl": "https://www.bbc.com/news/articles/cm933gg8dwl2o"
     },
     {
-      "id": "content-item_2026-12-31_12_vulngraph-makes-an-agent-propose-a-fix-not-apply-it_74ab36b1",
+      "id": "content-item_2027-01-01_11_navikt-cplt-runs-a-coding-agent-inside-a-kernel-sandbox_ad506fb3",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Vulngraph makes an agent propose a fix, not apply it",
-      "sourceUrl": "https://github.com/vulngraph/vulngraph"
+      "title": "navikt/cplt runs a coding agent inside a kernel sandbox",
+      "sourceUrl": "https://github.com/navikt/cplt"
     },
     {
-      "id": "content-item_2026-12-31_13_agentjail-checks-a-tool-call-before-it-runs_56158a28",
+      "id": "content-item_2027-01-01_12_ai-office-blocks-an-agent-from-calling-unfinished-work-done_d3496011",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "AgentJail checks a tool call before it runs",
-      "sourceUrl": "https://github.com/LuD1161/agentjail"
+      "title": "AI-OFFICE blocks an agent from calling unfinished work done",
+      "sourceUrl": "https://github.com/SOCRAMbt/AI-OFFICE"
+    },
+    {
+      "id": "content-item_2027-01-01_13_rsi-sunyata-withholds-an-answer-that-fails-a-second-calculation_d0e85033",
+      "sourceKind": "github",
+      "sourceName": "GitHub",
+      "title": "RSI_SUNYATA withholds an answer that fails a second calculation",
+      "sourceUrl": "https://github.com/secondspecies02/RSI_SUNYATA"
     }
   ]
 }

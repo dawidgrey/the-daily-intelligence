@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "recordType": "DailyPublication",
+  "id": "daily-publication_2027-01-01",
+  "slug": "2027-01-01",
+  "status": "published",
+  "publicationDateUtc": "2026-12-31T19:00:00Z",
+  "displayTimeZone": "Australia/Sydney",
+  "header": "US agencies name the encryption to replace first",
+  "friendlyHeader": "US agencies name the codes to swap first",
+  "summary": "Five US agencies named the encryption companies should replace first. They said mathematical findings at frontier labs put some of today's public-key systems at risk. They did not publish the attack. South Korea told public call centres they may hang up on an AI agent.",
+  "friendlySummary": "Five US agencies named the encryption to replace first. They tied the risk to maths work at frontier labs. They did not publish the attack. South Korea said public staff may hang up on an AI caller.",
+  "contentItemRefs": [
+    {
+      "contentItemId": "content-item_2027-01-01_01_five-us-agencies-name-the-encryption-to-replace-first_ca3d1452",
+      "position": 1,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_02_south-korea-says-public-staff-may-hang-up-on-ai-agents_4b22da8d",
+      "position": 2,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_03_a-report-says-the-faa-can-take-up-to-10-of-an-air-traffic-ai-firm_43ddacb9",
+      "position": 3,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_04_ipswich-approved-a-large-data-centre-without-formal-public-notice_db3cb72e",
+      "position": 4,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_05_nvidia-plans-to-keep-ownership-of-systems-it-places-with-regional-clouds_d836160c",
+      "position": 5,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_06_a-test-says-chatgpt-desktop-uploaded-local-code-with-privacy-settings-of_4ec13791",
+      "position": 6,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_07_two-subscribers-sue-anthropic-over-a-claude-desktop-device-check_1d5db5f4",
+      "position": 7,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_08_openai-s-hardware-lead-will-not-rule-out-a-chip-factory_0b6c5c9f",
+      "position": 8,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_09_the-fbi-is-reported-to-be-investigating-the-gemini-code-theft_cbb9f8e2",
+      "position": 9,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_10_woolworths-puts-its-december-cyber-outage-at-a-1-billion_bc7ab0c3",
+      "position": 10,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_11_navikt-cplt-runs-a-coding-agent-inside-a-kernel-sandbox_ad506fb3",
+      "position": 11,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_12_ai-office-blocks-an-agent-from-calling-unfinished-work-done_d3496011",
+      "position": 12,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    },
+    {
+      "contentItemId": "content-item_2027-01-01_13_rsi-sunyata-withholds-an-answer-that-fails-a-second-calculation_d0e85033",
+      "position": 13,
+      "displayRole": "primary",
+      "overrideTitle": null,
+      "overrideFriendlyTitle": null,
+      "overrideSummary": null,
+      "overrideFriendlySummary": null,
+      "overrideWhyItMatters": null,
+      "overrideFriendlyWhyItMatters": null
+    }
+  ],
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "metadata": {
+    "legacySource": "final_issue_2027-01-01.json",
+    "itemCount": 13
+  }
+}

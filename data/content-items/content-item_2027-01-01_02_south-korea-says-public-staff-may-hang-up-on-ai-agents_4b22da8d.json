@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_02_south-korea-says-public-staff-may-hang-up-on-ai-agents_4b22da8d",
+  "sourceKind": "regulation",
+  "sourceName": "Ministry of the Interior and Safety",
+  "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
+  "canonicalUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "South Korea says public staff may hang up on AI agents",
+  "friendlyTitle": "South Korea says staff may hang up on AI callers",
+  "summary": "South Korea's interior ministry said on 30 December that ministries issued emergency guidelines for AI agents that phone public offices. A counsellor may end a call if the agent does not say it is an AI, if the call is repeated or very long, or if there is abuse. Questions that need an identity check should be refused, and the person told to call. A report of danger to life or the body is still taken and passed on at once. The ministry said weekly users of major personal agent services were about 1.17 million in December, against about 23,000 in October.",
+  "friendlySummary": "South Korea told public call centres they may hang up on an AI agent. They may do so if it hides that it is an AI, talks too long, or is abusive. Calls about danger to life are still taken.",
+  "whyItMatters": "Public staff get a written basis to stop an agent call without that choice counting in their scores. The guidelines are not a ban. Each agency still has to write its own detailed rules. Providers are asked to say when an AI is calling, and to hang up if the counsellor refuses. A review of an agent's legal status, and of who is liable, is planned for next year. That review is not a rule yet.",
+  "friendlyWhyItMatters": "Staff can stop the call without that choice hurting their scores. This is not a ban. Each office still writes its own rules. Who is legally responsible for an agent is a review for next year.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_05_nvidia-plans-to-keep-ownership-of-systems-it-places-with-regional-clouds_d836160c",
+  "sourceKind": "article",
+  "sourceName": "House Intelligence Committee statement",
+  "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf",
+  "canonicalUrl": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "Nvidia plans to keep ownership of systems it places with regional clouds",
+  "friendlyTitle": "Nvidia plans to keep the systems it places in regional clouds",
+  "summary": "On 10 December, Jensen Huang told the House Intelligence Committee that Nvidia will change how it supplies regional cloud providers. Nvidia would supply complete computer systems and keep ownership for their useful life. Providers would have to name the end user and obtain any required Commerce Department licence before giving access. He said inspections and Fleet Intelligence would check the identity and location of each graphics processor. He said Vera Rubin, the newest generation, would be offered to those providers only under this framework.",
+  "friendlySummary": "Jensen Huang told Congress on 10 December that Nvidia will keep ownership of systems it supplies to regional clouds. Those firms would have to name the user and get a US licence. The newest chips would go out only on those terms.",
+  "whyItMatters": "A cloud firm cannot resell a system it does not own. That moves control of where the chips sit toward Nvidia and US licensing. Huang described a plan, made with the US government, not a finished worldwide change. He said recent reporting appears to confirm that some Nvidia chips were diverted to China. He did not present that as a court finding. This newsletter had not carried the 10 December statement.",
+  "friendlyWhyItMatters": "A firm cannot resell hardware it does not own. This is a plan, not a finished worldwide change. Huang said reporting appears to show some chips reached China. That is not a court finding.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

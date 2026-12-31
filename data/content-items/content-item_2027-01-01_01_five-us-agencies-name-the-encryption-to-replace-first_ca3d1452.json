@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_01_five-us-agencies-name-the-encryption-to-replace-first_ca3d1452",
+  "sourceKind": "regulation",
+  "sourceName": "National Security Agency",
+  "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+  "canonicalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "Five US agencies name the encryption to replace first",
+  "friendlyTitle": "Five US agencies name the codes to swap first",
+  "summary": "The Office of the Director of National Intelligence, the Office of the National Cyber Director, the NSA, CISA, and NIST posted a joint follow-up. They named four groups to move off an accelerated timeline: DSA, deprecated Diffie-Hellman groups, elliptic-curve pairing systems, and prime-field elliptic curves other than P-384 and P-521. They gave EC DH P-256, EC DSA P-256, and Ed25519 as examples in that last group. They said the risk comes from mathematical discoveries at US frontier labs. They said their assessment has not changed since their 2 December statement.",
+  "friendlySummary": "Five US agencies named the encryption to replace first. They included common elliptic-curve systems, with P-384 and P-521 left out. They tied the risk to maths work at US frontier labs.",
+  "whyItMatters": "Firms that still use the named algorithms are being told to move first. The agencies did not publish the method. They said DSA, the old Diffie-Hellman groups, and pairing-based systems should be mitigated immediately. Other named elliptic-curve systems should move quickly, with high-value systems first. National security systems are pointed to CNSA 2.0, or CNSA 1.0 until that set can be used. Where a full switch is not yet possible, they said firms may use algorithms NIST still approves as an interim step.",
+  "friendlyWhyItMatters": "Companies still using those systems are being told to move. The agencies did not publish the attack. The most exposed groups should be mitigated now. A full switch can wait on an interim algorithm NIST still approves.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_03_a-report-says-the-faa-can-take-up-to-10-of-an-air-traffic-ai-firm_43ddacb9",
+  "sourceKind": "regulation",
+  "sourceName": "Reuters",
+  "sourceUrl": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/",
+  "canonicalUrl": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "A report says the FAA can take up to 10% of an air-traffic AI firm",
+  "friendlyTitle": "A report says the FAA may own part of an air-traffic AI firm",
+  "summary": "Reuters said the Wall Street Journal reported that US aviation officials finalised an agreement. The agreement would let the government acquire up to 10% of Air Space Intelligence. Reuters described the firm as the maker of an AI tool used to help manage air traffic. Reuters said the Federal Aviation Administration was expected to announce the agreement as soon as Thursday.",
+  "friendlySummary": "Reuters said officials finalised a deal that could give the US government up to 10% of Air Space Intelligence. The firm makes an AI tool used in air-traffic work. Reuters cited the Wall Street Journal.",
+  "whyItMatters": "A stake would put a public owner inside a private firm that helps manage air traffic. Reuters did not link an FAA announcement. The report does not say the stake has been bought. \"Up to 10%\" is the ceiling in the report, not a holding the government already has.",
+  "friendlyWhyItMatters": "The government would sit inside a private firm that helps run air traffic. Reuters did not link an FAA announcement. The stake is not described as already bought.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_13_rsi-sunyata-withholds-an-answer-that-fails-a-second-calculation_d0e85033",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/secondspecies02/RSI_SUNYATA",
+  "canonicalUrl": "https://github.com/secondspecies02/RSI_SUNYATA",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "RSI_SUNYATA withholds an answer that fails a second calculation",
+  "friendlyTitle": "RSI_SUNYATA holds back a failed answer",
+  "summary": "RSI_SUNYATA is a small checker that sits in front of an outside language model. For six structured types, the expected values are calculated again outside the model, and then by a second implementation. If those two disagree, the run stops before the model is called. If a revision still fails, the status is held, there is no answer field, and the command exits with code 2.",
+  "friendlySummary": "RSI_SUNYATA checks a model's structured answer against a second calculation. If the revision still fails, it returns no answer.",
+  "whyItMatters": "A pipeline can stop on a wrong structured answer instead of passing it on. The README says no live scores are filled in for its 100-task English set. Open questions come back unchecked, because no verifier covers them. The bundled candidate profile is off. It has not passed the project's own review. Questions, drafts, and missed-check summaries are still sent to the outside model. The offline demos use scripted replies.",
+  "friendlyWhyItMatters": "A wrong structured result can be stopped. Open questions are not checked. No live benchmark scores are published. The question is still sent to the outside model.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

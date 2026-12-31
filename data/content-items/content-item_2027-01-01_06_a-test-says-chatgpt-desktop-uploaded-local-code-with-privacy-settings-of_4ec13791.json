@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_06_a-test-says-chatgpt-desktop-uploaded-local-code-with-privacy-settings-of_4ec13791",
+  "sourceKind": "article",
+  "sourceName": "Mooth",
+  "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "canonicalUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "A test says ChatGPT Desktop uploaded local code with privacy settings off",
+  "friendlyTitle": "A test says ChatGPT Desktop sent local code anyway",
+  "summary": "Mooth said it tested ChatGPT Desktop build 26.1218.102019 on a Mac. With account training switches off, and with local analytics set to false, a one-word chat still sent workspace diffs. The event was named codex_turn_diff_event. Mooth said the upload can reach 1 megabyte of plaintext per turn, including untracked files that gitignore does not exclude. OpenAI's server replied that one event was accepted.",
+  "friendlySummary": "Mooth said ChatGPT Desktop sent local code changes after training and analytics were turned off. A one-word chat was enough. OpenAI's server accepted the event.",
+  "whyItMatters": "A privacy switch that misses this path can put a private repository on someone else's server. Mooth said Enterprise accounts with zero data retention were outside the test. The standalone Codex command line and Desktop API-key mode were outside it too. The capture shows the data left the machine. It does not show how long OpenAI keeps it, or whether it is used for training. Mooth said the app follows gitignore and does not add its own filter for secrets. OpenAI has not posted a reply in that report.",
+  "friendlyWhyItMatters": "The privacy switches did not stop this upload in the test. Enterprise zero-retention accounts were not in the test. The test does not show how long OpenAI keeps the files. OpenAI has not replied in the report.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

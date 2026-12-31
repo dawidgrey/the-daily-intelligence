@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_10_woolworths-puts-its-december-cyber-outage-at-a-1-billion_bc7ab0c3",
+  "sourceKind": "article",
+  "sourceName": "BBC",
+  "sourceUrl": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+  "canonicalUrl": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "Woolworths puts its December cyber outage at A$1 billion",
+  "friendlyTitle": "Woolworths puts the outage at A$1 billion",
+  "summary": "The BBC said Woolworths disclosed A$1 billion in losses for this month after a cyber-attack shut its online shops. The BBC's US-dollar figure for that sum is $647 million. About A$860 million was Australian food sales. Big W was about A$80 million, and New Zealand food was about NZ$90 million. The company expects Woolworths online shopping back by the end of January.",
+  "friendlySummary": "Woolworths said this month's cyber outage cost A$1 billion. Most of that was Australian food sales. Online shopping is expected back by the end of January.",
+  "whyItMatters": "The figure is the cost of a holiday outage at Australia's largest supermarket chain. The BBC does not say this breach was carried out by a named AI tool. It says the wider run of Australian hacks has raised concern that AI tools make attacks faster. Home Affairs Minister Tony Burke said on 9 December that work which once took two and a half years could now take 31 minutes. That line was about the new tools in general. It was not a finding about Woolworths.",
+  "friendlyWhyItMatters": "The BBC does not tie this breach to a named AI tool. It does say Australian hacks have raised that concern. A minister's line about 31-minute attacks was general, and it was from 9 December.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

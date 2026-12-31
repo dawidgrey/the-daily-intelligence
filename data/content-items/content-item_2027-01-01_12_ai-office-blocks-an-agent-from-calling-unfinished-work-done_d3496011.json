@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_12_ai-office-blocks-an-agent-from-calling-unfinished-work-done_d3496011",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/SOCRAMbt/AI-OFFICE",
+  "canonicalUrl": "https://github.com/SOCRAMbt/AI-OFFICE",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "AI-OFFICE blocks an agent from calling unfinished work done",
+  "friendlyTitle": "AI-OFFICE stops an agent saying done too early",
+  "summary": "AI-OFFICE adds a test gate and hard limits for coding agents. In Claude Code, a hook runs the test command and can refuse the finish. It can also cap how many subagents run at once, and keep a worker inside its task card. The README says a separate reviewer records the verdict. The author cannot record it.",
+  "friendlySummary": "AI-OFFICE runs the tests before a coding agent can finish. It can also cap how many agents run at once.",
+  "whyItMatters": "A prompt that says \"don't finish on failing tests\" can be ignored. This project tries to make the finish wait on an exit code. The README says Claude Code was run live. Codex and Antigravity were tested only against a simulated host. After three failed gates, Claude Code is released and the run is marked not verified. A passing gate shows that the chosen command exited 0. It does not show that the tests are good. Nothing is enforced until the run command is used.",
+  "friendlyWhyItMatters": "Claude Code was tried live. Codex and Antigravity were not. After three failed test runs, the agent is released and the job is marked not verified. Passing tests do not prove the tests are good.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

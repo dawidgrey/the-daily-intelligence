@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_07_two-subscribers-sue-anthropic-over-a-claude-desktop-device-check_1d5db5f4",
+  "sourceKind": "article",
+  "sourceName": "Hall Attorneys",
+  "sourceUrl": "https://www.hallattorneys.com/news/anthropic-class-action",
+  "canonicalUrl": "https://www.hallattorneys.com/news/anthropic-class-action",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "Two subscribers sue Anthropic over a Claude Desktop device check",
+  "friendlyTitle": "Two subscribers sue over a Claude Desktop device check",
+  "summary": "Hall Attorneys said it filed Boswell v. Anthropic on 30 December in federal court in San Francisco. The case number is 3:26-cv-17205. The complaint says a program called Umber Finch arrived in ordinary updates and checked selected computers without asking the customer. The firm says Anthropic has described a fraud-prevention test from 15 to 27 December. On the firm's account of Anthropic's position, fewer than 10% of Free, Pro, Max, and Ultra desktop accounts were included.",
+  "friendlySummary": "Two paying subscribers sued Anthropic on 30 December in San Francisco. They say a desktop update checked computers without asking. The case is 3:26-cv-17205.",
+  "whyItMatters": "The suit asks a court to limit how a lab may inspect a customer's computer. The complaint is a set of allegations. No class has been certified. The firm says the filing does not itself prove that either plaintiff's computer was inspected. Anthropic's stated position, as the firm restates it, is that the test did not read chats, documents, or typed text, that the code was broader than the test needed, and that the data is being deleted. This newsletter has not read a separate Anthropic reply to the lawsuit.",
+  "friendlyWhyItMatters": "These are allegations. No class is certified. The filing does not prove these two computers were checked. Anthropic's stated account is that the test skipped chats and that the data is being deleted.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}

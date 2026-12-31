@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-01_08_openai-s-hardware-lead-will-not-rule-out-a-chip-factory_0b6c5c9f",
+  "sourceKind": "article",
+  "sourceName": "Semafor",
+  "sourceUrl": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+  "canonicalUrl": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2026-12-31T20:09:38Z",
+  "createdAtUtc": "2026-12-31T20:09:38Z",
+  "updatedAtUtc": "2026-12-31T20:09:38Z",
+  "title": "OpenAI's hardware lead will not rule out a chip factory",
+  "friendlyTitle": "OpenAI's chip lead will not rule out a factory",
+  "summary": "Richard Ho, OpenAI's vice president of hardware, told Semafor he would not rule out OpenAI building its own chip factory. He said the company plans a data centre in Ohio in 2028 to house its Jalapeño chips. Semafor said that site is reported to have 8 gigawatts of computing capacity. Ho said the chips were designed with help from OpenAI's models. He said OpenAI is also designing chips with AMD, and would not rule out work with Nvidia or Google.",
+  "friendlySummary": "OpenAI's hardware lead told Semafor he would not rule out a chip factory of OpenAI's own. He said an Ohio data centre is planned for 2028. He also said OpenAI is still designing chips with AMD.",
+  "whyItMatters": "A lab that owned the factory, the chip, and the model would depend less on today's chip sellers. Ho did not announce a factory. He said he has not let a model redesign the whole stack. He said OpenAI's demand is larger than almost any one supplier can meet. The 8-gigawatt figure is reported. Ho's quoted remarks do not state that number.",
+  "friendlyWhyItMatters": "Owning the factory would cut dependence on chip sellers. He did not announce one. The 8-gigawatt figure is a report, not a number he stated.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-01"
+  }
+}
