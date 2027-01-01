@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_09_california-signed-seven-bills-on-data-center-costs_e7b570a2",
+  "sourceKind": "regulation",
+  "sourceName": "Governor of California",
+  "sourceUrl": "https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/",
+  "canonicalUrl": "https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "California signed seven bills on data-center costs",
+  "friendlyTitle": "California signed seven data-center bills",
+  "summary": "On 21 September 2026, Governor Gavin Newsom signed seven bills on data centers. The governor's office said the bills require reporting on water and electricity use. They also say data centers must pay for grid and water upgrades rather than shift those costs to other customers. Data centers lose blanket environmental exemptions and must meet state energy, water, and fuel standards before any judicial streamlining.",
+  "friendlySummary": "In September, California's governor signed seven data-center bills. They call for reports on water and power. They also say the data center pays for the upgrades.",
+  "whyItMatters": "The bills move the cost of new computing load toward the operator and give local governments more of the water and power figures. This signing announcement does not state when each bill takes effect. It names AB 1577, AB 2383, AB 2469, AB 2619, SB 886, SB 887, and SB 1168. This newsletter has not read each bill text.",
+  "friendlyWhyItMatters": "The cost moves toward the operator, not the other customers. This announcement does not say when each bill starts. This newsletter has not read each bill.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

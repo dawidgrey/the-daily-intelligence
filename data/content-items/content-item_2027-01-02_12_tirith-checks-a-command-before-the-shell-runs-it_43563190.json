@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_12_tirith-checks-a-command-before-the-shell-runs-it_43563190",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/sheeki03/tirith",
+  "canonicalUrl": "https://github.com/sheeki03/tirith",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "Tirith checks a command before the shell runs it",
+  "friendlyTitle": "Tirith checks a command before it runs",
+  "summary": "Tirith is a terminal checker for developers and coding agents. The README says it looks for lookalike web addresses, pipe-to-shell commands, hidden terminal codes, obfuscated payloads, data leaving the machine, and malicious skills or configs. It says the open-source tree includes 251 detection rules. A malware watch-list commit on 1 January changed the domain list by removing 14 and adding none.",
+  "friendlySummary": "Tirith looks at a command before the shell runs it. It watches for tricks such as hidden web addresses, piped installs, and risky agent skills. The open-source tree has 251 rules.",
+  "whyItMatters": "The check runs before the command executes, so a flagged line can be stopped instead of only logged. The project is dual-licensed, AGPL-3.0-only or a commercial license. The README says older licensing and policy-server paths are still in the tree, so not every runtime path should be assumed free of a paid tier. A VS Code task that already exists is named only by its label, and the hook still cannot see what that task starts.",
+  "friendlyWhyItMatters": "A flagged command can be stopped first. The license is AGPL, or a paid license. Not every path in the repo is clearly free. An existing VS Code task, started by its name alone, is not checked.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

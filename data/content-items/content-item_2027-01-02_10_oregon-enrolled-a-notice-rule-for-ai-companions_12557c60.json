@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_10_oregon-enrolled-a-notice-rule-for-ai-companions_12557c60",
+  "sourceKind": "regulation",
+  "sourceName": "Oregon Legislative Information System",
+  "sourceUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546",
+  "canonicalUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "Oregon enrolled a notice rule for AI companions",
+  "friendlyTitle": "Oregon enrolled a notice rule for AI companions",
+  "summary": "Oregon lists Senate Bill 1546 as enrolled, Chapter 85, relating to artificial intelligence companions. The official summary says an operator must tell the user they are interacting with artificial output. The duty applies when a reasonable person would believe they were interacting with a natural person. The measure was requested by the Senate Interim Committee on Early Childhood and Behavioral Health.",
+  "friendlySummary": "Oregon enrolled a law on AI companions. If a reasonable person would think they were talking to a person, the operator must say the output is artificial.",
+  "whyItMatters": "The notice duty sits on the operator of the companion, not on the person using it. The overview page does not state the effective date. It also does not state a penalty. This newsletter did not retrieve the enrolled bill text.",
+  "friendlyWhyItMatters": "The duty is on the company, not the user. The overview page does not say when it starts. It does not state a fine. The full bill text was not retrieved for this issue.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_01_new-york-s-frontier-ai-safety-law-is-now-in-effect_929e8a83",
+  "sourceKind": "regulation",
+  "sourceName": "Governor of New York",
+  "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+  "canonicalUrl": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "New York's frontier AI safety law is now in effect",
+  "friendlyTitle": "New York's AI safety law is now in force",
+  "summary": "Governor Kathy Hochul said on 1 January that the RAISE Act is now in effect. Frontier developers operating in New York must report a critical safety incident to the state within 72 hours. If the incident poses an imminent risk of death or serious injury, they must tell an appropriate authority within 24 hours. Large frontier developers must also register, publish a safety framework, and file quarterly risk assessments.",
+  "friendlySummary": "New York's RAISE Act started on 1 January. Frontier AI developers must report a serious safety incident within 72 hours. The biggest developers must also register and publish a safety plan.",
+  "whyItMatters": "The state named six registered large frontier developers: Anthropic, Google, Meta, Microsoft, OpenAI OpCo, and SpaceX Super Intelligence. The Department of Financial Services says a frontier model is one trained with more than 10 to the 26th operations, and a large developer had more than $500 million in revenue. The public can also report a suspected incident. This release does not state the fine. DIGIT's first annual report is due on 2 January 2028.",
+  "friendlyWhyItMatters": "The state listed Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX Super Intelligence as large developers. A frontier model is one trained past a set compute line. The public can report an incident too. This announcement does not state the fine.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_05_anthropic-says-it-sent-chat-titles-to-a-fraud-vendor_339c32c6",
+  "sourceKind": "article",
+  "sourceName": "Anthropic",
+  "sourceUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+  "canonicalUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "Anthropic says it sent chat titles to a fraud vendor",
+  "friendlyTitle": "Anthropic sent chat titles to a fraud vendor",
+  "summary": "Anthropic said it unintentionally sent chat, project, and artifact titles to Sift, a vendor used to detect fake accounts and fraud. Titles from Claude on the web and Claude Desktop were shared from June 2024 to December 2026, on all plans. A title is often a short automatic summary. It can also quote a prompt word for word. Full conversations were not shared.",
+  "friendlySummary": "Anthropic said it sent Claude chat titles to Sift, a fraud-checking company, from June 2024 to December 2026. A title can quote the prompt itself. Full chats were not sent.",
+  "whyItMatters": "Sift may also have received mobile location data where the user had granted location access, on app versions from September 2025 to July 2026. The API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode, and Claude for Government were not in the title sharing. Anthropic says Sift is deleting the data and has assured Anthropic it does not train on the titles. Anthropic says it is still investigating and is auditing data shared with other vendors.",
+  "friendlyWhyItMatters": "Some phone users who allowed location sharing may also have had location sent, on older app versions. The API and several business channels were not included. Anthropic says the data is being deleted. It also says the check of other vendors is not finished.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

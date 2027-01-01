@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_02_china-opens-a-draft-national-ai-law-for-public-comment_f1e85958",
+  "sourceKind": "regulation",
+  "sourceName": "NPC Observer",
+  "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+  "canonicalUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "China opens a draft national AI law for public comment",
+  "friendlyTitle": "China asks for comment on a national AI draft",
+  "summary": "On 31 December, the Standing Committee of the National People's Congress released a draft Artificial Intelligence Law for public comment through 29 January 2027. NPC Observer says the draft has 81 articles in six chapters. The accompanying explanation says the state would set up an AI coordination mechanism. Comments can be filed online or mailed to the legislature in Beijing.",
+  "friendlySummary": "China's legislature released a draft AI law on 31 December. People can comment until 29 January. The draft has 81 articles. It is not a finished law.",
+  "whyItMatters": "The explanation says major emergencies could bring orders to interrupt a system, suspend functions, or restrict user access, to address extreme risks. That is a draft power, not a power already in force. NPC Observer's English text of the explanation was prepared with a model, and the Chinese draft controls. This newsletter has not treated the draft as passed.",
+  "friendlyWhyItMatters": "The explanation says officials could shut a system, pause a function, or cut off users in a major emergency. That power is not in force. The English explanation is a translation. The Chinese text controls.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

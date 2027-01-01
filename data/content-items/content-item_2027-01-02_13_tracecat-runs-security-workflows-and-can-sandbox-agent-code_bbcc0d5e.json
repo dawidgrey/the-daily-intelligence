@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_13_tracecat-runs-security-workflows-and-can-sandbox-agent-code_bbcc0d5e",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/TracecatHQ/tracecat",
+  "canonicalUrl": "https://github.com/TracecatHQ/tracecat",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "Tracecat runs security workflows and can sandbox agent code",
+  "friendlyTitle": "Tracecat sandboxes security-agent code",
+  "summary": "Tracecat is an open-source security automation platform for teams and agents. The README says it combines case management, workflows, and agents, and that untrusted code can run in an nsjail sandbox or a pid runtime. It also says the repository includes pre-built incident-response workflows mapped to MITRE D3FEND. Those counts are the project's own.",
+  "friendlySummary": "Tracecat is an open security-automation app. It can run untrusted agent code in a sandbox. The workflow counts are the project's own.",
+  "whyItMatters": "A security team can keep the workflow on its own machines, including an air-gapped Kubernetes install. The open-source code is AGPL-3.0, except the enterprise directory and the code that gates enterprise features. That enterprise code may not be used in production without permission. Human approval of a sensitive tool call is listed under the enterprise edition, not as an open-source default. The managed cloud is a separate paid offer.",
+  "friendlyWhyItMatters": "You can host it yourself. The open code is AGPL. The enterprise pieces are not free to run in production. Approving a sensitive tool call is listed as a paid feature.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

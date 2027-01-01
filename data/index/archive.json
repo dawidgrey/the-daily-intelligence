@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
   "recordType": "ArchiveIndex",
-  "generatedAtUtc": "2026-12-31T20:09:39Z",
+  "generatedAtUtc": "2027-01-01T20:09:51Z",
   "limit": 20,
   "items": [
+    {
+      "id": "daily-publication_2027-01-02",
+      "slug": "2027-01-02",
+      "status": "published",
+      "publicationDateUtc": "2027-01-01T19:00:00Z",
+      "displayTimeZone": "Australia/Sydney",
+      "header": "New York's frontier AI safety law is now in effect",
+      "friendlyHeader": "New York's AI safety law starts today",
+      "summary": "New York now requires frontier model developers to report critical safety incidents. China released a draft national AI law for public comment. The draft is not a law yet. California started new duties on AI content labels. Colorado started new duties on automated decisions.",
+      "friendlySummary": "New York now makes frontier AI developers report serious safety incidents. China put a national AI draft out for comment. That draft is not law yet. California and Colorado started new rules too.",
+      "itemCount": 13,
+      "href": "issues/2027-01-02.html",
+      "dataUrl": "data/daily-publications/2027-01-02.json"
+    },
     {
       "id": "daily-publication_2027-01-01",
       "slug": "2027-01-01",

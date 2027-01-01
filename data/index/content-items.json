@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2026-12-31T20:09:38Z",
+  "generatedAtUtc": "2027-01-01T20:09:50Z",
   "items": [
     {
-      "id": "content-item_2027-01-01_01_five-us-agencies-name-the-encryption-to-replace-first_ca3d1452",
+      "id": "content-item_2027-01-02_01_new-york-s-frontier-ai-safety-law-is-now-in-effect_929e8a83",
       "sourceKind": "regulation",
-      "sourceName": "National Security Agency",
-      "title": "Five US agencies name the encryption to replace first",
-      "sourceUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+      "sourceName": "Governor of New York",
+      "title": "New York's frontier AI safety law is now in effect",
+      "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
     },
     {
-      "id": "content-item_2027-01-01_02_south-korea-says-public-staff-may-hang-up-on-ai-agents_4b22da8d",
+      "id": "content-item_2027-01-02_02_china-opens-a-draft-national-ai-law-for-public-comment_f1e85958",
       "sourceKind": "regulation",
-      "sourceName": "Ministry of the Interior and Safety",
-      "title": "South Korea says public staff may hang up on AI agents",
-      "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796022"
+      "sourceName": "NPC Observer",
+      "title": "China opens a draft national AI law for public comment",
+      "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
     },
     {
-      "id": "content-item_2027-01-01_03_a-report-says-the-faa-can-take-up-to-10-of-an-air-traffic-ai-firm_43ddacb9",
+      "id": "content-item_2027-01-02_03_california-requires-large-platforms-to-surface-ai-provenance_06c91a3c",
       "sourceKind": "regulation",
-      "sourceName": "Reuters",
-      "title": "A report says the FAA can take up to 10% of an air-traffic AI firm",
-      "sourceUrl": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+      "sourceName": "California Legislative Information",
+      "title": "California requires large platforms to surface AI provenance",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853"
     },
     {
-      "id": "content-item_2027-01-01_04_ipswich-approved-a-large-data-centre-without-formal-public-notice_db3cb72e",
+      "id": "content-item_2027-01-02_04_colorado-starts-new-duties-for-automated-decisions_1b071d1a",
       "sourceKind": "regulation",
-      "sourceName": "ABC News",
-      "title": "Ipswich approved a large data centre without formal public notice",
-      "sourceUrl": "https://www.abc.net.au/news/2026-12-30/ipswich-ai-data-centre-approved/107545030"
+      "sourceName": "Colorado General Assembly",
+      "title": "Colorado starts new duties for automated decisions",
+      "sourceUrl": "https://leg.colorado.gov/bills/sb26-189"
     },
     {
-      "id": "content-item_2027-01-01_05_nvidia-plans-to-keep-ownership-of-systems-it-places-with-regional-clouds_d836160c",
+      "id": "content-item_2027-01-02_05_anthropic-says-it-sent-chat-titles-to-a-fraud-vendor_339c32c6",
       "sourceKind": "article",
-      "sourceName": "House Intelligence Committee statement",
-      "title": "Nvidia plans to keep ownership of systems it places with regional clouds",
-      "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf"
+      "sourceName": "Anthropic",
+      "title": "Anthropic says it sent chat titles to a fraud vendor",
+      "sourceUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
     },
     {
-      "id": "content-item_2027-01-01_06_a-test-says-chatgpt-desktop-uploaded-local-code-with-privacy-settings-of_4ec13791",
+      "id": "content-item_2027-01-02_06_the-chip-export-bill-is-still-listed-as-awaiting-the-president_62069376",
+      "sourceKind": "regulation",
+      "sourceName": "Congress.gov",
+      "title": "The chip-export bill is still listed as awaiting the president",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+    },
+    {
+      "id": "content-item_2027-01-02_07_grok-s-consumer-terms-license-inputs-for-any-purpose_51ae959e",
       "sourceKind": "article",
-      "sourceName": "Mooth",
-      "title": "A test says ChatGPT Desktop uploaded local code with privacy settings off",
-      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "sourceName": "SpaceX Super Intelligence",
+      "title": "Grok's consumer terms license inputs for any purpose",
+      "sourceUrl": "https://spacexsi.com/legal/terms-of-service"
     },
     {
-      "id": "content-item_2027-01-01_07_two-subscribers-sue-anthropic-over-a-claude-desktop-device-check_1d5db5f4",
-      "sourceKind": "article",
-      "sourceName": "Hall Attorneys",
-      "title": "Two subscribers sue Anthropic over a Claude Desktop device check",
-      "sourceUrl": "https://www.hallattorneys.com/news/anthropic-class-action"
+      "id": "content-item_2027-01-02_08_new-york-set-later-dates-for-three-child-tech-rules_5e8a68bc",
+      "sourceKind": "regulation",
+      "sourceName": "Governor of New York",
+      "title": "New York set later dates for three child-tech rules",
+      "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online"
     },
     {
-      "id": "content-item_2027-01-01_08_openai-s-hardware-lead-will-not-rule-out-a-chip-factory_0b6c5c9f",
-      "sourceKind": "article",
-      "sourceName": "Semafor",
-      "title": "OpenAI's hardware lead will not rule out a chip factory",
-      "sourceUrl": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
+      "id": "content-item_2027-01-02_09_california-signed-seven-bills-on-data-center-costs_e7b570a2",
+      "sourceKind": "regulation",
+      "sourceName": "Governor of California",
+      "title": "California signed seven bills on data-center costs",
+      "sourceUrl": "https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/"
     },
     {
-      "id": "content-item_2027-01-01_09_the-fbi-is-reported-to-be-investigating-the-gemini-code-theft_cbb9f8e2",
-      "sourceKind": "article",
-      "sourceName": "The Verge",
-      "title": "The FBI is reported to be investigating the Gemini code theft",
-      "sourceUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      "id": "content-item_2027-01-02_10_oregon-enrolled-a-notice-rule-for-ai-companions_12557c60",
+      "sourceKind": "regulation",
+      "sourceName": "Oregon Legislative Information System",
+      "title": "Oregon enrolled a notice rule for AI companions",
+      "sourceUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546"
     },
     {
-      "id": "content-item_2027-01-01_10_woolworths-puts-its-december-cyber-outage-at-a-1-billion_bc7ab0c3",
-      "sourceKind": "article",
-      "sourceName": "BBC",
-      "title": "Woolworths puts its December cyber outage at A$1 billion",
-      "sourceUrl": "https://www.bbc.com/news/articles/cm933gg8dwl2o"
-    },
-    {
-      "id": "content-item_2027-01-01_11_navikt-cplt-runs-a-coding-agent-inside-a-kernel-sandbox_ad506fb3",
+      "id": "content-item_2027-01-02_11_destructive-command-guard-blocks-a-risky-command-before-it-runs_3f7f2e44",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "navikt/cplt runs a coding agent inside a kernel sandbox",
-      "sourceUrl": "https://github.com/navikt/cplt"
+      "title": "destructive_command_guard blocks a risky command before it runs",
+      "sourceUrl": "https://github.com/Dicklesworthstone/destructive_command_guard"
     },
     {
-      "id": "content-item_2027-01-01_12_ai-office-blocks-an-agent-from-calling-unfinished-work-done_d3496011",
+      "id": "content-item_2027-01-02_12_tirith-checks-a-command-before-the-shell-runs-it_43563190",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "AI-OFFICE blocks an agent from calling unfinished work done",
-      "sourceUrl": "https://github.com/SOCRAMbt/AI-OFFICE"
+      "title": "Tirith checks a command before the shell runs it",
+      "sourceUrl": "https://github.com/sheeki03/tirith"
     },
     {
-      "id": "content-item_2027-01-01_13_rsi-sunyata-withholds-an-answer-that-fails-a-second-calculation_d0e85033",
+      "id": "content-item_2027-01-02_13_tracecat-runs-security-workflows-and-can-sandbox-agent-code_bbcc0d5e",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "RSI_SUNYATA withholds an answer that fails a second calculation",
-      "sourceUrl": "https://github.com/secondspecies02/RSI_SUNYATA"
+      "title": "Tracecat runs security workflows and can sandbox agent code",
+      "sourceUrl": "https://github.com/TracecatHQ/tracecat"
     }
   ]
 }

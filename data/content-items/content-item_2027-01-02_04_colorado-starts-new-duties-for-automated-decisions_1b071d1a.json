@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_04_colorado-starts-new-duties-for-automated-decisions_1b071d1a",
+  "sourceKind": "regulation",
+  "sourceName": "Colorado General Assembly",
+  "sourceUrl": "https://leg.colorado.gov/bills/sb26-189",
+  "canonicalUrl": "https://leg.colorado.gov/bills/sb26-189",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "Colorado starts new duties for automated decisions",
+  "friendlyTitle": "Colorado starts rules for automated decisions",
+  "summary": "Senate Bill 26-189 replaces Colorado's 2024 AI discrimination statute with rules for automated decision-making technology. From 1 January 2027, a developer of a covered system must give the deployer technical documentation on intended uses, training-data categories, known limits, and how a person should review the result. A deployer must give a plain-language description within 30 days after an adverse consequential decision.",
+  "friendlySummary": "From 1 January, Colorado requires paperwork on automated systems used in big decisions such as jobs, housing, credit, and health care. After a bad decision, the company has 30 days to explain the system's role in plain language.",
+  "whyItMatters": "A person can ask for the personal data used, ask for a factual correction, and ask for a human review. The attorney general enforces the act as a deceptive trade practice. Before 1 January 2030, the attorney general must give 60 days to cure when a cure is possible. The act does not create a new private right of action. The legislature's summary says the attorney general must adopt disclosure rules by 1 January 2027. It does not show that those rules were published.",
+  "friendlyWhyItMatters": "A person can ask for the data, a factual correction, and a human review. The attorney general enforces it. Until 2030, a company usually gets 60 days to fix a violation. There is no new private lawsuit in this act.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

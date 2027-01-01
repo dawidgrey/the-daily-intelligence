@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_07_grok-s-consumer-terms-license-inputs-for-any-purpose_51ae959e",
+  "sourceKind": "article",
+  "sourceName": "SpaceX Super Intelligence",
+  "sourceUrl": "https://spacexsi.com/legal/terms-of-service",
+  "canonicalUrl": "https://spacexsi.com/legal/terms-of-service",
+  "credit": "Senerman",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "Grok's consumer terms license inputs for any purpose",
+  "friendlyTitle": "Grok's consumer terms take a broad license",
+  "summary": "SpaceX Super Intelligence's consumer terms, last updated on 27 October 2026, say the user keeps ownership of inputs and outputs. The same section grants SpaceXSI an irrevocable, perpetual, transferable, sublicensable, royalty-free, worldwide right to use that content for any purpose. The listed examples include running the service, improving products, and meeting legal duties. Enterprise use is under a separate contract.",
+  "friendlySummary": "Grok's consumer terms say you still own what you type. They also give SpaceX Super Intelligence a permanent license to use it for any purpose. The terms were last updated on 27 October 2026.",
+  "whyItMatters": "A logged-in user can turn off the use of their content for product improvement and model training. A person who is allowed to use the service without logging in grants training rights. Deletion, once requested, can take up to 30 days, except where the law requires longer. The terms also say the user is responsible for actions Grok takes, and that SpaceXSI disclaims liability for those actions as far as the law allows. These terms are not dated to the Grok 5 beta.",
+  "friendlyWhyItMatters": "A logged-in user can turn off training. Use without an account, where it is allowed, does not have that switch. Deletion can take 30 days. Business use is a different contract. These terms are not a new Grok 5 document.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

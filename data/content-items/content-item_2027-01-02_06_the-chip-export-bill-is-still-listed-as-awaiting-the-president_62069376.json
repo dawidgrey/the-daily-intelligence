@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_06_the-chip-export-bill-is-still-listed-as-awaiting-the-president_62069376",
+  "sourceKind": "regulation",
+  "sourceName": "Congress.gov",
+  "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+  "canonicalUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "The chip-export bill is still listed as awaiting the president",
+  "friendlyTitle": "The chip-export bill is still marked as unsigned",
+  "summary": "Congress.gov lists S.6088, the Export Controls Modernization Act of 2026, as presented to the president on 21 December 2026. The sponsor is Senator Tom Cotton. The tracker status is \"To President.\" It is not \"Became Law.\"",
+  "friendlySummary": "Congress.gov still lists the Export Controls Modernization Act as presented to the president on 21 December. It is not listed as a law.",
+  "whyItMatters": "A TechTarget report updated on 28 December said the bill would become law on 1 January even without a signature. The Congress.gov page checked for this issue does not show that result. A tracker can lag behind a signature or a veto. This item does not describe the bill's chip rules, because this check used the status page rather than the bill text.",
+  "friendlyWhyItMatters": "One news report said it would become law on 1 January without a signature. The official page does not show that. The page can lag. This item does not describe the bill's chip rules.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_11_destructive-command-guard-blocks-a-risky-command-before-it-runs_3f7f2e44",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/Dicklesworthstone/destructive_command_guard",
+  "canonicalUrl": "https://github.com/Dicklesworthstone/destructive_command_guard",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "destructive_command_guard blocks a risky command before it runs",
+  "friendlyTitle": "A hook blocks risky commands before they run",
+  "summary": "destructive_command_guard is a Rust hook that checks a shell, git, or filesystem command before a coding agent runs it. The README says it can be wired to Claude Code, Codex, Gemini CLI, Copilot, Cursor, and several other agents. Extra packs cover databases, Kubernetes, Docker, cloud tools, and Terraform. Those packs are off until the config turns them on.",
+  "friendlySummary": "destructive_command_guard checks a command before a coding agent runs it. Extra packs for cloud and database commands stay off until you turn them on.",
+  "whyItMatters": "The agent can still edit the project, and a blocked command stops at the hook. The README documents a bypass, including an environment variable, a one-time allow, and an allowlist. Continue is detected but cannot be auto-configured, because it has no pre-execution shell hook. The license is described as a custom MIT-style grant with an OpenAI and Anthropic rider, not as plain MIT. The author says outside pull requests are not merged.",
+  "friendlyWhyItMatters": "A blocked command does not run. There is a bypass. One coding tool cannot be set up automatically. The license is not plain MIT. The author does not merge outside pull requests.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_03_california-requires-large-platforms-to-surface-ai-provenance_06c91a3c",
+  "sourceKind": "regulation",
+  "sourceName": "California Legislative Information",
+  "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+  "canonicalUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "California requires large platforms to surface AI provenance",
+  "friendlyTitle": "California makes big platforms show AI labels",
+  "summary": "Two new duties in the California AI Transparency Act became operative on 1 January 2027. A large online platform must detect widely adopted provenance data on content it distributes and must offer a way to inspect that data. A hosting platform must not knowingly offer a generative system that does not place the required disclosures. The statute sets a civil penalty of $5,000 per violation, and each day counts as its own violation.",
+  "friendlySummary": "From 1 January, a large online platform in California must look for AI origin data and let people inspect it. A site that hosts generative systems must not knowingly offer one that skips the required label. The fine is $5,000 a day.",
+  "whyItMatters": "A platform with more than 2 million unique monthly users can no longer treat an AI label as optional on covered image, video, and audio. Camera makers are not on this deadline. Their latent-disclosure duty starts on 1 January 2028, and only for devices first produced for sale in the state on or after that date. The duty runs only as far as it is technically feasible.",
+  "friendlyWhyItMatters": "The rule covers platforms with more than 2 million users a month. Camera makers are not on this deadline. Their duty starts in 2028. It applies only where the technology can do it.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}

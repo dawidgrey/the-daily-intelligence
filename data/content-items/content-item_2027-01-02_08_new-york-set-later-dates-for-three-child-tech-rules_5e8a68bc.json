@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-02_08_new-york-set-later-dates-for-three-child-tech-rules_5e8a68bc",
+  "sourceKind": "regulation",
+  "sourceName": "Governor of New York",
+  "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+  "canonicalUrl": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-01T20:09:50Z",
+  "createdAtUtc": "2027-01-01T20:09:50Z",
+  "updatedAtUtc": "2027-01-01T20:09:50Z",
+  "title": "New York set later dates for three child-tech rules",
+  "friendlyTitle": "Three New York child-tech rules start later",
+  "summary": "On 31 December, Governor Hochul listed three child-tech rules that do not start on 1 January. The SAFE for Kids Act takes effect on 25 January and restricts algorithmic feeds and night-time notifications for users under 18 unless a parent consents. Internet-connected baby monitors sold in the state must add security features and a warning label beginning in mid-January. A five-year moratorium on toys with embedded AI chatbots begins on 22 February.",
+  "friendlySummary": "New York said three rules for children do not start on 1 January. Social-feed limits start on 25 January. A ban on AI chatbot toys starts on 22 February. Safer baby monitors start in mid-January.",
+  "whyItMatters": "The January start of the RAISE Act does not mean every New York tech rule started the same day. The toy rule covers talking toys that use the internet to hold a conversation. The announcement does not say existing toys must be recalled. The baby-monitor date is given as mid-January, not as a numbered day.",
+  "friendlyWhyItMatters": "The AI safety law for model developers is separate from these dates. The toy rule does not say old toys must be taken back. Mid-January is not a single numbered day.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-02"
+  }
+}
