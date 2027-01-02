@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_02_amodei-says-three-chip-laws-buy-time-for-safety-rules_83720526",
+  "sourceKind": "x",
+  "sourceName": "Dario Amodei on X",
+  "sourceUrl": "https://x.com/DarioAmodei/status/2139400228939702675",
+  "canonicalUrl": "https://x.com/DarioAmodei/status/2139400228939702675",
+  "credit": "DarioAmodei",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Amodei says three chip laws buy time for safety rules",
+  "friendlyTitle": "Amodei says new chip laws help safety rules",
+  "summary": "Dario Amodei wrote on 2 January that the AI OVERWATCH Act, the Chip Security Act, and the MATCH Act are now law. He said the three close loopholes on chip sales and on semiconductor equipment sold to China. He said export controls buy time for stricter safety rules at home.",
+  "friendlySummary": "Anthropic's chief executive said three chip laws are now in force. He said they close gaps in sales of chips and chip-making tools to China. He said that extra lead time makes stricter safety rules easier.",
+  "whyItMatters": "He cited an Epoch AI estimate that about 660,000 high-end chips had been smuggled into China by the end of 2025. This newsletter did not recheck that estimate. Congress.gov still lists a standalone AI OVERWATCH Act, S.4456, as introduced and sent to committee. The enrolled text of the Export Controls Modernization Act does include a chip-security section. That section gives Commerce up to a year to require diversion checks. It also says those checks may not be a kill switch.",
+  "friendlyWhyItMatters": "He repeated an outside estimate of smuggled chips. This newsletter did not check that number. Congress still lists one of the named bills, the AI OVERWATCH Act, as only introduced. A different enrolled bill does contain chip-security rules. Those checks are not due for up to a year. They are not allowed to be a kill switch.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

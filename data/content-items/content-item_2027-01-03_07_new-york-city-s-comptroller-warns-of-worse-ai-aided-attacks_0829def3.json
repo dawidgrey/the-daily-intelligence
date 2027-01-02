@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_07_new-york-city-s-comptroller-warns-of-worse-ai-aided-attacks_0829def3",
+  "sourceKind": "article",
+  "sourceName": "ABC News",
+  "sourceUrl": "https://abcnews.com/Business/worse-coming-new-york-city-official-sounds-alarm/story?id=139167002",
+  "canonicalUrl": "https://abcnews.com/Business/worse-coming-new-york-city-official-sounds-alarm/story?id=139167002",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "New York City's comptroller warns of worse AI-aided attacks",
+  "friendlyTitle": "New York City's finance chief warns of AI attacks",
+  "summary": "ABC News reported that New York City Comptroller Mark Levine warned that worse cyberattacks are coming as attackers use stronger AI tools. He said city government, and especially its financial systems, are an obvious target. He pointed to four recent breaches at city institutions or their vendors.",
+  "friendlySummary": "New York City's comptroller said worse cyberattacks are coming as attackers use stronger AI. He said city money systems are an obvious target. He pointed to four recent breaches.",
+  "whyItMatters": "One breach disrupted the Queens public library system for three weeks, he said. Another, at a vendor for the city's healthcare system, exposed contact details, dates of birth, and health information, including medical record numbers. ABC is relaying his social-media post. This newsletter did not read that post separately. His cybersecurity directive for financial systems took effect on 30 November. This warning does not announce a new directive.",
+  "friendlyWhyItMatters": "He said one breach shut Queens libraries' services for three weeks. He said a healthcare vendor leak exposed contact details, birth dates, and medical record numbers. ABC is passing on his social-media post. This newsletter did not read that post itself. His earlier security order started on 30 November. This warning is not a new order.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

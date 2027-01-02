@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_03_virginia-declares-a-cyber-emergency_ba08634b",
+  "sourceKind": "regulation",
+  "sourceName": "Governor of Virginia",
+  "sourceUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+  "canonicalUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Virginia declares a cyber emergency",
+  "friendlyTitle": "Virginia declares a cyber emergency",
+  "summary": "Governor Abigail Spanberger signed Executive Order 27 on 31 December. It declares a state of emergency over cyberattacks on Virginia agencies. The order keeps the state emergency team active, allows emergency buying, and calls up the Virginia National Guard for cyber work. State-agency cyber incidents are to go through the Commonwealth's Cyber Center.",
+  "friendlySummary": "Virginia's governor declared a cyber emergency on 31 December. The state can buy in a hurry and call up the National Guard for cyber work. Agency incidents are supposed to go through one cyber center.",
+  "whyItMatters": "The governor said AI is increasing the speed and scale of attacks, and she named AI agents among the actors. The release cites a 3,000 percent rise in incident-response calls since 1 December, taken from a Cloudflare report this newsletter already covered. The release does not name the agencies that were hit. The order is a response posture. It is not a new criminal law.",
+  "friendlyWhyItMatters": "She said AI is making attacks faster, including attacks by AI agents. The release repeats a Cloudflare figure this newsletter already reported. It does not name the agencies that were hit. This is an emergency response. It is not a new criminal law.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

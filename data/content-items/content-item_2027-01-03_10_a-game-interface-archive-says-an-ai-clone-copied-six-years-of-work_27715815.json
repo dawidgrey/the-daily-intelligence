@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_10_a-game-interface-archive-says-an-ai-clone-copied-six-years-of-work_27715815",
+  "sourceKind": "article",
+  "sourceName": "LEVEL UP",
+  "sourceUrl": "https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/",
+  "canonicalUrl": "https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "A game-interface archive says an AI clone copied six years of work",
+  "friendlyTitle": "A game-interface site says a clone copied it",
+  "summary": "LEVEL UP reported that Edd Coates, who built the Game UI Database over six years, says someone scraped the site and launched a lookalike. He named an X account, @0xRishi, and a project called OpenGame Game UI. He said screenshots were edited with AI and the clone used nearly the same name.",
+  "friendlySummary": "The person who built Game UI Database says someone copied six years of screenshots with AI. He named an X account and a lookalike project. He says the clone used almost the same name.",
+  "whyItMatters": "If that account is right, a free reference archive lost control of images it had collected. LEVEL UP is reporting what Coates said. This newsletter did not inspect the clone. The article does not describe a court filing or a platform ruling.",
+  "friendlyWhyItMatters": "A free research site would lose control of its images if the claim is right. The article is his account. This newsletter did not check the clone. No court case is described.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

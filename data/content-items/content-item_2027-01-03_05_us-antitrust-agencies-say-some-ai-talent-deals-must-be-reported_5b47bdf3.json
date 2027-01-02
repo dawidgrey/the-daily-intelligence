@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_05_us-antitrust-agencies-say-some-ai-talent-deals-must-be-reported_5b47bdf3",
+  "sourceKind": "regulation",
+  "sourceName": "Federal Trade Commission",
+  "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+  "canonicalUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "US antitrust agencies say some AI talent deals must be reported",
+  "friendlyTitle": "Talent-and-license AI deals may need a filing",
+  "summary": "On 17 December, the Federal Trade Commission and the Justice Department said some reverse acquihires must be reported before they close. Those deals hire key people and license technology without buying the company outright. The agencies said that structure can still count as buying assets.",
+  "friendlySummary": "US antitrust agencies said some deals that hire a team's key people and license its technology must be reported first. The company itself does not have to be bought. The agencies still treat that as a purchase of assets.",
+  "whyItMatters": "The release describes one unreported deal in which a large technology firm licensed technology from a company working on superintelligence and hired many of its key employees. It does not name the firms. Staff recommended a court order to pause the deal until a filing was made. The parties then filed. A reported deal that raises no competitive concern can still get an early end to the 30-day wait.",
+  "friendlyWhyItMatters": "One example was a large firm taking technology and staff from a superintelligence company without filing. The release does not name the firms. Staff wanted the deal paused until a filing arrived. The parties then filed. A harmless reported deal can still be cleared early.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_04_amodei-says-anthropic-will-slow-models-to-harden-security_371d0e89",
+  "sourceKind": "x",
+  "sourceName": "Dario Amodei on X",
+  "sourceUrl": "https://x.com/DarioAmodei/status/2138418069097906601",
+  "canonicalUrl": "https://x.com/DarioAmodei/status/2138418069097906601",
+  "credit": "DarioAmodei",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Amodei says Anthropic will slow models to harden security",
+  "friendlyTitle": "Anthropic says security comes before speed",
+  "summary": "On 30 December, Amodei said Anthropic is making security its top priority for the new year. He said the company has been moving some of its best capabilities staff onto security for months. He said that shift will go further in January.",
+  "friendlySummary": "Anthropic's chief executive said security is the company's top job for the new year. Some people who build new model abilities have already moved to security. He said more of that move comes in January.",
+  "whyItMatters": "He said Anthropic was not compromised in that week's attacks. He also said resisting an attack can involve luck. He supports laws that tie available AI research compute to security milestones. That is his position. It is not a statute.",
+  "friendlyWhyItMatters": "He said Anthropic was not broken into that week. He also said luck plays a part. He wants laws that link research computers to security standards. That is a proposal. It is not a law.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

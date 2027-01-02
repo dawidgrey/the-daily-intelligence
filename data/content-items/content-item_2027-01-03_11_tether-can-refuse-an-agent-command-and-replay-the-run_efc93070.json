@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_11_tether-can-refuse-an-agent-command-and-replay-the-run_efc93070",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/chizy7/tether",
+  "canonicalUrl": "https://github.com/chizy7/tether",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Tether can refuse an agent command and replay the run",
+  "friendlyTitle": "Tether can block an agent and replay what it did",
+  "summary": "Tether is a harness that puts a policy and a sandbox around an agent, then keeps a trace you can replay. The project says you can run an agent you do not trust on machines you do. Release 0.9.0 is marked pre-alpha. A documented example denies an rm -rf command.",
+  "friendlySummary": "Tether wraps an agent in rules and a sandbox, and it keeps a record you can play again. The latest release is 0.9.0, and the project calls that pre-alpha. One example blocks a command that would delete files.",
+  "whyItMatters": "The person running the agent sets the rules, not the model. A denial is carried out by the agent's own hook, and the real tools stay outside the sandbox. The trace format is frozen at version 0. The command line and the software kits can still change between smaller releases. This newsletter did not count stars.",
+  "friendlyWhyItMatters": "You set the rules. The model does not. The record format is fixed. The commands around it can still change. This newsletter did not count stars.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

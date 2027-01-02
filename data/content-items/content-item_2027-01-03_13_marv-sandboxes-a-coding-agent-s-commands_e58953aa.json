@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_13_marv-sandboxes-a-coding-agent-s-commands_e58953aa",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/Flologix/marv",
+  "canonicalUrl": "https://github.com/Flologix/marv",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Marv sandboxes a coding agent's commands",
+  "friendlyTitle": "Marv asks before a risky command",
+  "summary": "Marv is a terminal coding agent that reads code, edits files, and runs commands. Commands are sandboxed. Where the sandbox cannot contain a command, Marv asks for approval. The changelog shows release 0.23.0. An unattended session waits three minutes for an answer and does not treat silence as a yes.",
+  "friendlySummary": "Marv is a coding agent that runs commands in a sandbox. If the sandbox cannot hold a command, Marv asks you first. Release 0.23.0 is in the changelog. Silence is not treated as approval.",
+  "whyItMatters": "The person at the keyboard still has to approve the actions the sandbox cannot hold. The project keeps a set of tests aimed at those guards. This newsletter did not count stars or run that test suite.",
+  "friendlyWhyItMatters": "You still approve the actions the sandbox cannot contain. The project has tests for those guards. This newsletter did not run them.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_09_hugging-face-gives-agents-a-standard-path-to-public-data_5ad9c8e1",
+  "sourceKind": "article",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+  "canonicalUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Hugging Face gives agents a standard path to public data",
+  "friendlyTitle": "Hugging Face shows agents where public numbers live",
+  "summary": "On 31 December, Hugging Face published Agentic Resource Discovery 1.0 and a catalog called Banyan. Banyan describes more than 125,000 public variables from sources including the SEC, the World Bank, Eurostat, and the US Census. An agent gets a card for the variable and then requests the live number from the publisher.",
+  "friendlySummary": "Hugging Face published a catalog of more than 125,000 public data items. The sources include the SEC, the World Bank, and the US Census. An agent gets a short card, then asks the original publisher for the number.",
+  "whyItMatters": "The catalog does not copy the underlying tables. Hugging Face says a test of 18 public-data questions cut average time by 65 percent when agents used the catalog. That figure is the publisher's own test. A private warehouse can sit behind a separate catalog. The public search endpoint does not require an API key.",
+  "friendlyWhyItMatters": "The catalog does not copy the tables. Hugging Face says its own test made answers faster. A company can keep private data on its own catalog. The public search does not need a key.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

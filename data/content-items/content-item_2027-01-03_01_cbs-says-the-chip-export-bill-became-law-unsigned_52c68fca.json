@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_01_cbs-says-the-chip-export-bill-became-law-unsigned_52c68fca",
+  "sourceKind": "regulation",
+  "sourceName": "CBS News",
+  "sourceUrl": "https://www.cbsnews.com/news/chips-export-control-bill-becomes-law-without-trumps-signature/",
+  "canonicalUrl": "https://www.cbsnews.com/news/chips-export-control-bill-becomes-law-without-trumps-signature/",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "CBS says the chip-export bill became law unsigned",
+  "friendlyTitle": "CBS says the chip bill is now law",
+  "summary": "CBS News reported on 2 January that the Export Controls Modernization Act of 2026 became law after President Trump did not sign it. Congress presented the bill to him on 21 December. CBS says the White House did not answer a request for comment on Saturday.",
+  "friendlySummary": "CBS News says the chip-export bill became law because President Trump did not sign it. Congress sent it to him on 21 December. The White House did not comment to CBS on Saturday.",
+  "whyItMatters": "The enrolled text requires a license to send covered or restricted chips to an entity in a country of concern, or owned from one. A general license is not allowed. Licenses for the most restricted data-center chips must be denied when the buyer is located in a country of concern. Congress.gov still shows the bill as presented to the president, not as a public law. A tracker can lag behind a news report.",
+  "friendlyWhyItMatters": "The bill text requires a license for advanced chips going to listed countries or firms owned from those countries. The strictest data-center chips cannot be licensed to a buyer inside those countries. The official Congress page still does not list the bill as a law. That page can be slow to update.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "regulation",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

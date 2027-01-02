@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_08_pewdiepie-releases-a-small-model-meant-to-run-at-home_9f4c7b85",
+  "sourceKind": "article",
+  "sourceName": "Tom's Hardware",
+  "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+  "canonicalUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "PewDiePie releases a small model meant to run at home",
+  "friendlyTitle": "PewDiePie releases a home AI model",
+  "summary": "Tom's Hardware reported that PewDiePie released Ajax on 31 December, a free model he says he trained at home. He says one version fits in a file as small as 5.8GB and can run on an ordinary PC. In the release video he says OpenAI banned his accounts at least a dozen more times while he was building it.",
+  "friendlySummary": "PewDiePie released a free model called Ajax that he says he trained at home. He says a small version can run on a normal PC. He says OpenAI banned him many more times while he built it.",
+  "whyItMatters": "He argues that a model on your own machine keeps the data there, and that labs should not be the only ones who can run strong systems. In the same video he says Ajax still hallucinates and needs outside checks. He also says he is one person, not a lab. This newsletter did not run the model or confirm the benchmark numbers he shows.",
+  "friendlyWhyItMatters": "He wants people to run models themselves instead of only using a lab. He also says the model still makes things up. He is one person, not a company. This newsletter did not test the model.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "article",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

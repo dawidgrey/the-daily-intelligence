@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_06_anthropic-s-engineering-lead-promises-a-privacy-rulebook_d7be2e45",
+  "sourceKind": "x",
+  "sourceName": "Anthropic on X",
+  "sourceUrl": "https://x.com/AnthropicAI/status/2138823724597948788",
+  "canonicalUrl": "https://x.com/AnthropicAI/status/2138823724597948788",
+  "credit": "AnthropicAI",
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "Anthropic's engineering lead promises a privacy rulebook",
+  "friendlyTitle": "Anthropic promises privacy rules people can check",
+  "summary": "On 1 January, Rahul Patil wrote on Anthropic's account that he leads engineering and is sorry for privacy mistakes. He said Claude should feel dependable, and that the company missed that bar. He listed four next steps: privacy principles people can check, an audit of vendors, an audit of Anthropic's own data collection, and more staff and systems.",
+  "friendlySummary": "Anthropic's engineering lead apologized on the company account. He said the company will publish privacy principles, check its vendors, and check what data it collects. He also said it will hire more people for that work.",
+  "whyItMatters": "The principles are not published in the post. He said the company disclosed two privacy incidents in the past week and was slow to say so directly. This newsletter already reported the chat-title disclosure. This item is the new promise. It is not a second account of that disclosure.",
+  "friendlyWhyItMatters": "Those principles are not out yet. He said two privacy problems were disclosed last week, and that the company was slow. This newsletter already covered the chat-title problem. This item is the new promise.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "x",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}

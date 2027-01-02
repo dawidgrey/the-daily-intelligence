@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
   "recordType": "ContentItemIndex",
-  "generatedAtUtc": "2027-01-01T20:09:50Z",
+  "generatedAtUtc": "2027-01-02T20:10:45Z",
   "items": [
     {
-      "id": "content-item_2027-01-02_01_new-york-s-frontier-ai-safety-law-is-now-in-effect_929e8a83",
+      "id": "content-item_2027-01-03_01_cbs-says-the-chip-export-bill-became-law-unsigned_52c68fca",
       "sourceKind": "regulation",
-      "sourceName": "Governor of New York",
-      "title": "New York's frontier AI safety law is now in effect",
-      "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
+      "sourceName": "CBS News",
+      "title": "CBS says the chip-export bill became law unsigned",
+      "sourceUrl": "https://www.cbsnews.com/news/chips-export-control-bill-becomes-law-without-trumps-signature/"
     },
     {
-      "id": "content-item_2027-01-02_02_china-opens-a-draft-national-ai-law-for-public-comment_f1e85958",
-      "sourceKind": "regulation",
-      "sourceName": "NPC Observer",
-      "title": "China opens a draft national AI law for public comment",
-      "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+      "id": "content-item_2027-01-03_02_amodei-says-three-chip-laws-buy-time-for-safety-rules_83720526",
+      "sourceKind": "x",
+      "sourceName": "Dario Amodei on X",
+      "title": "Amodei says three chip laws buy time for safety rules",
+      "sourceUrl": "https://x.com/DarioAmodei/status/2139400228939702675"
     },
     {
-      "id": "content-item_2027-01-02_03_california-requires-large-platforms-to-surface-ai-provenance_06c91a3c",
+      "id": "content-item_2027-01-03_03_virginia-declares-a-cyber-emergency_ba08634b",
       "sourceKind": "regulation",
-      "sourceName": "California Legislative Information",
-      "title": "California requires large platforms to surface AI provenance",
-      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853"
+      "sourceName": "Governor of Virginia",
+      "title": "Virginia declares a cyber emergency",
+      "sourceUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
     },
     {
-      "id": "content-item_2027-01-02_04_colorado-starts-new-duties-for-automated-decisions_1b071d1a",
-      "sourceKind": "regulation",
-      "sourceName": "Colorado General Assembly",
-      "title": "Colorado starts new duties for automated decisions",
-      "sourceUrl": "https://leg.colorado.gov/bills/sb26-189"
+      "id": "content-item_2027-01-03_04_amodei-says-anthropic-will-slow-models-to-harden-security_371d0e89",
+      "sourceKind": "x",
+      "sourceName": "Dario Amodei on X",
+      "title": "Amodei says Anthropic will slow models to harden security",
+      "sourceUrl": "https://x.com/DarioAmodei/status/2138418069097906601"
     },
     {
-      "id": "content-item_2027-01-02_05_anthropic-says-it-sent-chat-titles-to-a-fraud-vendor_339c32c6",
+      "id": "content-item_2027-01-03_05_us-antitrust-agencies-say-some-ai-talent-deals-must-be-reported_5b47bdf3",
+      "sourceKind": "regulation",
+      "sourceName": "Federal Trade Commission",
+      "title": "US antitrust agencies say some AI talent deals must be reported",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+    },
+    {
+      "id": "content-item_2027-01-03_06_anthropic-s-engineering-lead-promises-a-privacy-rulebook_d7be2e45",
+      "sourceKind": "x",
+      "sourceName": "Anthropic on X",
+      "title": "Anthropic's engineering lead promises a privacy rulebook",
+      "sourceUrl": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+      "id": "content-item_2027-01-03_07_new-york-city-s-comptroller-warns-of-worse-ai-aided-attacks_0829def3",
       "sourceKind": "article",
-      "sourceName": "Anthropic",
-      "title": "Anthropic says it sent chat titles to a fraud vendor",
-      "sourceUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      "sourceName": "ABC News",
+      "title": "New York City's comptroller warns of worse AI-aided attacks",
+      "sourceUrl": "https://abcnews.com/Business/worse-coming-new-york-city-official-sounds-alarm/story?id=139167002"
     },
     {
-      "id": "content-item_2027-01-02_06_the-chip-export-bill-is-still-listed-as-awaiting-the-president_62069376",
-      "sourceKind": "regulation",
-      "sourceName": "Congress.gov",
-      "title": "The chip-export bill is still listed as awaiting the president",
-      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
-    },
-    {
-      "id": "content-item_2027-01-02_07_grok-s-consumer-terms-license-inputs-for-any-purpose_51ae959e",
+      "id": "content-item_2027-01-03_08_pewdiepie-releases-a-small-model-meant-to-run-at-home_9f4c7b85",
       "sourceKind": "article",
-      "sourceName": "SpaceX Super Intelligence",
-      "title": "Grok's consumer terms license inputs for any purpose",
-      "sourceUrl": "https://spacexsi.com/legal/terms-of-service"
+      "sourceName": "Tom's Hardware",
+      "title": "PewDiePie releases a small model meant to run at home",
+      "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
     },
     {
-      "id": "content-item_2027-01-02_08_new-york-set-later-dates-for-three-child-tech-rules_5e8a68bc",
-      "sourceKind": "regulation",
-      "sourceName": "Governor of New York",
-      "title": "New York set later dates for three child-tech rules",
-      "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online"
+      "id": "content-item_2027-01-03_09_hugging-face-gives-agents-a-standard-path-to-public-data_5ad9c8e1",
+      "sourceKind": "article",
+      "sourceName": "Hugging Face",
+      "title": "Hugging Face gives agents a standard path to public data",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
-      "id": "content-item_2027-01-02_09_california-signed-seven-bills-on-data-center-costs_e7b570a2",
-      "sourceKind": "regulation",
-      "sourceName": "Governor of California",
-      "title": "California signed seven bills on data-center costs",
-      "sourceUrl": "https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/"
+      "id": "content-item_2027-01-03_10_a-game-interface-archive-says-an-ai-clone-copied-six-years-of-work_27715815",
+      "sourceKind": "article",
+      "sourceName": "LEVEL UP",
+      "title": "A game-interface archive says an AI clone copied six years of work",
+      "sourceUrl": "https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/"
     },
     {
-      "id": "content-item_2027-01-02_10_oregon-enrolled-a-notice-rule-for-ai-companions_12557c60",
-      "sourceKind": "regulation",
-      "sourceName": "Oregon Legislative Information System",
-      "title": "Oregon enrolled a notice rule for AI companions",
-      "sourceUrl": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1546"
-    },
-    {
-      "id": "content-item_2027-01-02_11_destructive-command-guard-blocks-a-risky-command-before-it-runs_3f7f2e44",
+      "id": "content-item_2027-01-03_11_tether-can-refuse-an-agent-command-and-replay-the-run_efc93070",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "destructive_command_guard blocks a risky command before it runs",
-      "sourceUrl": "https://github.com/Dicklesworthstone/destructive_command_guard"
+      "title": "Tether can refuse an agent command and replay the run",
+      "sourceUrl": "https://github.com/chizy7/tether"
     },
     {
-      "id": "content-item_2027-01-02_12_tirith-checks-a-command-before-the-shell-runs-it_43563190",
+      "id": "content-item_2027-01-03_12_mcp-arcade-tests-a-tool-server-inside-docker_61662035",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Tirith checks a command before the shell runs it",
-      "sourceUrl": "https://github.com/sheeki03/tirith"
+      "title": "mcp-arcade tests a tool server inside Docker",
+      "sourceUrl": "https://github.com/mcp-tool-shop-org/mcp-arcade"
     },
     {
-      "id": "content-item_2027-01-02_13_tracecat-runs-security-workflows-and-can-sandbox-agent-code_bbcc0d5e",
+      "id": "content-item_2027-01-03_13_marv-sandboxes-a-coding-agent-s-commands_e58953aa",
       "sourceKind": "github",
       "sourceName": "GitHub",
-      "title": "Tracecat runs security workflows and can sandbox agent code",
-      "sourceUrl": "https://github.com/TracecatHQ/tracecat"
+      "title": "Marv sandboxes a coding agent's commands",
+      "sourceUrl": "https://github.com/Flologix/marv"
     }
   ]
 }

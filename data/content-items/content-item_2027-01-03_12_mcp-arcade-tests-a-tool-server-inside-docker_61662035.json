@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordType": "ContentItem",
+  "id": "content-item_2027-01-03_12_mcp-arcade-tests-a-tool-server-inside-docker_61662035",
+  "sourceKind": "github",
+  "sourceName": "GitHub",
+  "sourceUrl": "https://github.com/mcp-tool-shop-org/mcp-arcade",
+  "canonicalUrl": "https://github.com/mcp-tool-shop-org/mcp-arcade",
+  "credit": null,
+  "sourcePublishedAtUtc": null,
+  "capturedAtUtc": "2027-01-02T20:10:45Z",
+  "createdAtUtc": "2027-01-02T20:10:45Z",
+  "updatedAtUtc": "2027-01-02T20:10:45Z",
+  "title": "mcp-arcade tests a tool server inside Docker",
+  "friendlyTitle": "mcp-arcade tests a tool server in a container",
+  "summary": "mcp-arcade runs named experiments against a tool server and records the calls that actually went out. The tests run in Docker. The repository notes release 0.2.2. The project says the result is which call left the server, not whether a written description matched a pattern.",
+  "friendlySummary": "mcp-arcade runs tests against a tool server and writes down the calls it made. The tests run in Docker. The noted release is 0.2.2.",
+  "whyItMatters": "A team can see whether a server obeyed a risky prompt before that server is trusted with real work. The default target is a practice server. A live server needs an explicit allow flag. The README says not to point that flag at a production server that can reach real secrets.",
+  "friendlyWhyItMatters": "You can see a bad call before you trust the server. The normal target is a practice server. A real server needs an extra flag. Do not point that flag at a live system that holds secrets.",
+  "tags": [],
+  "metadata": {
+    "legacyKind": "github",
+    "legacyPublicationSlug": "2027-01-03"
+  }
+}
